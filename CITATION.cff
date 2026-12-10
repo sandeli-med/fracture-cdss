@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use this code, the results or the trained weights, please cite the article below and the two datasets."
+title: "fracture-cdss: reproducible deep-learning pipeline for fracture detection on musculoskeletal radiographs with external testing"
+type: software
+version: "1.0.0"
+date-released: "2026-12-09"
+license: MIT
+repository-code: "https://github.com/sandeli-med/fracture-cdss"
+authors:
+  - family-names: Sandeli
+    given-names: Mohamed
+    orcid: "https://orcid.org/0000-0001-7226-7511"
+    affiliation: "Abdelhamid Mehri Constantine 2 University, Constantine, Algeria"
+    email: mohamed.sandeli@univ-constantine2.dz
+  - family-names: Kenidra
+    given-names: Billel
+    orcid: "https://orcid.org/0000-0002-8383-1795"
+    affiliation: "Ecole Nationale Superieure d'Informatique (ESI), Algiers, Algeria"
+  - family-names: Talbi
+    given-names: Hichem
+    orcid: "https://orcid.org/0000-0001-7320-5312"
+    affiliation: "Abdelhamid Mehri Constantine 2 University, Constantine, Algeria"
+preferred-citation:
+  type: article
+  title: "Toward smart emergency radiology: a reproducible deep-learning pipeline for fracture detection on musculoskeletal radiographs with external testing"
+  authors:
+    - family-names: Sandeli
+      given-names: Mohamed
+    - family-names: Kenidra
+      given-names: Billel
+    - family-names: Talbi
+      given-names: Hichem
+  journal: "Journal of Medical Systems"
+  status: submitted
+  year: 2026
+references:
+  - type: article
+    title: "FracAtlas: a dataset for fracture classification, localization and segmentation of musculoskeletal radiographs"
+    authors:
+      - family-names: Abedeen
+        given-names: Iftekharul
+    journal: "Scientific Data"
+    year: 2023
+    doi: 10.1038/s41597-023-02432-4
+  - type: article
+    title: "A pediatric wrist trauma X-ray dataset (GRAZPEDWRI-DX) for machine learning"
+    authors:
+      - family-names: Nagy
+        given-names: Eszter
+    journal: "Scientific Data"
+    year: 2022
+    doi: 10.1038/s41597-022-01328-z

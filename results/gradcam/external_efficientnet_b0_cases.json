@@ -1,0 +1,284 @@
+[
+ {
+  "kind": "true_positive",
+  "selection": "rule",
+  "index": 16225,
+  "file": "external_efficientnet_b0_true_positive_0.png",
+  "cam": "external_efficientnet_b0_true_positive_0_cam.npy",
+  "stem": "4844_0316554037_05_WRI-L2_M011",
+  "truth": 1,
+  "probability_stored": 0.9999343,
+  "probability_recomputed": 0.9999343156814575,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.439005,
+    0.64022,
+    0.219904,
+    0.198603
+   ]
+  ]
+ },
+ {
+  "kind": "true_positive",
+  "selection": "random",
+  "index": 1824,
+  "file": "external_efficientnet_b0_true_positive_1.png",
+  "cam": "external_efficientnet_b0_true_positive_1_cam.npy",
+  "stem": "0550_0521663819_03_WRI-R2_M006",
+  "truth": 1,
+  "probability_stored": 0.9082454,
+  "probability_recomputed": 0.9082455635070801,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.473154,
+    0.597387,
+    0.243848,
+    0.097387
+   ]
+  ]
+ },
+ {
+  "kind": "true_positive",
+  "selection": "random",
+  "index": 13383,
+  "file": "external_efficientnet_b0_true_positive_2.png",
+  "cam": "external_efficientnet_b0_true_positive_2_cam.npy",
+  "stem": "3994_0482391676_02_WRI-L2_M010",
+  "truth": 1,
+  "probability_stored": 0.9907103,
+  "probability_recomputed": 0.9907103180885315,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.522807,
+    0.462963,
+    0.266667,
+    0.093567
+   ]
+  ]
+ },
+ {
+  "kind": "true_positive",
+  "selection": "random",
+  "index": 15735,
+  "file": "external_efficientnet_b0_true_positive_3.png",
+  "cam": "external_efficientnet_b0_true_positive_3_cam.npy",
+  "stem": "4699_0572498515_01_WRI-L1_M011",
+  "truth": 1,
+  "probability_stored": 0.9209695,
+  "probability_recomputed": 0.9209696650505066,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.583333,
+    0.596814,
+    0.254789,
+    0.102941
+   ],
+   [
+    0.271073,
+    0.556373,
+    0.143678,
+    0.063725
+   ]
+  ]
+ },
+ {
+  "kind": "true_negative",
+  "selection": "rule",
+  "index": 7966,
+  "file": "external_efficientnet_b0_true_negative_0.png",
+  "cam": "external_efficientnet_b0_true_negative_0_cam.npy",
+  "stem": "2362_0950187177_01_WRI-L1_F013",
+  "truth": 0,
+  "probability_stored": 0.017628536,
+  "probability_recomputed": 0.017628494650125504,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "true_negative",
+  "selection": "random",
+  "index": 1796,
+  "file": "external_efficientnet_b0_true_negative_1.png",
+  "cam": "external_efficientnet_b0_true_negative_1_cam.npy",
+  "stem": "0543_1175085345_01_WRI-L1_F016",
+  "truth": 0,
+  "probability_stored": 0.24867135,
+  "probability_recomputed": 0.24867144227027893,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "true_negative",
+  "selection": "random",
+  "index": 14034,
+  "file": "external_efficientnet_b0_true_negative_2.png",
+  "cam": "external_efficientnet_b0_true_negative_2_cam.npy",
+  "stem": "4191_0452829540_01_WRI-L1_M014",
+  "truth": 0,
+  "probability_stored": 0.1579074,
+  "probability_recomputed": 0.1579073816537857,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "true_negative",
+  "selection": "random",
+  "index": 17342,
+  "file": "external_efficientnet_b0_true_negative_3.png",
+  "cam": "external_efficientnet_b0_true_negative_3_cam.npy",
+  "stem": "5184_1101130659_01_WRI-R1_F016",
+  "truth": 0,
+  "probability_stored": 0.28886056,
+  "probability_recomputed": 0.2888602018356323,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "false_positive",
+  "selection": "rule",
+  "index": 13044,
+  "file": "external_efficientnet_b0_false_positive_0.png",
+  "cam": "external_efficientnet_b0_false_positive_0_cam.npy",
+  "stem": "3886_0726158458_01_WRI-L2_M018",
+  "truth": 0,
+  "probability_stored": 0.9999906,
+  "probability_recomputed": 0.9999905824661255,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "false_positive",
+  "selection": "random",
+  "index": 10757,
+  "file": "external_efficientnet_b0_false_positive_1.png",
+  "cam": "external_efficientnet_b0_false_positive_1_cam.npy",
+  "stem": "3186_0554549841_01_WRI-R2_M010",
+  "truth": 0,
+  "probability_stored": 0.7536997,
+  "probability_recomputed": 0.7536994814872742,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "false_positive",
+  "selection": "random",
+  "index": 14835,
+  "file": "external_efficientnet_b0_false_positive_2.png",
+  "cam": "external_efficientnet_b0_false_positive_2_cam.npy",
+  "stem": "4441_0455197634_01_WRI-R2_M017",
+  "truth": 0,
+  "probability_stored": 0.98894715,
+  "probability_recomputed": 0.9889471530914307,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "false_positive",
+  "selection": "random",
+  "index": 19844,
+  "file": "external_efficientnet_b0_false_positive_3.png",
+  "cam": "external_efficientnet_b0_false_positive_3_cam.npy",
+  "stem": "5942_0582944868_01_WRI-R1_M011",
+  "truth": 0,
+  "probability_stored": 0.630224,
+  "probability_recomputed": 0.6302244067192078,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "false_negative",
+  "selection": "rule",
+  "index": 6948,
+  "file": "external_efficientnet_b0_false_negative_0.png",
+  "cam": "external_efficientnet_b0_false_negative_0_cam.npy",
+  "stem": "2049_0592215441_06_WRI-L2_M016",
+  "truth": 1,
+  "probability_stored": 0.009478489,
+  "probability_recomputed": 0.009478512220084667,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.485,
+    0.557153,
+    0.35,
+    0.303097
+   ]
+  ]
+ },
+ {
+  "kind": "false_negative",
+  "selection": "random",
+  "index": 2484,
+  "file": "external_efficientnet_b0_false_negative_1.png",
+  "cam": "external_efficientnet_b0_false_negative_1_cam.npy",
+  "stem": "0740_0636791012_01_WRI-R1_M001",
+  "truth": 1,
+  "probability_stored": 0.33132184,
+  "probability_recomputed": 0.3313223421573639,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.403386,
+    0.471139,
+    0.205179,
+    0.084243
+   ]
+  ]
+ },
+ {
+  "kind": "false_negative",
+  "selection": "random",
+  "index": 10030,
+  "file": "external_efficientnet_b0_false_negative_2.png",
+  "cam": "external_efficientnet_b0_false_negative_2_cam.npy",
+  "stem": "2960_0514653374_02_WRI-R1_M012",
+  "truth": 1,
+  "probability_stored": 0.33265963,
+  "probability_recomputed": 0.33265936374664307,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.402266,
+    0.524351,
+    0.229462,
+    0.071429
+   ],
+   [
+    0.689802,
+    0.505682,
+    0.15864,
+    0.061688
+   ]
+  ]
+ },
+ {
+  "kind": "false_negative",
+  "selection": "random",
+  "index": 15715,
+  "file": "external_efficientnet_b0_false_negative_3.png",
+  "cam": "external_efficientnet_b0_false_negative_3_cam.npy",
+  "stem": "4695_0371504130_01_WRI-L1_F009",
+  "truth": 1,
+  "probability_stored": 0.22045566,
+  "probability_recomputed": 0.22045576572418213,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.511647,
+    0.547335,
+    0.231281,
+    0.10386
+   ],
+   [
+    0.265391,
+    0.470129,
+    0.191348,
+    0.065257
+   ]
+  ]
+ }
+]

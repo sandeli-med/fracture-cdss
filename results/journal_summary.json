@@ -1,0 +1,7906 @@
+{
+ "reference_model": "efficientnet_b0",
+ "primary_seed": 42,
+ "n_boot": 2000,
+ "architectures": {
+  "efficientnet_b0": [
+   42,
+   43,
+   44,
+   45,
+   46
+  ],
+  "resnet50": [
+   42,
+   43,
+   44,
+   45,
+   46
+  ],
+  "vgg16": [
+   42,
+   43,
+   44,
+   45,
+   46
+  ]
+ },
+ "checks": [
+  {
+   "check": "efficientnet_b0 seed 42: external threshold is the frozen one",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0 seed 42: external ROC-AUC",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0 seed 43: external threshold is the frozen one",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0 seed 43: external ROC-AUC",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0 seed 44: external threshold is the frozen one",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0 seed 44: external ROC-AUC",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0 seed 45: external threshold is the frozen one",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0 seed 45: external ROC-AUC",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0 seed 46: external threshold is the frozen one",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0 seed 46: external ROC-AUC",
+   "ok": true
+  },
+  {
+   "check": "resnet50 seed 42: external threshold is the frozen one",
+   "ok": true
+  },
+  {
+   "check": "resnet50 seed 42: external ROC-AUC",
+   "ok": true
+  },
+  {
+   "check": "resnet50 seed 43: external threshold is the frozen one",
+   "ok": true
+  },
+  {
+   "check": "resnet50 seed 43: external ROC-AUC",
+   "ok": true
+  },
+  {
+   "check": "resnet50 seed 44: external threshold is the frozen one",
+   "ok": true
+  },
+  {
+   "check": "resnet50 seed 44: external ROC-AUC",
+   "ok": true
+  },
+  {
+   "check": "resnet50 seed 45: external threshold is the frozen one",
+   "ok": true
+  },
+  {
+   "check": "resnet50 seed 45: external ROC-AUC",
+   "ok": true
+  },
+  {
+   "check": "resnet50 seed 46: external threshold is the frozen one",
+   "ok": true
+  },
+  {
+   "check": "resnet50 seed 46: external ROC-AUC",
+   "ok": true
+  },
+  {
+   "check": "vgg16 seed 42: external threshold is the frozen one",
+   "ok": true
+  },
+  {
+   "check": "vgg16 seed 42: external ROC-AUC",
+   "ok": true
+  },
+  {
+   "check": "vgg16 seed 43: external threshold is the frozen one",
+   "ok": true
+  },
+  {
+   "check": "vgg16 seed 43: external ROC-AUC",
+   "ok": true
+  },
+  {
+   "check": "vgg16 seed 44: external threshold is the frozen one",
+   "ok": true
+  },
+  {
+   "check": "vgg16 seed 44: external ROC-AUC",
+   "ok": true
+  },
+  {
+   "check": "vgg16 seed 45: external threshold is the frozen one",
+   "ok": true
+  },
+  {
+   "check": "vgg16 seed 45: external ROC-AUC",
+   "ok": true
+  },
+  {
+   "check": "vgg16 seed 46: external threshold is the frozen one",
+   "ok": true
+  },
+  {
+   "check": "vgg16 seed 46: external ROC-AUC",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0: threshold equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0: internal roc_auc equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0: internal recall_sensitivity equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0: internal specificity equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0: internal accuracy equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0: internal pr_auc equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "resnet50: threshold equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "resnet50: internal roc_auc equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "resnet50: internal recall_sensitivity equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "resnet50: internal specificity equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "resnet50: internal accuracy equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "resnet50: internal pr_auc equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "vgg16: threshold equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "vgg16: internal roc_auc equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "vgg16: internal recall_sensitivity equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "vgg16: internal specificity equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "vgg16: internal accuracy equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "vgg16: internal pr_auc equals the pipeline's",
+   "ok": true
+  },
+  {
+   "check": "external cases of resnet50 and efficientnet_b0 are the same",
+   "ok": true
+  },
+  {
+   "check": "external cases of vgg16 and efficientnet_b0 are the same",
+   "ok": true
+  },
+  {
+   "check": "efficientnet_b0: every external prediction has a dataset.csv row",
+   "ok": true
+  },
+  {
+   "check": "resnet50: every external prediction has a dataset.csv row",
+   "ok": true
+  },
+  {
+   "check": "vgg16: every external prediction has a dataset.csv row",
+   "ok": true
+  }
+ ],
+ "runs": {
+  "efficientnet_b0": {
+   "42": {
+    "threshold": 0.41939095,
+    "triage_threshold": 0.06442315,
+    "internal": {
+     "threshold": 0.41939095,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.867330016583748,
+     "precision": 0.5945945945945946,
+     "recall_sensitivity": 0.8148148148148148,
+     "specificity": 0.8787878787878788,
+     "f1": 0.6875,
+     "confusion_matrix": {
+      "tn": 435,
+      "fp": 60,
+      "fn": 20,
+      "tp": 88
+     },
+     "roc_auc": 0.9258885147774036,
+     "pr_auc": 0.8087139354003001,
+     "prevalence": 0.1791044776119403,
+     "tp": 88,
+     "tn": 435,
+     "fp": 60,
+     "fn": 20,
+     "npv": 0.9560439560439561
+    },
+    "internal_triage": {
+     "threshold": 0.06442315,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.6318407960199005,
+     "precision": 0.32298136645962733,
+     "recall_sensitivity": 0.9629629629629629,
+     "specificity": 0.5595959595959596,
+     "f1": 0.48372093023255813,
+     "confusion_matrix": {
+      "tn": 277,
+      "fp": 218,
+      "fn": 4,
+      "tp": 104
+     },
+     "roc_auc": 0.9258885147774036,
+     "pr_auc": 0.8087139354003001,
+     "prevalence": 0.1791044776119403,
+     "tp": 104,
+     "tn": 277,
+     "fp": 218,
+     "fn": 4,
+     "npv": 0.9857651245551602
+    },
+    "training": {
+     "best_val_auc": 0.9140291806958474,
+     "best_epoch": 17,
+     "epochs_run": 26,
+     "train_seconds": 8237.83
+    },
+    "external": {
+     "threshold": 0.41939095,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6915924632262508,
+     "precision": 0.7040982227953131,
+     "recall_sensitivity": 0.9268634686346864,
+     "specificity": 0.2211893168068467,
+     "f1": 0.8002676267244401,
+     "confusion_matrix": {
+      "tn": 1499,
+      "fp": 5278,
+      "fn": 991,
+      "tp": 12559
+     },
+     "roc_auc": 0.7162372567948787,
+     "pr_auc": 0.8197752651154919,
+     "prevalence": 0.6666010724651941,
+     "tp": 12559,
+     "tn": 1499,
+     "fp": 5278,
+     "fn": 991,
+     "npv": 0.6020080321285141
+    },
+    "external_triage": {
+     "threshold": 0.06442315,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6682737246027451,
+     "precision": 0.6680823744382438,
+     "recall_sensitivity": 0.9983763837638376,
+     "specificity": 0.00826324332300428,
+     "f1": 0.8004970561259209,
+     "confusion_matrix": {
+      "tn": 56,
+      "fp": 6721,
+      "fn": 22,
+      "tp": 13528
+     },
+     "roc_auc": 0.7162372567948787,
+     "pr_auc": 0.8197752651154919,
+     "prevalence": 0.6666010724651941,
+     "tp": 13528,
+     "tn": 56,
+     "fp": 6721,
+     "fn": 22,
+     "npv": 0.717948717948718
+    },
+    "external_ci": {
+     "accuracy": {
+      "mean": 0.6915035991841164,
+      "ci_low": 0.6814921764213215,
+      "ci_high": 0.7013038168017748,
+      "n_valid": 2000
+     },
+     "precision": {
+      "mean": 0.7040070573796053,
+      "ci_low": 0.6920686530491038,
+      "ci_high": 0.7156268967027548,
+      "n_valid": 2000
+     },
+     "recall_sensitivity": {
+      "mean": 0.9268077562402425,
+      "ci_low": 0.9220429373053646,
+      "ci_high": 0.9317317154451316,
+      "n_valid": 2000
+     },
+     "specificity": {
+      "mean": 0.2211997644553129,
+      "ci_low": 0.21149393569798186,
+      "ci_high": 0.23161092651844012,
+      "n_valid": 2000
+     },
+     "f1": {
+      "mean": 0.8001750085815318,
+      "ci_low": 0.7919900976022767,
+      "ci_high": 0.8082877146061654,
+      "n_valid": 2000
+     },
+     "roc_auc": {
+      "mean": 0.7160841148193394,
+      "ci_low": 0.7065478746870372,
+      "ci_high": 0.7252261662075995,
+      "n_valid": 2000
+     },
+     "pr_auc": {
+      "mean": 0.8196968445705063,
+      "ci_low": 0.8059182915155415,
+      "ci_high": 0.8332009372517619,
+      "n_valid": 2000
+     },
+     "n_bootstrap": 2000,
+     "ci_level": 0.95,
+     "resampling_unit": "cluster (6091 groups)",
+     "single_class_replicates_skipped": 0
+    },
+    "external_triage_ci": {
+     "accuracy": {
+      "mean": 0.6681889592862773,
+      "ci_low": 0.656401969534937,
+      "ci_high": 0.6795040944658636,
+      "n_valid": 2000
+     },
+     "precision": {
+      "mean": 0.6680039678739564,
+      "ci_low": 0.6560691866961895,
+      "ci_high": 0.6794860595780903,
+      "n_valid": 2000
+     },
+     "recall_sensitivity": {
+      "mean": 0.9983504038750994,
+      "ci_low": 0.9976165515568609,
+      "ci_high": 0.9990113518786303,
+      "n_valid": 2000
+     },
+     "specificity": {
+      "mean": 0.00830304866802753,
+      "ci_low": 0.0061728173558947205,
+      "ci_high": 0.010458905219540574,
+      "n_valid": 2000
+     },
+     "f1": {
+      "mean": 0.8004170644896242,
+      "ci_low": 0.791813662895914,
+      "ci_high": 0.8086214477227871,
+      "n_valid": 2000
+     },
+     "roc_auc": {
+      "mean": 0.7160841148193394,
+      "ci_low": 0.7065478746870372,
+      "ci_high": 0.7252261662075995,
+      "n_valid": 2000
+     },
+     "pr_auc": {
+      "mean": 0.8196968445705063,
+      "ci_low": 0.8059182915155415,
+      "ci_high": 0.8332009372517619,
+      "n_valid": 2000
+     },
+     "n_bootstrap": 2000,
+     "ci_level": 0.95,
+     "resampling_unit": "cluster (6091 groups)",
+     "single_class_replicates_skipped": 0
+    },
+    "external_n_patients": 6091,
+    "external_excluded_unreadable": 0
+   },
+   "43": {
+    "threshold": 0.3154214,
+    "triage_threshold": 0.059091095,
+    "internal": {
+     "threshold": 0.3154214,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.8291873963515755,
+     "precision": 0.5138121546961326,
+     "recall_sensitivity": 0.8611111111111112,
+     "specificity": 0.8222222222222222,
+     "f1": 0.643598615916955,
+     "confusion_matrix": {
+      "tn": 407,
+      "fp": 88,
+      "fn": 15,
+      "tp": 93
+     },
+     "roc_auc": 0.9278526000748223,
+     "pr_auc": 0.8216325670062702,
+     "prevalence": 0.1791044776119403,
+     "tp": 93,
+     "tn": 407,
+     "fp": 88,
+     "fn": 15,
+     "npv": 0.9644549763033176
+    },
+    "internal_triage": {
+     "threshold": 0.059091095,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.615257048092869,
+     "precision": 0.3132530120481928,
+     "recall_sensitivity": 0.9629629629629629,
+     "specificity": 0.5393939393939394,
+     "f1": 0.4727272727272727,
+     "confusion_matrix": {
+      "tn": 267,
+      "fp": 228,
+      "fn": 4,
+      "tp": 104
+     },
+     "roc_auc": 0.9278526000748223,
+     "pr_auc": 0.8216325670062702,
+     "prevalence": 0.1791044776119403,
+     "tp": 104,
+     "tn": 267,
+     "fp": 228,
+     "fn": 4,
+     "npv": 0.985239852398524
+    },
+    "training": {
+     "best_val_auc": 0.903610175832398,
+     "best_epoch": 16,
+     "epochs_run": 25,
+     "train_seconds": 9414.77
+    },
+    "external": {
+     "threshold": 0.3154214,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.7160427018251586,
+     "precision": 0.7778254036290899,
+     "recall_sensitivity": 0.8035424354243542,
+     "specificity": 0.541094879740298,
+     "f1": 0.7904748076085378,
+     "confusion_matrix": {
+      "tn": 3667,
+      "fp": 3110,
+      "fn": 2662,
+      "tp": 10888
+     },
+     "roc_auc": 0.7707714992156562,
+     "pr_auc": 0.8686332504269054,
+     "prevalence": 0.6666010724651941,
+     "tp": 10888,
+     "tn": 3667,
+     "fp": 3110,
+     "fn": 2662,
+     "npv": 0.5793964291357244
+    },
+    "external_triage": {
+     "threshold": 0.059091095,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6890342893688198,
+     "precision": 0.6876979799553409,
+     "recall_sensitivity": 0.9773431734317343,
+     "specificity": 0.11258669027593331,
+     "f1": 0.8073277044533179,
+     "confusion_matrix": {
+      "tn": 763,
+      "fp": 6014,
+      "fn": 307,
+      "tp": 13243
+     },
+     "roc_auc": 0.7707714992156562,
+     "pr_auc": 0.8686332504269054,
+     "prevalence": 0.6666010724651941,
+     "tp": 13243,
+     "tn": 763,
+     "fp": 6014,
+     "fn": 307,
+     "npv": 0.7130841121495327
+    }
+   },
+   "44": {
+    "threshold": 0.19944496,
+    "triage_threshold": 0.08265789,
+    "internal": {
+     "threshold": 0.19944496,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.7910447761194029,
+     "precision": 0.45714285714285713,
+     "recall_sensitivity": 0.8888888888888888,
+     "specificity": 0.7696969696969697,
+     "f1": 0.6037735849056604,
+     "confusion_matrix": {
+      "tn": 381,
+      "fp": 114,
+      "fn": 12,
+      "tp": 96
+     },
+     "roc_auc": 0.9299850355405911,
+     "pr_auc": 0.83057658865047,
+     "prevalence": 0.1791044776119403,
+     "tp": 96,
+     "tn": 381,
+     "fp": 114,
+     "fn": 12,
+     "npv": 0.9694656488549618
+    },
+    "internal_triage": {
+     "threshold": 0.08265789,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.7296849087893864,
+     "precision": 0.391304347826087,
+     "recall_sensitivity": 0.9166666666666666,
+     "specificity": 0.6888888888888889,
+     "f1": 0.5484764542936288,
+     "confusion_matrix": {
+      "tn": 341,
+      "fp": 154,
+      "fn": 9,
+      "tp": 99
+     },
+     "roc_auc": 0.9299850355405911,
+     "pr_auc": 0.83057658865047,
+     "prevalence": 0.1791044776119403,
+     "tp": 99,
+     "tn": 341,
+     "fp": 154,
+     "fn": 9,
+     "npv": 0.9742857142857143
+    },
+    "training": {
+     "best_val_auc": 0.9121212121212121,
+     "best_epoch": 25,
+     "epochs_run": 34,
+     "train_seconds": 12408.43
+    },
+    "external": {
+     "threshold": 0.19944496,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.7039405716534658,
+     "precision": 0.705097483934212,
+     "recall_sensitivity": 0.9554981549815498,
+     "specificity": 0.20097388224878265,
+     "f1": 0.8114189019804462,
+     "confusion_matrix": {
+      "tn": 1362,
+      "fp": 5415,
+      "fn": 603,
+      "tp": 12947
+     },
+     "roc_auc": 0.7663496512787175,
+     "pr_auc": 0.8614004897726237,
+     "prevalence": 0.6666010724651941,
+     "tp": 12947,
+     "tn": 1362,
+     "fp": 5415,
+     "fn": 603,
+     "npv": 0.6931297709923664
+    },
+    "external_triage": {
+     "threshold": 0.08265789,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6885423328577753,
+     "precision": 0.68641222950989,
+     "recall_sensitivity": 0.9808856088560886,
+     "specificity": 0.10402833111996458,
+     "f1": 0.8076443958314344,
+     "confusion_matrix": {
+      "tn": 705,
+      "fp": 6072,
+      "fn": 259,
+      "tp": 13291
+     },
+     "roc_auc": 0.7663496512787175,
+     "pr_auc": 0.8614004897726237,
+     "prevalence": 0.6666010724651941,
+     "tp": 13291,
+     "tn": 705,
+     "fp": 6072,
+     "fn": 259,
+     "npv": 0.7313278008298755
+    }
+   },
+   "45": {
+    "threshold": 0.27999297,
+    "triage_threshold": 0.1016535,
+    "internal": {
+     "threshold": 0.27999297,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.7927031509121062,
+     "precision": 0.45685279187817257,
+     "recall_sensitivity": 0.8333333333333334,
+     "specificity": 0.7838383838383839,
+     "f1": 0.5901639344262295,
+     "confusion_matrix": {
+      "tn": 388,
+      "fp": 107,
+      "fn": 18,
+      "tp": 90
+     },
+     "roc_auc": 0.9163860830527497,
+     "pr_auc": 0.7912536736507894,
+     "prevalence": 0.1791044776119403,
+     "tp": 90,
+     "tn": 388,
+     "fp": 107,
+     "fn": 18,
+     "npv": 0.9556650246305419
+    },
+    "internal_triage": {
+     "threshold": 0.1016535,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.6882255389718076,
+     "precision": 0.35714285714285715,
+     "recall_sensitivity": 0.9259259259259259,
+     "specificity": 0.6363636363636364,
+     "f1": 0.5154639175257731,
+     "confusion_matrix": {
+      "tn": 315,
+      "fp": 180,
+      "fn": 8,
+      "tp": 100
+     },
+     "roc_auc": 0.9163860830527497,
+     "pr_auc": 0.7912536736507894,
+     "prevalence": 0.1791044776119403,
+     "tp": 100,
+     "tn": 315,
+     "fp": 180,
+     "fn": 8,
+     "npv": 0.9752321981424149
+    },
+    "training": {
+     "best_val_auc": 0.9166105499438832,
+     "best_epoch": 15,
+     "epochs_run": 24,
+     "train_seconds": 8062.65
+    },
+    "external": {
+     "threshold": 0.27999297,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6906085502041619,
+     "precision": 0.6980092718843741,
+     "recall_sensitivity": 0.9445018450184501,
+     "specificity": 0.1829718164379519,
+     "f1": 0.8027599184569547,
+     "confusion_matrix": {
+      "tn": 1240,
+      "fp": 5537,
+      "fn": 752,
+      "tp": 12798
+     },
+     "roc_auc": 0.6966661112826267,
+     "pr_auc": 0.8080780758030354,
+     "prevalence": 0.6666010724651941,
+     "tp": 12798,
+     "tn": 1240,
+     "fp": 5537,
+     "fn": 752,
+     "npv": 0.6224899598393574
+    },
+    "external_triage": {
+     "threshold": 0.1016535,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6766861809416047,
+     "precision": 0.6765866990586091,
+     "recall_sensitivity": 0.9865682656826569,
+     "specificity": 0.057104913678618856,
+     "f1": 0.8026900444337697,
+     "confusion_matrix": {
+      "tn": 387,
+      "fp": 6390,
+      "fn": 182,
+      "tp": 13368
+     },
+     "roc_auc": 0.6966661112826267,
+     "pr_auc": 0.8080780758030354,
+     "prevalence": 0.6666010724651941,
+     "tp": 13368,
+     "tn": 387,
+     "fp": 6390,
+     "fn": 182,
+     "npv": 0.680140597539543
+    }
+   },
+   "46": {
+    "threshold": 0.38792306,
+    "triage_threshold": 0.05471917,
+    "internal": {
+     "threshold": 0.38792306,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.8308457711442786,
+     "precision": 0.5168539325842697,
+     "recall_sensitivity": 0.8518518518518519,
+     "specificity": 0.8262626262626263,
+     "f1": 0.6433566433566433,
+     "confusion_matrix": {
+      "tn": 409,
+      "fp": 86,
+      "fn": 16,
+      "tp": 92
+     },
+     "roc_auc": 0.929685746352413,
+     "pr_auc": 0.8050331287089009,
+     "prevalence": 0.1791044776119403,
+     "tp": 92,
+     "tn": 409,
+     "fp": 86,
+     "fn": 16,
+     "npv": 0.9623529411764706
+    },
+    "internal_triage": {
+     "threshold": 0.05471917,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.6517412935323383,
+     "precision": 0.33653846153846156,
+     "recall_sensitivity": 0.9722222222222222,
+     "specificity": 0.5818181818181818,
+     "f1": 0.5,
+     "confusion_matrix": {
+      "tn": 288,
+      "fp": 207,
+      "fn": 3,
+      "tp": 105
+     },
+     "roc_auc": 0.929685746352413,
+     "pr_auc": 0.8050331287089009,
+     "prevalence": 0.1791044776119403,
+     "tp": 105,
+     "tn": 288,
+     "fp": 207,
+     "fn": 3,
+     "npv": 0.9896907216494846
+    },
+    "training": {
+     "best_val_auc": 0.9133557800224467,
+     "best_epoch": 19,
+     "epochs_run": 28,
+     "train_seconds": 9787.3
+    },
+    "external": {
+     "threshold": 0.38792306,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6944458109903084,
+     "precision": 0.7969571902565348,
+     "recall_sensitivity": 0.726789667896679,
+     "specificity": 0.6297771875461119,
+     "f1": 0.7602578453699772,
+     "confusion_matrix": {
+      "tn": 4268,
+      "fp": 2509,
+      "fn": 3702,
+      "tp": 9848
+     },
+     "roc_auc": 0.7477297751729177,
+     "pr_auc": 0.8483456008093028,
+     "prevalence": 0.6666010724651941,
+     "tp": 9848,
+     "tn": 4268,
+     "fp": 2509,
+     "fn": 3702,
+     "npv": 0.5355081555834379
+    },
+    "external_triage": {
+     "threshold": 0.05471917,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.7099916367393122,
+     "precision": 0.7348303576906559,
+     "recall_sensitivity": 0.8839114391143912,
+     "specificity": 0.36225468496384833,
+     "f1": 0.802505946597876,
+     "confusion_matrix": {
+      "tn": 2455,
+      "fp": 4322,
+      "fn": 1573,
+      "tp": 11977
+     },
+     "roc_auc": 0.7477297751729177,
+     "pr_auc": 0.8483456008093028,
+     "prevalence": 0.6666010724651941,
+     "tp": 11977,
+     "tn": 2455,
+     "fp": 4322,
+     "fn": 1573,
+     "npv": 0.6094836146971202
+    }
+   }
+  },
+  "resnet50": {
+   "42": {
+    "threshold": 0.29470566,
+    "triage_threshold": 0.10733404,
+    "internal": {
+     "threshold": 0.29470566,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.8374792703150912,
+     "precision": 0.5328947368421053,
+     "recall_sensitivity": 0.75,
+     "specificity": 0.8565656565656565,
+     "f1": 0.6230769230769231,
+     "confusion_matrix": {
+      "tn": 424,
+      "fp": 71,
+      "fn": 27,
+      "tp": 81
+     },
+     "roc_auc": 0.8939206883651328,
+     "pr_auc": 0.7627075491532138,
+     "prevalence": 0.1791044776119403,
+     "tp": 81,
+     "tn": 424,
+     "fp": 71,
+     "fn": 27,
+     "npv": 0.9401330376940134
+    },
+    "internal_triage": {
+     "threshold": 0.10733404,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.6102819237147595,
+     "precision": 0.3081570996978852,
+     "recall_sensitivity": 0.9444444444444444,
+     "specificity": 0.5373737373737374,
+     "f1": 0.4646924829157175,
+     "confusion_matrix": {
+      "tn": 266,
+      "fp": 229,
+      "fn": 6,
+      "tp": 102
+     },
+     "roc_auc": 0.8939206883651328,
+     "pr_auc": 0.7627075491532138,
+     "prevalence": 0.1791044776119403,
+     "tp": 102,
+     "tn": 266,
+     "fp": 229,
+     "fn": 6,
+     "npv": 0.9779411764705882
+    },
+    "training": {
+     "best_val_auc": 0.9038533482977927,
+     "best_epoch": 12,
+     "epochs_run": 21,
+     "train_seconds": 14881.08
+    },
+    "external": {
+     "threshold": 0.29470566,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6905101589019531,
+     "precision": 0.7615478849895511,
+     "recall_sensitivity": 0.7799261992619926,
+     "specificity": 0.5117308543603364,
+     "f1": 0.7706274838662631,
+     "confusion_matrix": {
+      "tn": 3468,
+      "fp": 3309,
+      "fn": 2982,
+      "tp": 10568
+     },
+     "roc_auc": 0.7533584944083174,
+     "pr_auc": 0.8623338419481823,
+     "prevalence": 0.6666010724651941,
+     "tp": 10568,
+     "tn": 3468,
+     "fp": 3309,
+     "fn": 2982,
+     "npv": 0.5376744186046511
+    },
+    "external_triage": {
+     "threshold": 0.10733404,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6947901805480395,
+     "precision": 0.7219335347432024,
+     "recall_sensitivity": 0.8817712177121771,
+     "specificity": 0.3209384683488269,
+     "f1": 0.7938870431893688,
+     "confusion_matrix": {
+      "tn": 2175,
+      "fp": 4602,
+      "fn": 1602,
+      "tp": 11948
+     },
+     "roc_auc": 0.7533584944083174,
+     "pr_auc": 0.8623338419481823,
+     "prevalence": 0.6666010724651941,
+     "tp": 11948,
+     "tn": 2175,
+     "fp": 4602,
+     "fn": 1602,
+     "npv": 0.5758538522637013
+    },
+    "external_ci": {
+     "accuracy": {
+      "mean": 0.6904911445678746,
+      "ci_low": 0.6828024806906313,
+      "ci_high": 0.6980731026402839,
+      "n_valid": 2000
+     },
+     "precision": {
+      "mean": 0.7615006591893326,
+      "ci_low": 0.7502486627661402,
+      "ci_high": 0.772520099122894,
+      "n_valid": 2000
+     },
+     "recall_sensitivity": {
+      "mean": 0.7798573680939387,
+      "ci_low": 0.7722208927787622,
+      "ci_high": 0.7872749873636187,
+      "n_valid": 2000
+     },
+     "specificity": {
+      "mean": 0.511865670854464,
+      "ci_low": 0.5011432883992888,
+      "ci_high": 0.5227626254184171,
+      "n_valid": 2000
+     },
+     "f1": {
+      "mean": 0.7705594068685754,
+      "ci_low": 0.7627018562421303,
+      "ci_high": 0.7784669253646633,
+      "n_valid": 2000
+     },
+     "roc_auc": {
+      "mean": 0.7532935381884741,
+      "ci_low": 0.7440809327916496,
+      "ci_high": 0.7622588529912588,
+      "n_valid": 2000
+     },
+     "pr_auc": {
+      "mean": 0.8622403294259612,
+      "ci_low": 0.8506706296763227,
+      "ci_high": 0.8730201949830171,
+      "n_valid": 2000
+     },
+     "n_bootstrap": 2000,
+     "ci_level": 0.95,
+     "resampling_unit": "cluster (6091 groups)",
+     "single_class_replicates_skipped": 0
+    },
+    "external_triage_ci": {
+     "accuracy": {
+      "mean": 0.6947794156722971,
+      "ci_low": 0.6860734619541203,
+      "ci_high": 0.7034928439918501,
+      "n_valid": 2000
+     },
+     "precision": {
+      "mean": 0.7218932667832537,
+      "ci_low": 0.7102504160970461,
+      "ci_high": 0.7331233249454218,
+      "n_valid": 2000
+     },
+     "recall_sensitivity": {
+      "mean": 0.8817338525717858,
+      "ci_low": 0.8759709369999316,
+      "ci_high": 0.8872452268254638,
+      "n_valid": 2000
+     },
+     "specificity": {
+      "mean": 0.3211100805824809,
+      "ci_low": 0.31137026239067056,
+      "ci_high": 0.33102499508783834,
+      "n_valid": 2000
+     },
+     "f1": {
+      "mean": 0.7938359551644456,
+      "ci_low": 0.7860851368277046,
+      "ci_high": 0.8015249595575309,
+      "n_valid": 2000
+     },
+     "roc_auc": {
+      "mean": 0.7532935381884741,
+      "ci_low": 0.7440809327916496,
+      "ci_high": 0.7622588529912588,
+      "n_valid": 2000
+     },
+     "pr_auc": {
+      "mean": 0.8622403294259612,
+      "ci_low": 0.8506706296763227,
+      "ci_high": 0.8730201949830171,
+      "n_valid": 2000
+     },
+     "n_bootstrap": 2000,
+     "ci_level": 0.95,
+     "resampling_unit": "cluster (6091 groups)",
+     "single_class_replicates_skipped": 0
+    },
+    "external_n_patients": 6091,
+    "external_excluded_unreadable": 0
+   },
+   "43": {
+    "threshold": 0.82537806,
+    "triage_threshold": 0.031853054,
+    "internal": {
+     "threshold": 0.82537806,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.8805970149253731,
+     "precision": 0.640625,
+     "recall_sensitivity": 0.7592592592592593,
+     "specificity": 0.907070707070707,
+     "f1": 0.6949152542372882,
+     "confusion_matrix": {
+      "tn": 449,
+      "fp": 46,
+      "fn": 26,
+      "tp": 82
+     },
+     "roc_auc": 0.9071642349420127,
+     "pr_auc": 0.7789921528493267,
+     "prevalence": 0.1791044776119403,
+     "tp": 82,
+     "tn": 449,
+     "fp": 46,
+     "fn": 26,
+     "npv": 0.9452631578947368
+    },
+    "internal_triage": {
+     "threshold": 0.031853054,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.5787728026533997,
+     "precision": 0.29261363636363635,
+     "recall_sensitivity": 0.9537037037037037,
+     "specificity": 0.49696969696969695,
+     "f1": 0.44782608695652176,
+     "confusion_matrix": {
+      "tn": 246,
+      "fp": 249,
+      "fn": 5,
+      "tp": 103
+     },
+     "roc_auc": 0.9071642349420127,
+     "pr_auc": 0.7789921528493267,
+     "prevalence": 0.1791044776119403,
+     "tp": 103,
+     "tn": 246,
+     "fp": 249,
+     "fn": 5,
+     "npv": 0.9800796812749004
+    },
+    "training": {
+     "best_val_auc": 0.9022633744855967,
+     "best_epoch": 20,
+     "epochs_run": 29,
+     "train_seconds": 23230.72
+    },
+    "external": {
+     "threshold": 0.82537806,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.7301126580410292,
+     "precision": 0.817981072555205,
+     "recall_sensitivity": 0.7654612546125461,
+     "specificity": 0.6594363287590379,
+     "f1": 0.7908501715592833,
+     "confusion_matrix": {
+      "tn": 4469,
+      "fp": 2308,
+      "fn": 3178,
+      "tp": 10372
+     },
+     "roc_auc": 0.7964349844029648,
+     "pr_auc": 0.8870034882210819,
+     "prevalence": 0.6666010724651941,
+     "tp": 10372,
+     "tn": 4469,
+     "fp": 2308,
+     "fn": 3178,
+     "npv": 0.5844121877860599
+    },
+    "external_triage": {
+     "threshold": 0.031853054,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6761450287794559,
+     "precision": 0.6757656793985569,
+     "recall_sensitivity": 0.9884132841328414,
+     "specificity": 0.05179282868525897,
+     "f1": 0.8027210884353742,
+     "confusion_matrix": {
+      "tn": 351,
+      "fp": 6426,
+      "fn": 157,
+      "tp": 13393
+     },
+     "roc_auc": 0.7964349844029648,
+     "pr_auc": 0.8870034882210819,
+     "prevalence": 0.6666010724651941,
+     "tp": 13393,
+     "tn": 351,
+     "fp": 6426,
+     "fn": 157,
+     "npv": 0.6909448818897638
+    }
+   },
+   "44": {
+    "threshold": 0.20982863,
+    "triage_threshold": 0.069381796,
+    "internal": {
+     "threshold": 0.20982863,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.8109452736318408,
+     "precision": 0.48404255319148937,
+     "recall_sensitivity": 0.8425925925925926,
+     "specificity": 0.804040404040404,
+     "f1": 0.6148648648648649,
+     "confusion_matrix": {
+      "tn": 398,
+      "fp": 97,
+      "fn": 17,
+      "tp": 91
+     },
+     "roc_auc": 0.9204264870931538,
+     "pr_auc": 0.8197090085358475,
+     "prevalence": 0.1791044776119403,
+     "tp": 91,
+     "tn": 398,
+     "fp": 97,
+     "fn": 17,
+     "npv": 0.9590361445783132
+    },
+    "internal_triage": {
+     "threshold": 0.069381796,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.6683250414593698,
+     "precision": 0.3424657534246575,
+     "recall_sensitivity": 0.9259259259259259,
+     "specificity": 0.6121212121212121,
+     "f1": 0.5,
+     "confusion_matrix": {
+      "tn": 303,
+      "fp": 192,
+      "fn": 8,
+      "tp": 100
+     },
+     "roc_auc": 0.9204264870931538,
+     "pr_auc": 0.8197090085358475,
+     "prevalence": 0.1791044776119403,
+     "tp": 100,
+     "tn": 303,
+     "fp": 192,
+     "fn": 8,
+     "npv": 0.9742765273311897
+    },
+    "training": {
+     "best_val_auc": 0.9118967452300786,
+     "best_epoch": 23,
+     "epochs_run": 32,
+     "train_seconds": 26385.56
+    },
+    "external": {
+     "threshold": 0.20982863,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.7007920499827816,
+     "precision": 0.7482712765957447,
+     "recall_sensitivity": 0.8305535055350554,
+     "specificity": 0.44134572819831785,
+     "f1": 0.7872682756208464,
+     "confusion_matrix": {
+      "tn": 2991,
+      "fp": 3786,
+      "fn": 2296,
+      "tp": 11254
+     },
+     "roc_auc": 0.7424960973381314,
+     "pr_auc": 0.8520507762285916,
+     "prevalence": 0.6666010724651941,
+     "tp": 11254,
+     "tn": 2991,
+     "fp": 3786,
+     "fn": 2296,
+     "npv": 0.5657272555324381
+    },
+    "external_triage": {
+     "threshold": 0.069381796,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.68504944162936,
+     "precision": 0.6997094322753687,
+     "recall_sensitivity": 0.9241328413284133,
+     "specificity": 0.20702375682455365,
+     "f1": 0.7964128983018508,
+     "confusion_matrix": {
+      "tn": 1403,
+      "fp": 5374,
+      "fn": 1028,
+      "tp": 12522
+     },
+     "roc_auc": 0.7424960973381314,
+     "pr_auc": 0.8520507762285916,
+     "prevalence": 0.6666010724651941,
+     "tp": 12522,
+     "tn": 1403,
+     "fp": 5374,
+     "fn": 1028,
+     "npv": 0.5771287535993418
+    }
+   },
+   "45": {
+    "threshold": 0.28295177,
+    "triage_threshold": 0.05163533,
+    "internal": {
+     "threshold": 0.28295177,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.8341625207296849,
+     "precision": 0.5232558139534884,
+     "recall_sensitivity": 0.8333333333333334,
+     "specificity": 0.8343434343434344,
+     "f1": 0.6428571428571429,
+     "confusion_matrix": {
+      "tn": 413,
+      "fp": 82,
+      "fn": 18,
+      "tp": 90
+     },
+     "roc_auc": 0.9143284698840254,
+     "pr_auc": 0.8039748691321421,
+     "prevalence": 0.1791044776119403,
+     "tp": 90,
+     "tn": 413,
+     "fp": 82,
+     "fn": 18,
+     "npv": 0.9582366589327146
+    },
+    "internal_triage": {
+     "threshold": 0.05163533,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.5638474295190713,
+     "precision": 0.2853185595567867,
+     "recall_sensitivity": 0.9537037037037037,
+     "specificity": 0.47878787878787876,
+     "f1": 0.43923240938166314,
+     "confusion_matrix": {
+      "tn": 237,
+      "fp": 258,
+      "fn": 5,
+      "tp": 103
+     },
+     "roc_auc": 0.9143284698840254,
+     "pr_auc": 0.8039748691321421,
+     "prevalence": 0.1791044776119403,
+     "tp": 103,
+     "tn": 237,
+     "fp": 258,
+     "fn": 5,
+     "npv": 0.9793388429752066
+    },
+    "training": {
+     "best_val_auc": 0.8938645716423493,
+     "best_epoch": 15,
+     "epochs_run": 24,
+     "train_seconds": 16080.13
+    },
+    "external": {
+     "threshold": 0.28295177,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6896738328331775,
+     "precision": 0.7012337445815272,
+     "recall_sensitivity": 0.9312177121771218,
+     "specificity": 0.2067286409915892,
+     "f1": 0.8000253613999493,
+     "confusion_matrix": {
+      "tn": 1401,
+      "fp": 5376,
+      "fn": 932,
+      "tp": 12618
+     },
+     "roc_auc": 0.757890390059279,
+     "pr_auc": 0.8703871404161274,
+     "prevalence": 0.6666010724651941,
+     "tp": 12618,
+     "tn": 1401,
+     "fp": 5376,
+     "fn": 932,
+     "npv": 0.6005143591941706
+    },
+    "external_triage": {
+     "threshold": 0.05163533,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6731932897131894,
+     "precision": 0.6725973312009595,
+     "recall_sensitivity": 0.993210332103321,
+     "specificity": 0.03334808912498156,
+     "f1": 0.8020501206829762,
+     "confusion_matrix": {
+      "tn": 226,
+      "fp": 6551,
+      "fn": 92,
+      "tp": 13458
+     },
+     "roc_auc": 0.757890390059279,
+     "pr_auc": 0.8703871404161274,
+     "prevalence": 0.6666010724651941,
+     "tp": 13458,
+     "tn": 226,
+     "fp": 6551,
+     "fn": 92,
+     "npv": 0.710691823899371
+    }
+   },
+   "46": {
+    "threshold": 0.36535883,
+    "triage_threshold": 0.24522136,
+    "internal": {
+     "threshold": 0.36535883,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.7893864013266998,
+     "precision": 0.4558139534883721,
+     "recall_sensitivity": 0.9074074074074074,
+     "specificity": 0.7636363636363637,
+     "f1": 0.6068111455108359,
+     "confusion_matrix": {
+      "tn": 378,
+      "fp": 117,
+      "fn": 10,
+      "tp": 98
+     },
+     "roc_auc": 0.9145903479236812,
+     "pr_auc": 0.768361721830979,
+     "prevalence": 0.1791044776119403,
+     "tp": 98,
+     "tn": 378,
+     "fp": 117,
+     "fn": 10,
+     "npv": 0.9742268041237113
+    },
+    "internal_triage": {
+     "threshold": 0.24522136,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.5953565505804311,
+     "precision": 0.3023255813953488,
+     "recall_sensitivity": 0.9629629629629629,
+     "specificity": 0.5151515151515151,
+     "f1": 0.46017699115044247,
+     "confusion_matrix": {
+      "tn": 255,
+      "fp": 240,
+      "fn": 4,
+      "tp": 104
+     },
+     "roc_auc": 0.9145903479236812,
+     "pr_auc": 0.768361721830979,
+     "prevalence": 0.1791044776119403,
+     "tp": 104,
+     "tn": 255,
+     "fp": 240,
+     "fn": 4,
+     "npv": 0.9845559845559846
+    },
+    "training": {
+     "best_val_auc": 0.8912832023943135,
+     "best_epoch": 12,
+     "epochs_run": 21,
+     "train_seconds": 13342.71
+    },
+    "external": {
+     "threshold": 0.36535883,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6773257244059625,
+     "precision": 0.798633062793678,
+     "recall_sensitivity": 0.6898892988929889,
+     "specificity": 0.6522059908514092,
+     "f1": 0.740289051672936,
+     "confusion_matrix": {
+      "tn": 4420,
+      "fp": 2357,
+      "fn": 4202,
+      "tp": 9348
+     },
+     "roc_auc": 0.7470526422395698,
+     "pr_auc": 0.8674095430683204,
+     "prevalence": 0.6666010724651941,
+     "tp": 9348,
+     "tn": 4420,
+     "fp": 2357,
+     "fn": 4202,
+     "npv": 0.5126420784040826
+    },
+    "external_triage": {
+     "threshold": 0.24522136,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6849018546760466,
+     "precision": 0.7482454311722604,
+     "recall_sensitivity": 0.7946863468634686,
+     "specificity": 0.4653976685849196,
+     "f1": 0.7707669732650944,
+     "confusion_matrix": {
+      "tn": 3154,
+      "fp": 3623,
+      "fn": 2782,
+      "tp": 10768
+     },
+     "roc_auc": 0.7470526422395698,
+     "pr_auc": 0.8674095430683204,
+     "prevalence": 0.6666010724651941,
+     "tp": 10768,
+     "tn": 3154,
+     "fp": 3623,
+     "fn": 2782,
+     "npv": 0.5313342318059299
+    }
+   }
+  },
+  "vgg16": {
+   "42": {
+    "threshold": 0.3747691,
+    "triage_threshold": 0.06135505,
+    "internal": {
+     "threshold": 0.3747691,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.8822553897180763,
+     "precision": 0.6390977443609023,
+     "recall_sensitivity": 0.7870370370370371,
+     "specificity": 0.9030303030303031,
+     "f1": 0.7053941908713693,
+     "confusion_matrix": {
+      "tn": 447,
+      "fp": 48,
+      "fn": 23,
+      "tp": 85
+     },
+     "roc_auc": 0.9174148896371118,
+     "pr_auc": 0.7989204531375403,
+     "prevalence": 0.1791044776119403,
+     "tp": 85,
+     "tn": 447,
+     "fp": 48,
+     "fn": 23,
+     "npv": 0.951063829787234
+    },
+    "internal_triage": {
+     "threshold": 0.06135505,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.6500829187396352,
+     "precision": 0.33114754098360655,
+     "recall_sensitivity": 0.9351851851851852,
+     "specificity": 0.5878787878787879,
+     "f1": 0.4891041162227603,
+     "confusion_matrix": {
+      "tn": 291,
+      "fp": 204,
+      "fn": 7,
+      "tp": 101
+     },
+     "roc_auc": 0.9174148896371118,
+     "pr_auc": 0.7989204531375403,
+     "prevalence": 0.1791044776119403,
+     "tp": 101,
+     "tn": 291,
+     "fp": 204,
+     "fn": 7,
+     "npv": 0.9765100671140939
+    },
+    "training": {
+     "best_val_auc": 0.9260381593714926,
+     "best_epoch": 26,
+     "epochs_run": 35,
+     "train_seconds": 61326.75
+    },
+    "external": {
+     "threshold": 0.3747691,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6880011806956265,
+     "precision": 0.8407071280015126,
+     "recall_sensitivity": 0.656309963099631,
+     "specificity": 0.7513649107274605,
+     "f1": 0.7371518567639257,
+     "confusion_matrix": {
+      "tn": 5092,
+      "fp": 1685,
+      "fn": 4657,
+      "tp": 8893
+     },
+     "roc_auc": 0.7565888312269576,
+     "pr_auc": 0.8470723354975822,
+     "prevalence": 0.6666010724651941,
+     "tp": 8893,
+     "tn": 5092,
+     "fp": 1685,
+     "fn": 4657,
+     "npv": 0.5223099805108217
+    },
+    "external_triage": {
+     "threshold": 0.06135505,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6754562896639937,
+     "precision": 0.6738858600510178,
+     "recall_sensitivity": 0.9943173431734318,
+     "specificity": 0.03792238453593035,
+     "f1": 0.8033270727126375,
+     "confusion_matrix": {
+      "tn": 257,
+      "fp": 6520,
+      "fn": 77,
+      "tp": 13473
+     },
+     "roc_auc": 0.7565888312269576,
+     "pr_auc": 0.8470723354975822,
+     "prevalence": 0.6666010724651941,
+     "tp": 13473,
+     "tn": 257,
+     "fp": 6520,
+     "fn": 77,
+     "npv": 0.7694610778443114
+    },
+    "external_ci": {
+     "accuracy": {
+      "mean": 0.6878834989594586,
+      "ci_low": 0.6800309193011482,
+      "ci_high": 0.696217054674938,
+      "n_valid": 2000
+     },
+     "precision": {
+      "mean": 0.840515636154523,
+      "ci_low": 0.8303504820738176,
+      "ci_high": 0.8507637951451239,
+      "n_valid": 2000
+     },
+     "recall_sensitivity": {
+      "mean": 0.656207304897032,
+      "ci_low": 0.6456372440011175,
+      "ci_high": 0.667248472667628,
+      "n_valid": 2000
+     },
+     "specificity": {
+      "mean": 0.7511683551064522,
+      "ci_low": 0.7381274251735638,
+      "ci_high": 0.7638533641492047,
+      "n_valid": 2000
+     },
+     "f1": {
+      "mean": 0.7370004880289532,
+      "ci_low": 0.7280884478014905,
+      "ci_high": 0.7461629783355492,
+      "n_valid": 2000
+     },
+     "roc_auc": {
+      "mean": 0.7564301656522566,
+      "ci_low": 0.7471153594034262,
+      "ci_high": 0.7657698116382426,
+      "n_valid": 2000
+     },
+     "pr_auc": {
+      "mean": 0.8470710765067243,
+      "ci_low": 0.8321705499363158,
+      "ci_high": 0.8613544213377634,
+      "n_valid": 2000
+     },
+     "n_bootstrap": 2000,
+     "ci_level": 0.95,
+     "resampling_unit": "cluster (6091 groups)",
+     "single_class_replicates_skipped": 0
+    },
+    "external_triage_ci": {
+     "accuracy": {
+      "mean": 0.6753957762809218,
+      "ci_low": 0.6639361977426962,
+      "ci_high": 0.6868064120558133,
+      "n_valid": 2000
+     },
+     "precision": {
+      "mean": 0.6738105721703871,
+      "ci_low": 0.6619381220989528,
+      "ci_high": 0.6854023707461174,
+      "n_valid": 2000
+     },
+     "recall_sensitivity": {
+      "mean": 0.9943410243154903,
+      "ci_low": 0.9928008323790735,
+      "ci_high": 0.9957316567776155,
+      "n_valid": 2000
+     },
+     "specificity": {
+      "mean": 0.03792624176747648,
+      "ci_low": 0.03326836639005723,
+      "ci_high": 0.04251584887343443,
+      "n_valid": 2000
+     },
+     "f1": {
+      "mean": 0.8032663459671076,
+      "ci_low": 0.7948214347253525,
+      "ci_high": 0.8116377261643338,
+      "n_valid": 2000
+     },
+     "roc_auc": {
+      "mean": 0.7564301656522566,
+      "ci_low": 0.7471153594034262,
+      "ci_high": 0.7657698116382426,
+      "n_valid": 2000
+     },
+     "pr_auc": {
+      "mean": 0.8470710765067243,
+      "ci_low": 0.8321705499363158,
+      "ci_high": 0.8613544213377634,
+      "n_valid": 2000
+     },
+     "n_bootstrap": 2000,
+     "ci_level": 0.95,
+     "resampling_unit": "cluster (6091 groups)",
+     "single_class_replicates_skipped": 0
+    },
+    "external_n_patients": 6091,
+    "external_excluded_unreadable": 0
+   },
+   "43": {
+    "threshold": 0.5274827,
+    "triage_threshold": 0.11451486,
+    "internal": {
+     "threshold": 0.5274827,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.8905472636815921,
+     "precision": 0.6693548387096774,
+     "recall_sensitivity": 0.7685185185185185,
+     "specificity": 0.9171717171717172,
+     "f1": 0.7155172413793104,
+     "confusion_matrix": {
+      "tn": 454,
+      "fp": 41,
+      "fn": 25,
+      "tp": 83
+     },
+     "roc_auc": 0.9291806958473625,
+     "pr_auc": 0.818946776613912,
+     "prevalence": 0.1791044776119403,
+     "tp": 83,
+     "tn": 454,
+     "fp": 41,
+     "fn": 25,
+     "npv": 0.9478079331941545
+    },
+    "internal_triage": {
+     "threshold": 0.11451486,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.7081260364842454,
+     "precision": 0.37407407407407406,
+     "recall_sensitivity": 0.9351851851851852,
+     "specificity": 0.6585858585858586,
+     "f1": 0.5343915343915344,
+     "confusion_matrix": {
+      "tn": 326,
+      "fp": 169,
+      "fn": 7,
+      "tp": 101
+     },
+     "roc_auc": 0.9291806958473625,
+     "pr_auc": 0.818946776613912,
+     "prevalence": 0.1791044776119403,
+     "tp": 101,
+     "tn": 326,
+     "fp": 169,
+     "fn": 7,
+     "npv": 0.978978978978979
+    },
+    "training": {
+     "best_val_auc": 0.9339506172839506,
+     "best_epoch": 18,
+     "epochs_run": 27,
+     "train_seconds": 43242.33
+    },
+    "external": {
+     "threshold": 0.5274827,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.7257834407438383,
+     "precision": 0.8723622782446312,
+     "recall_sensitivity": 0.689520295202952,
+     "specificity": 0.7982883281688062,
+     "f1": 0.7702390766694147,
+     "confusion_matrix": {
+      "tn": 5410,
+      "fp": 1367,
+      "fn": 4207,
+      "tp": 9343
+     },
+     "roc_auc": 0.7994633247793301,
+     "pr_auc": 0.887711435799112,
+     "prevalence": 0.6666010724651941,
+     "tp": 9343,
+     "tn": 5410,
+     "fp": 1367,
+     "fn": 4207,
+     "npv": 0.562545492357284
+    },
+    "external_triage": {
+     "threshold": 0.11451486,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.7164854626850986,
+     "precision": 0.7402060583626381,
+     "recall_sensitivity": 0.8854612546125461,
+     "specificity": 0.37863361369337467,
+     "f1": 0.8063442992036023,
+     "confusion_matrix": {
+      "tn": 2566,
+      "fp": 4211,
+      "fn": 1552,
+      "tp": 11998
+     },
+     "roc_auc": 0.7994633247793301,
+     "pr_auc": 0.887711435799112,
+     "prevalence": 0.6666010724651941,
+     "tp": 11998,
+     "tn": 2566,
+     "fp": 4211,
+     "fn": 1552,
+     "npv": 0.6231180184555609
+    }
+   },
+   "44": {
+    "threshold": 0.9065495,
+    "triage_threshold": 0.6389241,
+    "internal": {
+     "threshold": 0.9065495,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.8689883913764511,
+     "precision": 0.60431654676259,
+     "recall_sensitivity": 0.7777777777777778,
+     "specificity": 0.8888888888888888,
+     "f1": 0.680161943319838,
+     "confusion_matrix": {
+      "tn": 440,
+      "fp": 55,
+      "fn": 24,
+      "tp": 84
+     },
+     "roc_auc": 0.9242611298166854,
+     "pr_auc": 0.784409065747903,
+     "prevalence": 0.1791044776119403,
+     "tp": 84,
+     "tn": 440,
+     "fp": 55,
+     "fn": 24,
+     "npv": 0.9482758620689655
+    },
+    "internal_triage": {
+     "threshold": 0.6389241,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.7694859038142621,
+     "precision": 0.43171806167400884,
+     "recall_sensitivity": 0.9074074074074074,
+     "specificity": 0.7393939393939394,
+     "f1": 0.5850746268656717,
+     "confusion_matrix": {
+      "tn": 366,
+      "fp": 129,
+      "fn": 10,
+      "tp": 98
+     },
+     "roc_auc": 0.9242611298166854,
+     "pr_auc": 0.784409065747903,
+     "prevalence": 0.1791044776119403,
+     "tp": 98,
+     "tn": 366,
+     "fp": 129,
+     "fn": 10,
+     "npv": 0.973404255319149
+    },
+    "training": {
+     "best_val_auc": 0.932566404788627,
+     "best_epoch": 18,
+     "epochs_run": 27,
+     "train_seconds": 40087.51
+    },
+    "external": {
+     "threshold": 0.9065495,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.7216510060510651,
+     "precision": 0.7763692393892702,
+     "recall_sensitivity": 0.8180811808118081,
+     "specificity": 0.5288475726722739,
+     "f1": 0.7966796032772747,
+     "confusion_matrix": {
+      "tn": 3584,
+      "fp": 3193,
+      "fn": 2465,
+      "tp": 11085
+     },
+     "roc_auc": 0.7772619076788378,
+     "pr_auc": 0.8650498552448745,
+     "prevalence": 0.6666010724651941,
+     "tp": 11085,
+     "tn": 3584,
+     "fp": 3193,
+     "fn": 2465,
+     "npv": 0.5924946272111092
+    },
+    "external_triage": {
+     "threshold": 0.6389241,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6951345501057706,
+     "precision": 0.7015293537247164,
+     "recall_sensitivity": 0.9445018450184501,
+     "specificity": 0.19654714475431606,
+     "f1": 0.8050828798792187,
+     "confusion_matrix": {
+      "tn": 1332,
+      "fp": 5445,
+      "fn": 752,
+      "tp": 12798
+     },
+     "roc_auc": 0.7772619076788378,
+     "pr_auc": 0.8650498552448745,
+     "prevalence": 0.6666010724651941,
+     "tp": 12798,
+     "tn": 1332,
+     "fp": 5445,
+     "fn": 752,
+     "npv": 0.6391554702495201
+    }
+   },
+   "45": {
+    "threshold": 0.44412047,
+    "triage_threshold": 0.098850586,
+    "internal": {
+     "threshold": 0.44412047,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.8524046434494196,
+     "precision": 0.5605095541401274,
+     "recall_sensitivity": 0.8148148148148148,
+     "specificity": 0.8606060606060606,
+     "f1": 0.6641509433962264,
+     "confusion_matrix": {
+      "tn": 426,
+      "fp": 69,
+      "fn": 20,
+      "tp": 88
+     },
+     "roc_auc": 0.9255144032921812,
+     "pr_auc": 0.8235267430854223,
+     "prevalence": 0.1791044776119403,
+     "tp": 88,
+     "tn": 426,
+     "fp": 69,
+     "fn": 20,
+     "npv": 0.9551569506726457
+    },
+    "internal_triage": {
+     "threshold": 0.098850586,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.5588723051409619,
+     "precision": 0.28763440860215056,
+     "recall_sensitivity": 0.9907407407407407,
+     "specificity": 0.46464646464646464,
+     "f1": 0.44583333333333336,
+     "confusion_matrix": {
+      "tn": 230,
+      "fp": 265,
+      "fn": 1,
+      "tp": 107
+     },
+     "roc_auc": 0.9255144032921812,
+     "pr_auc": 0.8235267430854223,
+     "prevalence": 0.1791044776119403,
+     "tp": 107,
+     "tn": 230,
+     "fp": 265,
+     "fn": 1,
+     "npv": 0.9956709956709957
+    },
+    "training": {
+     "best_val_auc": 0.9192106247661803,
+     "best_epoch": 22,
+     "epochs_run": 31,
+     "train_seconds": 51652.07
+    },
+    "external": {
+     "threshold": 0.44412047,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6991193978452305,
+     "precision": 0.7140882386821795,
+     "recall_sensitivity": 0.9149815498154982,
+     "specificity": 0.26752250258226357,
+     "f1": 0.802148033126294,
+     "confusion_matrix": {
+      "tn": 1813,
+      "fp": 4964,
+      "fn": 1152,
+      "tp": 12398
+     },
+     "roc_auc": 0.776901125850568,
+     "pr_auc": 0.8697344093030327,
+     "prevalence": 0.6666010724651941,
+     "tp": 12398,
+     "tn": 1813,
+     "fp": 4964,
+     "fn": 1152,
+     "npv": 0.6114671163575042
+    },
+    "external_triage": {
+     "threshold": 0.098850586,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6694052245781473,
+     "precision": 0.6691766570890716,
+     "recall_sensitivity": 0.9969003690036901,
+     "specificity": 0.014608233731739707,
+     "f1": 0.800806260374674,
+     "confusion_matrix": {
+      "tn": 99,
+      "fp": 6678,
+      "fn": 42,
+      "tp": 13508
+     },
+     "roc_auc": 0.776901125850568,
+     "pr_auc": 0.8697344093030327,
+     "prevalence": 0.6666010724651941,
+     "tp": 13508,
+     "tn": 99,
+     "fp": 6678,
+     "fn": 42,
+     "npv": 0.7021276595744681
+    }
+   },
+   "46": {
+    "threshold": 0.46666673,
+    "triage_threshold": 0.14559849,
+    "internal": {
+     "threshold": 0.46666673,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.8706467661691543,
+     "precision": 0.5974025974025974,
+     "recall_sensitivity": 0.8518518518518519,
+     "specificity": 0.8747474747474747,
+     "f1": 0.7022900763358778,
+     "confusion_matrix": {
+      "tn": 433,
+      "fp": 62,
+      "fn": 16,
+      "tp": 92
+     },
+     "roc_auc": 0.9354844743733634,
+     "pr_auc": 0.8353396397660049,
+     "prevalence": 0.1791044776119403,
+     "tp": 92,
+     "tn": 433,
+     "fp": 62,
+     "fn": 16,
+     "npv": 0.9643652561247216
+    },
+    "internal_triage": {
+     "threshold": 0.14559849,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.6716417910447762,
+     "precision": 0.34797297297297297,
+     "recall_sensitivity": 0.9537037037037037,
+     "specificity": 0.6101010101010101,
+     "f1": 0.5099009900990099,
+     "confusion_matrix": {
+      "tn": 302,
+      "fp": 193,
+      "fn": 5,
+      "tp": 103
+     },
+     "roc_auc": 0.9354844743733634,
+     "pr_auc": 0.8353396397660049,
+     "prevalence": 0.1791044776119403,
+     "tp": 103,
+     "tn": 302,
+     "fp": 193,
+     "fn": 5,
+     "npv": 0.9837133550488599
+    },
+    "training": {
+     "best_val_auc": 0.9199962588851478,
+     "best_epoch": 23,
+     "epochs_run": 32,
+     "train_seconds": 47488.98
+    },
+    "external": {
+     "threshold": 0.46666673,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.7329168101539824,
+     "precision": 0.7924800115248866,
+     "recall_sensitivity": 0.8119557195571956,
+     "specificity": 0.5748856426147263,
+     "f1": 0.8020996609922356,
+     "confusion_matrix": {
+      "tn": 3896,
+      "fp": 2881,
+      "fn": 2548,
+      "tp": 11002
+     },
+     "roc_auc": 0.7908086173823226,
+     "pr_auc": 0.8754312851188333,
+     "prevalence": 0.6666010724651941,
+     "tp": 11002,
+     "tn": 3896,
+     "fp": 2881,
+     "fn": 2548,
+     "npv": 0.6045934202358784
+    },
+    "external_triage": {
+     "threshold": 0.14559849,
+     "n": 20327,
+     "n_positive": 13550,
+     "accuracy": 0.6944458109903084,
+     "precision": 0.6998529491857742,
+     "recall_sensitivity": 0.948339483394834,
+     "specificity": 0.1868083222664896,
+     "f1": 0.8053649211870515,
+     "confusion_matrix": {
+      "tn": 1266,
+      "fp": 5511,
+      "fn": 700,
+      "tp": 12850
+     },
+     "roc_auc": 0.7908086173823226,
+     "pr_auc": 0.8754312851188333,
+     "prevalence": 0.6666010724651941,
+     "tp": 12850,
+     "tn": 1266,
+     "fp": 5511,
+     "fn": 700,
+     "npv": 0.6439471007121058
+    }
+   }
+  }
+ },
+ "pipeline": {
+  "all_models": {
+   "LogisticRegression": {
+    "metrics": {
+     "threshold": 0.3960857391357422,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.48092868988391374,
+     "precision": 0.21288515406162464,
+     "recall_sensitivity": 0.7037037037037037,
+     "specificity": 0.43232323232323233,
+     "f1": 0.32688172043010755,
+     "confusion_matrix": {
+      "tn": 214,
+      "fp": 281,
+      "fn": 32,
+      "tp": 76
+     },
+     "roc_auc": 0.6348858959970071,
+     "pr_auc": 0.28109957401869856,
+     "prevalence": 0.1791044776119403
+    },
+    "ci": {
+     "accuracy": {
+      "mean": 0.481150912106136,
+      "ci_low": 0.44112769485903813,
+      "ci_high": 0.5223880597014925,
+      "n_valid": 2000
+     },
+     "precision": {
+      "mean": 0.2130288602600527,
+      "ci_low": 0.1878267973856209,
+      "ci_high": 0.2374328298301086,
+      "n_valid": 2000
+     },
+     "recall_sensitivity": {
+      "mean": 0.7035462962962963,
+      "ci_low": 0.6111111111111112,
+      "ci_high": 0.7870370370370371,
+      "n_valid": 2000
+     },
+     "specificity": {
+      "mean": 0.4326282828282828,
+      "ci_low": 0.3878787878787879,
+      "ci_high": 0.4808080808080808,
+      "n_valid": 2000
+     },
+     "f1": {
+      "mean": 0.32696274474917275,
+      "ci_low": 0.28824833702882485,
+      "ci_high": 0.3632387458153323,
+      "n_valid": 2000
+     },
+     "roc_auc": {
+      "mean": 0.6349680882903106,
+      "ci_low": 0.5741975308641974,
+      "ci_high": 0.6935119715675271,
+      "n_valid": 2000
+     },
+     "pr_auc": {
+      "mean": 0.28951252164584496,
+      "ci_low": 0.23343536912856688,
+      "ci_high": 0.35535280902024874,
+      "n_valid": 2000
+     },
+     "n_bootstrap": 2000,
+     "ci_level": 0.95
+    },
+    "threshold": 0.3960857391357422
+   },
+   "RandomForest": {
+    "metrics": {
+     "threshold": 0.2821333333333334,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.6550580431177446,
+     "precision": 0.3046875,
+     "recall_sensitivity": 0.7222222222222222,
+     "specificity": 0.6404040404040404,
+     "f1": 0.42857142857142855,
+     "confusion_matrix": {
+      "tn": 317,
+      "fp": 178,
+      "fn": 30,
+      "tp": 78
+     },
+     "roc_auc": 0.742068836513281,
+     "pr_auc": 0.4793162216246888,
+     "prevalence": 0.1791044776119403
+    },
+    "ci": {
+     "accuracy": {
+      "mean": 0.6557728026533997,
+      "ci_low": 0.6169154228855721,
+      "ci_high": 0.693200663349917,
+      "n_valid": 2000
+     },
+     "precision": {
+      "mean": 0.30540040409622876,
+      "ci_low": 0.26965893696708904,
+      "ci_high": 0.34100067613252194,
+      "n_valid": 2000
+     },
+     "recall_sensitivity": {
+      "mean": 0.7216018518518519,
+      "ci_low": 0.6386574074074077,
+      "ci_high": 0.8055555555555556,
+      "n_valid": 2000
+     },
+     "specificity": {
+      "mean": 0.641410101010101,
+      "ci_low": 0.597979797979798,
+      "ci_high": 0.6828282828282828,
+      "n_valid": 2000
+     },
+     "f1": {
+      "mean": 0.42898034621330033,
+      "ci_low": 0.38146499164496367,
+      "ci_high": 0.4745833727866679,
+      "n_valid": 2000
+     },
+     "roc_auc": {
+      "mean": 0.742868621399177,
+      "ci_low": 0.6860213243546577,
+      "ci_high": 0.7968027497194164,
+      "n_valid": 2000
+     },
+     "pr_auc": {
+      "mean": 0.48506390640091757,
+      "ci_low": 0.4005503294763727,
+      "ci_high": 0.569753530633638,
+      "n_valid": 2000
+     },
+     "n_bootstrap": 2000,
+     "ci_level": 0.95
+    },
+    "threshold": 0.2821333333333334
+   },
+   "efficientnet_b0": {
+    "metrics": {
+     "threshold": 0.41939095,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.867330016583748,
+     "precision": 0.5945945945945946,
+     "recall_sensitivity": 0.8148148148148148,
+     "specificity": 0.8787878787878788,
+     "f1": 0.6875,
+     "confusion_matrix": {
+      "tn": 435,
+      "fp": 60,
+      "fn": 20,
+      "tp": 88
+     },
+     "roc_auc": 0.9258885147774036,
+     "pr_auc": 0.8087139354003001,
+     "prevalence": 0.1791044776119403
+    },
+    "ci": {
+     "accuracy": {
+      "mean": 0.8675389718076285,
+      "ci_low": 0.8407960199004975,
+      "ci_high": 0.8938640132669984,
+      "n_valid": 2000
+     },
+     "precision": {
+      "mean": 0.5962352518431969,
+      "ci_low": 0.5379746835443038,
+      "ci_high": 0.6594241443108233,
+      "n_valid": 2000
+     },
+     "recall_sensitivity": {
+      "mean": 0.8148009259259259,
+      "ci_low": 0.7407407407407407,
+      "ci_high": 0.8796296296296297,
+      "n_valid": 2000
+     },
+     "specificity": {
+      "mean": 0.8790454545454546,
+      "ci_low": 0.8484848484848485,
+      "ci_high": 0.907070707070707,
+      "n_valid": 2000
+     },
+     "f1": {
+      "mean": 0.6880715170074286,
+      "ci_low": 0.6324110671936759,
+      "ci_high": 0.744,
+      "n_valid": 2000
+     },
+     "roc_auc": {
+      "mean": 0.9263274691358026,
+      "ci_low": 0.8983132248410026,
+      "ci_high": 0.9514969135802469,
+      "n_valid": 2000
+     },
+     "pr_auc": {
+      "mean": 0.8109014331959447,
+      "ci_low": 0.7516397932391883,
+      "ci_high": 0.864433114901715,
+      "n_valid": 2000
+     },
+     "n_bootstrap": 2000,
+     "ci_level": 0.95
+    },
+    "threshold": 0.41939095
+   },
+   "resnet50": {
+    "metrics": {
+     "threshold": 0.29470566,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.8374792703150912,
+     "precision": 0.5328947368421053,
+     "recall_sensitivity": 0.75,
+     "specificity": 0.8565656565656565,
+     "f1": 0.6230769230769231,
+     "confusion_matrix": {
+      "tn": 424,
+      "fp": 71,
+      "fn": 27,
+      "tp": 81
+     },
+     "roc_auc": 0.8939206883651328,
+     "pr_auc": 0.7627075491532138,
+     "prevalence": 0.1791044776119403
+    },
+    "ci": {
+     "accuracy": {
+      "mean": 0.8379635157545606,
+      "ci_low": 0.8076285240464345,
+      "ci_high": 0.867330016583748,
+      "n_valid": 2000
+     },
+     "precision": {
+      "mean": 0.5348223584086464,
+      "ci_low": 0.47368421052631576,
+      "ci_high": 0.5946233467510063,
+      "n_valid": 2000
+     },
+     "recall_sensitivity": {
+      "mean": 0.7511157407407408,
+      "ci_low": 0.6666666666666666,
+      "ci_high": 0.8333333333333334,
+      "n_valid": 2000
+     },
+     "specificity": {
+      "mean": 0.8569121212121213,
+      "ci_low": 0.8242424242424242,
+      "ci_high": 0.8868686868686869,
+      "n_valid": 2000
+     },
+     "f1": {
+      "mean": 0.6242696573758424,
+      "ci_low": 0.5617815859671814,
+      "ci_high": 0.6848249027237354,
+      "n_valid": 2000
+     },
+     "roc_auc": {
+      "mean": 0.894229012345679,
+      "ci_low": 0.8591816311260756,
+      "ci_high": 0.9271048447437337,
+      "n_valid": 2000
+     },
+     "pr_auc": {
+      "mean": 0.7642275743702088,
+      "ci_low": 0.6976369509450236,
+      "ci_high": 0.8237920715449126,
+      "n_valid": 2000
+     },
+     "n_bootstrap": 2000,
+     "ci_level": 0.95
+    },
+    "threshold": 0.29470566
+   },
+   "vgg16": {
+    "metrics": {
+     "threshold": 0.3747691,
+     "n": 603,
+     "n_positive": 108,
+     "accuracy": 0.8822553897180763,
+     "precision": 0.6390977443609023,
+     "recall_sensitivity": 0.7870370370370371,
+     "specificity": 0.9030303030303031,
+     "f1": 0.7053941908713693,
+     "confusion_matrix": {
+      "tn": 447,
+      "fp": 48,
+      "fn": 23,
+      "tp": 85
+     },
+     "roc_auc": 0.9174148896371118,
+     "pr_auc": 0.7989204531375403,
+     "prevalence": 0.1791044776119403
+    },
+    "ci": {
+     "accuracy": {
+      "mean": 0.8821517412935322,
+      "ci_low": 0.8557213930348259,
+      "ci_high": 0.9071310116086235,
+      "n_valid": 2000
+     },
+     "precision": {
+      "mean": 0.6398088449936882,
+      "ci_low": 0.5743210549258937,
+      "ci_high": 0.706359649122807,
+      "n_valid": 2000
+     },
+     "recall_sensitivity": {
+      "mean": 0.7876342592592593,
+      "ci_low": 0.7037037037037037,
+      "ci_high": 0.8611111111111112,
+      "n_valid": 2000
+     },
+     "specificity": {
+      "mean": 0.9027737373737373,
+      "ci_low": 0.8767676767676768,
+      "ci_high": 0.9272727272727272,
+      "n_valid": 2000
+     },
+     "f1": {
+      "mean": 0.705489482745812,
+      "ci_low": 0.6422764227642277,
+      "ci_high": 0.765445232466509,
+      "n_valid": 2000
+     },
+     "roc_auc": {
+      "mean": 0.9175551440329218,
+      "ci_low": 0.8850163673774784,
+      "ci_high": 0.9472890946502057,
+      "n_valid": 2000
+     },
+     "pr_auc": {
+      "mean": 0.8004651105680147,
+      "ci_low": 0.7339600224987479,
+      "ci_high": 0.8605894488911761,
+      "n_valid": 2000
+     },
+     "n_bootstrap": 2000,
+     "ci_level": 0.95
+    },
+    "threshold": 0.3747691
+   },
+   "reference": "efficientnet_b0",
+   "comparisons": {
+    "efficientnet_b0_vs_LogisticRegression": {
+     "delong": {
+      "auc_a": 0.9258885147774035,
+      "auc_b": 0.6348858959970071,
+      "difference": 0.29100261878039646,
+      "z": 9.205862146384403,
+      "p_value": 3.3893927311994754e-20,
+      "test": "DeLong (paired, two-sided)"
+     },
+     "mcnemar": {
+      "b01": 266,
+      "b10": 33,
+      "p_value": 2.0521701355254326e-46,
+      "test": "McNemar (exact)"
+     }
+    },
+    "efficientnet_b0_vs_RandomForest": {
+     "delong": {
+      "auc_a": 0.9258885147774035,
+      "auc_b": 0.7420688365132809,
+      "difference": 0.1838196782641226,
+      "z": 6.793256174393466,
+      "p_value": 1.0963045357904567e-11,
+      "test": "DeLong (paired, two-sided)"
+     },
+     "mcnemar": {
+      "b01": 162,
+      "b10": 34,
+      "p_value": 3.512558889285825e-21,
+      "test": "McNemar (exact)"
+     }
+    },
+    "efficientnet_b0_vs_resnet50": {
+     "delong": {
+      "auc_a": 0.9258885147774035,
+      "auc_b": 0.8939206883651328,
+      "difference": 0.031967826412270695,
+      "z": 2.4365710072407487,
+      "p_value": 0.014827258045315336,
+      "test": "DeLong (paired, two-sided)"
+     },
+     "mcnemar": {
+      "b01": 57,
+      "b10": 39,
+      "p_value": 0.08219306855694346,
+      "test": "McNemar (exact)"
+     }
+    },
+    "efficientnet_b0_vs_vgg16": {
+     "delong": {
+      "auc_a": 0.9258885147774035,
+      "auc_b": 0.9174148896371118,
+      "difference": 0.008473625140291707,
+      "z": 0.6789775702385848,
+      "p_value": 0.4971520739176327,
+      "test": "DeLong (paired, two-sided)"
+     },
+     "mcnemar": {
+      "b01": 29,
+      "b10": 38,
+      "p_value": 0.3284320626971897,
+      "test": "McNemar (exact)"
+     }
+    }
+   }
+  }
+ },
+ "seeds": {
+  "efficientnet_b0": {
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "internal": {
+    "roc_auc": {
+     "n": 5,
+     "mean": 0.9259595959595959,
+     "sd": 0.005597522377409713,
+     "min": 0.9163860830527497,
+     "max": 0.9299850355405911,
+     "values": [
+      0.9258885147774036,
+      0.9278526000748223,
+      0.9299850355405911,
+      0.9163860830527497,
+      0.929685746352413
+     ]
+    },
+    "recall_sensitivity": {
+     "n": 5,
+     "mean": 0.85,
+     "sd": 0.02808472386685759,
+     "min": 0.8148148148148148,
+     "max": 0.8888888888888888,
+     "values": [
+      0.8148148148148148,
+      0.8611111111111112,
+      0.8888888888888888,
+      0.8333333333333334,
+      0.8518518518518519
+     ]
+    },
+    "specificity": {
+     "n": 5,
+     "mean": 0.8161616161616161,
+     "sd": 0.0426162083024828,
+     "min": 0.7696969696969697,
+     "max": 0.8787878787878788,
+     "values": [
+      0.8787878787878788,
+      0.8222222222222222,
+      0.7696969696969697,
+      0.7838383838383839,
+      0.8262626262626263
+     ]
+    }
+   },
+   "external": {
+    "roc_auc": {
+     "n": 5,
+     "mean": 0.7395508587489594,
+     "sd": 0.03218083260031624,
+     "min": 0.6966661112826267,
+     "max": 0.7707714992156562,
+     "values": [
+      0.7162372567948787,
+      0.7707714992156562,
+      0.7663496512787175,
+      0.6966661112826267,
+      0.7477297751729177
+     ]
+    },
+    "recall_sensitivity": {
+     "n": 5,
+     "mean": 0.8714391143911439,
+     "sd": 0.10125384602681256,
+     "min": 0.726789667896679,
+     "max": 0.9554981549815498,
+     "values": [
+      0.9268634686346864,
+      0.8035424354243542,
+      0.9554981549815498,
+      0.9445018450184501,
+      0.726789667896679
+     ]
+    },
+    "specificity": {
+     "n": 5,
+     "mean": 0.35520141655599824,
+     "sd": 0.21292994390406322,
+     "min": 0.1829718164379519,
+     "max": 0.6297771875461119,
+     "values": [
+      0.2211893168068467,
+      0.541094879740298,
+      0.20097388224878265,
+      0.1829718164379519,
+      0.6297771875461119
+     ]
+    }
+   }
+  },
+  "resnet50": {
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "internal": {
+    "roc_auc": {
+     "n": 5,
+     "mean": 0.9100860456416011,
+     "sd": 0.010186601316854227,
+     "min": 0.8939206883651328,
+     "max": 0.9204264870931538,
+     "values": [
+      0.8939206883651328,
+      0.9071642349420127,
+      0.9204264870931538,
+      0.9143284698840254,
+      0.9145903479236812
+     ]
+    },
+    "recall_sensitivity": {
+     "n": 5,
+     "mean": 0.8185185185185186,
+     "sd": 0.06501292474645169,
+     "min": 0.75,
+     "max": 0.9074074074074074,
+     "values": [
+      0.75,
+      0.7592592592592593,
+      0.8425925925925926,
+      0.8333333333333334,
+      0.9074074074074074
+     ]
+    },
+    "specificity": {
+     "n": 5,
+     "mean": 0.8331313131313131,
+     "sd": 0.05406824544776172,
+     "min": 0.7636363636363637,
+     "max": 0.907070707070707,
+     "values": [
+      0.8565656565656565,
+      0.907070707070707,
+      0.804040404040404,
+      0.8343434343434344,
+      0.7636363636363637
+     ]
+    }
+   },
+   "external": {
+    "roc_auc": {
+     "n": 5,
+     "mean": 0.7594465216896525,
+     "sd": 0.021497425015820183,
+     "min": 0.7424960973381314,
+     "max": 0.7964349844029648,
+     "values": [
+      0.7533584944083174,
+      0.7964349844029648,
+      0.7424960973381314,
+      0.757890390059279,
+      0.7470526422395698
+     ]
+    },
+    "recall_sensitivity": {
+     "n": 5,
+     "mean": 0.7994095940959409,
+     "sd": 0.08926100870635933,
+     "min": 0.6898892988929889,
+     "max": 0.9312177121771218,
+     "values": [
+      0.7799261992619926,
+      0.7654612546125461,
+      0.8305535055350554,
+      0.9312177121771218,
+      0.6898892988929889
+     ]
+    },
+    "specificity": {
+     "n": 5,
+     "mean": 0.4942895086321381,
+     "sd": 0.18574820630369243,
+     "min": 0.2067286409915892,
+     "max": 0.6594363287590379,
+     "values": [
+      0.5117308543603364,
+      0.6594363287590379,
+      0.44134572819831785,
+      0.2067286409915892,
+      0.6522059908514092
+     ]
+    }
+   }
+  },
+  "vgg16": {
+   "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+   ],
+   "internal": {
+    "roc_auc": {
+     "n": 5,
+     "mean": 0.9263711185933408,
+     "sd": 0.006639785929923379,
+     "min": 0.9174148896371118,
+     "max": 0.9354844743733634,
+     "values": [
+      0.9174148896371118,
+      0.9291806958473625,
+      0.9242611298166854,
+      0.9255144032921812,
+      0.9354844743733634
+     ]
+    },
+    "recall_sensitivity": {
+     "n": 5,
+     "mean": 0.8,
+     "sd": 0.033767745423723086,
+     "min": 0.7685185185185185,
+     "max": 0.8518518518518519,
+     "values": [
+      0.7870370370370371,
+      0.7685185185185185,
+      0.7777777777777778,
+      0.8148148148148148,
+      0.8518518518518519
+     ]
+    },
+    "specificity": {
+     "n": 5,
+     "mean": 0.8888888888888887,
+     "sd": 0.022359539011291594,
+     "min": 0.8606060606060606,
+     "max": 0.9171717171717172,
+     "values": [
+      0.9030303030303031,
+      0.9171717171717172,
+      0.8888888888888888,
+      0.8606060606060606,
+      0.8747474747474747
+     ]
+    }
+   },
+   "external": {
+    "roc_auc": {
+     "n": 5,
+     "mean": 0.7802047613836031,
+     "sd": 0.016283585131468704,
+     "min": 0.7565888312269576,
+     "max": 0.7994633247793301,
+     "values": [
+      0.7565888312269576,
+      0.7994633247793301,
+      0.7772619076788378,
+      0.776901125850568,
+      0.7908086173823226
+     ]
+    },
+    "recall_sensitivity": {
+     "n": 5,
+     "mean": 0.778169741697417,
+     "sd": 0.10507189933128923,
+     "min": 0.656309963099631,
+     "max": 0.9149815498154982,
+     "values": [
+      0.656309963099631,
+      0.689520295202952,
+      0.8180811808118081,
+      0.9149815498154982,
+      0.8119557195571956
+     ]
+    },
+    "specificity": {
+     "n": 5,
+     "mean": 0.584181791353106,
+     "sd": 0.21048349330422117,
+     "min": 0.26752250258226357,
+     "max": 0.7982883281688062,
+     "values": [
+      0.7513649107274605,
+      0.7982883281688062,
+      0.5288475726722739,
+      0.26752250258226357,
+      0.5748856426147263
+     ]
+    }
+   }
+  }
+ },
+ "seed_ranking_reference_vs_others": {
+  "internal": {
+   "resnet50": {
+    "seeds": 5,
+    "reference_higher": 5
+   },
+   "vgg16": {
+    "seeds": 5,
+    "reference_higher": 2
+   }
+  },
+  "external": {
+   "resnet50": {
+    "seeds": 5,
+    "reference_higher": 2
+   },
+   "vgg16": {
+    "seeds": 5,
+    "reference_higher": 0
+   }
+  }
+ },
+ "external_comparisons": {
+  "resnet50": {
+   "auc": {
+    "auc_a": 0.7162372567948787,
+    "auc_b": 0.7533584944083174,
+    "difference": -0.03712123761343866,
+    "ci": [
+     -0.044363214481630456,
+     -0.03020566273659608
+    ],
+    "p_value": 0.0004997501249375312,
+    "n_boot": 2000,
+    "resampling_unit": "patient",
+    "p_holm": 0.0009995002498750624
+   },
+   "mcnemar_ignoring_clustering": {
+    "b01": 2606,
+    "b10": 2584,
+    "p_value": 0.7706737305513497,
+    "test": "McNemar (exact)",
+    "p_holm": 0.8505597548795675
+   }
+  },
+  "vgg16": {
+   "auc": {
+    "auc_a": 0.7162372567948787,
+    "auc_b": 0.7565888312269576,
+    "difference": -0.04035157443207893,
+    "ci": [
+     -0.049143305635747925,
+     -0.031845202121356365
+    ],
+    "p_value": 0.0004997501249375312,
+    "n_boot": 2000,
+    "resampling_unit": "patient",
+    "p_holm": 0.0009995002498750624
+   },
+   "mcnemar_ignoring_clustering": {
+    "b01": 4114,
+    "b10": 4041,
+    "p_value": 0.42527987743978374,
+    "test": "McNemar (exact)",
+    "p_holm": 0.8505597548795675
+   }
+  }
+ },
+ "internal_comparisons": {
+  "LogisticRegression": {
+   "delong": {
+    "auc_a": 0.9258885147774035,
+    "auc_b": 0.6348858959970071,
+    "difference": 0.29100261878039646,
+    "z": 9.205862146384403,
+    "p_value": 3.3893927311994754e-20,
+    "test": "DeLong (paired, two-sided)"
+   },
+   "mcnemar": {
+    "b01": 266,
+    "b10": 33,
+    "p_value": 2.0521701355254326e-46,
+    "test": "McNemar (exact)"
+   },
+   "delong_p_holm": 1.3557570924797902e-19,
+   "mcnemar_p_holm": 8.20868054210173e-46
+  },
+  "RandomForest": {
+   "delong": {
+    "auc_a": 0.9258885147774035,
+    "auc_b": 0.7420688365132809,
+    "difference": 0.1838196782641226,
+    "z": 6.793256174393466,
+    "p_value": 1.0963045357904567e-11,
+    "test": "DeLong (paired, two-sided)"
+   },
+   "mcnemar": {
+    "b01": 162,
+    "b10": 34,
+    "p_value": 3.512558889285825e-21,
+    "test": "McNemar (exact)"
+   },
+   "delong_p_holm": 3.2889136073713704e-11,
+   "mcnemar_p_holm": 1.0537676667857473e-20
+  },
+  "resnet50": {
+   "delong": {
+    "auc_a": 0.9258885147774035,
+    "auc_b": 0.8939206883651328,
+    "difference": 0.031967826412270695,
+    "z": 2.4365710072407487,
+    "p_value": 0.014827258045315336,
+    "test": "DeLong (paired, two-sided)"
+   },
+   "mcnemar": {
+    "b01": 57,
+    "b10": 39,
+    "p_value": 0.08219306855694346,
+    "test": "McNemar (exact)"
+   },
+   "delong_p_holm": 0.029654516090630672,
+   "mcnemar_p_holm": 0.16438613711388692
+  },
+  "vgg16": {
+   "delong": {
+    "auc_a": 0.9258885147774035,
+    "auc_b": 0.9174148896371118,
+    "difference": 0.008473625140291707,
+    "z": 0.6789775702385848,
+    "p_value": 0.4971520739176327,
+    "test": "DeLong (paired, two-sided)"
+   },
+   "mcnemar": {
+    "b01": 29,
+    "b10": 38,
+    "p_value": 0.3284320626971897,
+    "test": "McNemar (exact)"
+   },
+   "delong_p_holm": 0.4971520739176327,
+   "mcnemar_p_holm": 0.3284320626971897
+  }
+ },
+ "calibration": {
+  "efficientnet_b0": {
+   "internal": {
+    "brier": 0.08453807130067993,
+    "intercept": -1.0371103066945675,
+    "slope": 0.8396630523431678,
+    "calibration_in_the_large": -1.0331130532314932,
+    "expected_calibration_error": 0.07677978876058376,
+    "mean_predicted": 0.25588426637252404,
+    "prevalence": 0.1791044776119403,
+    "bins": [
+     {
+      "lo": 0.0,
+      "hi": 0.1,
+      "n": 312,
+      "mean_predicted": 0.024782932357794874,
+      "observed": 0.019230769230769232
+     },
+     {
+      "lo": 0.1,
+      "hi": 0.2,
+      "n": 61,
+      "mean_predicted": 0.14550011486885245,
+      "observed": 0.08196721311475409
+     },
+     {
+      "lo": 0.2,
+      "hi": 0.30000000000000004,
+      "n": 49,
+      "mean_predicted": 0.2485642636734694,
+      "observed": 0.04081632653061224
+     },
+     {
+      "lo": 0.30000000000000004,
+      "hi": 0.4,
+      "n": 29,
+      "mean_predicted": 0.3500756075862069,
+      "observed": 0.20689655172413793
+     },
+     {
+      "lo": 0.4,
+      "hi": 0.5,
+      "n": 26,
+      "mean_predicted": 0.4480795453846155,
+      "observed": 0.2692307692307692
+     },
+     {
+      "lo": 0.5,
+      "hi": 0.6000000000000001,
+      "n": 16,
+      "mean_predicted": 0.54422655625,
+      "observed": 0.25
+     },
+     {
+      "lo": 0.6000000000000001,
+      "hi": 0.7000000000000001,
+      "n": 21,
+      "mean_predicted": 0.6418008333333333,
+      "observed": 0.38095238095238093
+     },
+     {
+      "lo": 0.7000000000000001,
+      "hi": 0.8,
+      "n": 15,
+      "mean_predicted": 0.7593165366666668,
+      "observed": 0.6
+     },
+     {
+      "lo": 0.8,
+      "hi": 0.9,
+      "n": 17,
+      "mean_predicted": 0.8487713752941177,
+      "observed": 0.5882352941176471
+     },
+     {
+      "lo": 0.9,
+      "hi": 1.0,
+      "n": 57,
+      "mean_predicted": 0.9772669678947369,
+      "observed": 0.8947368421052632
+     }
+    ]
+   },
+   "external": {
+    "brier": 0.22041975024531935,
+    "intercept": -0.08087651188700645,
+    "slope": 0.42182307264323354,
+    "calibration_in_the_large": -0.9494835509767034,
+    "expected_calibration_error": 0.15184244219752055,
+    "mean_predicted": 0.7831777599493777,
+    "prevalence": 0.6666010724651941,
+    "bins": [
+     {
+      "lo": 0.0,
+      "hi": 0.1,
+      "n": 210,
+      "mean_predicted": 0.06840320795714286,
+      "observed": 0.2761904761904762
+     },
+     {
+      "lo": 0.1,
+      "hi": 0.2,
+      "n": 589,
+      "mean_predicted": 0.15152658777589134,
+      "observed": 0.34974533106960953
+     },
+     {
+      "lo": 0.2,
+      "hi": 0.30000000000000004,
+      "n": 732,
+      "mean_predicted": 0.2518629341939891,
+      "observed": 0.43306010928961747
+     },
+     {
+      "lo": 0.30000000000000004,
+      "hi": 0.4,
+      "n": 798,
+      "mean_predicted": 0.3529093110025063,
+      "observed": 0.42857142857142855
+     },
+     {
+      "lo": 0.4,
+      "hi": 0.5,
+      "n": 897,
+      "mean_predicted": 0.4503649610813824,
+      "observed": 0.4559643255295429
+     },
+     {
+      "lo": 0.5,
+      "hi": 0.6000000000000001,
+      "n": 1064,
+      "mean_predicted": 0.5521340982800752,
+      "observed": 0.49624060150375937
+     },
+     {
+      "lo": 0.6000000000000001,
+      "hi": 0.7000000000000001,
+      "n": 1338,
+      "mean_predicted": 0.652378799245142,
+      "observed": 0.5044843049327354
+     },
+     {
+      "lo": 0.7000000000000001,
+      "hi": 0.8,
+      "n": 1719,
+      "mean_predicted": 0.7539678452065154,
+      "observed": 0.5485747527632344
+     },
+     {
+      "lo": 0.8,
+      "hi": 0.9,
+      "n": 2916,
+      "mean_predicted": 0.8560732226989026,
+      "observed": 0.6406035665294925
+     },
+     {
+      "lo": 0.9,
+      "hi": 1.0,
+      "n": 10064,
+      "mean_predicted": 0.9631701179709857,
+      "observed": 0.8151828298887123
+     }
+    ]
+   }
+  },
+  "resnet50": {
+   "internal": {
+    "brier": 0.08558399805163869,
+    "intercept": -0.6984775661740471,
+    "slope": 0.9055112172849373,
+    "calibration_in_the_large": -0.6347576946075618,
+    "expected_calibration_error": 0.05539909215746601,
+    "mean_predicted": 0.2336047953083781,
+    "prevalence": 0.1791044776119403,
+    "bins": [
+     {
+      "lo": 0.0,
+      "hi": 0.1,
+      "n": 266,
+      "mean_predicted": 0.027450906830646615,
+      "observed": 0.022556390977443608
+     },
+     {
+      "lo": 0.1,
+      "hi": 0.2,
+      "n": 106,
+      "mean_predicted": 0.15344421833962263,
+      "observed": 0.09433962264150944
+     },
+     {
+      "lo": 0.2,
+      "hi": 0.30000000000000004,
+      "n": 84,
+      "mean_predicted": 0.24244532452380957,
+      "observed": 0.14285714285714285
+     },
+     {
+      "lo": 0.30000000000000004,
+      "hi": 0.4,
+      "n": 42,
+      "mean_predicted": 0.35051268976190475,
+      "observed": 0.23809523809523808
+     },
+     {
+      "lo": 0.4,
+      "hi": 0.5,
+      "n": 12,
+      "mean_predicted": 0.43370680833333336,
+      "observed": 0.25
+     },
+     {
+      "lo": 0.5,
+      "hi": 0.6000000000000001,
+      "n": 13,
+      "mean_predicted": 0.5393614169230768,
+      "observed": 0.38461538461538464
+     },
+     {
+      "lo": 0.6000000000000001,
+      "hi": 0.7000000000000001,
+      "n": 13,
+      "mean_predicted": 0.6405617723076923,
+      "observed": 0.38461538461538464
+     },
+     {
+      "lo": 0.7000000000000001,
+      "hi": 0.8,
+      "n": 13,
+      "mean_predicted": 0.7548658699999999,
+      "observed": 0.46153846153846156
+     },
+     {
+      "lo": 0.8,
+      "hi": 0.9,
+      "n": 9,
+      "mean_predicted": 0.8587799444444444,
+      "observed": 0.8888888888888888
+     },
+     {
+      "lo": 0.9,
+      "hi": 1.0,
+      "n": 45,
+      "mean_predicted": 0.9805325335555557,
+      "observed": 0.9555555555555556
+     }
+    ]
+   },
+   "external": {
+    "brier": 0.2258826434609634,
+    "intercept": 0.5692376361836431,
+    "slope": 0.3651211718519096,
+    "calibration_in_the_large": 0.8718151142389594,
+    "expected_calibration_error": 0.15339047855917248,
+    "mean_predicted": 0.5710709048304079,
+    "prevalence": 0.6666010724651941,
+    "bins": [
+     {
+      "lo": 0.0,
+      "hi": 0.1,
+      "n": 3608,
+      "mean_predicted": 0.04990509140069291,
+      "observed": 0.4196230598669623
+     },
+     {
+      "lo": 0.1,
+      "hi": 0.2,
+      "n": 1692,
+      "mean_predicted": 0.14522199355437354,
+      "observed": 0.5384160756501182
+     },
+     {
+      "lo": 0.2,
+      "hi": 0.30000000000000004,
+      "n": 1202,
+      "mean_predicted": 0.2478489179201331,
+      "observed": 0.4825291181364393
+     },
+     {
+      "lo": 0.30000000000000004,
+      "hi": 0.4,
+      "n": 1090,
+      "mean_predicted": 0.35044791663302755,
+      "observed": 0.5
+     },
+     {
+      "lo": 0.4,
+      "hi": 0.5,
+      "n": 1160,
+      "mean_predicted": 0.44985423062931035,
+      "observed": 0.5129310344827587
+     },
+     {
+      "lo": 0.5,
+      "hi": 0.6000000000000001,
+      "n": 1058,
+      "mean_predicted": 0.5487602018336484,
+      "observed": 0.5604914933837429
+     },
+     {
+      "lo": 0.6000000000000001,
+      "hi": 0.7000000000000001,
+      "n": 1145,
+      "mean_predicted": 0.6500215073624453,
+      "observed": 0.6253275109170305
+     },
+     {
+      "lo": 0.7000000000000001,
+      "hi": 0.8,
+      "n": 1229,
+      "mean_predicted": 0.7502175815052888,
+      "observed": 0.6883645240032547
+     },
+     {
+      "lo": 0.8,
+      "hi": 0.9,
+      "n": 1613,
+      "mean_predicted": 0.8530318281587104,
+      "observed": 0.778053316800992
+     },
+     {
+      "lo": 0.9,
+      "hi": 1.0,
+      "n": 6530,
+      "mean_predicted": 0.9736341344042879,
+      "observed": 0.9180704441041347
+     }
+    ]
+   }
+  },
+  "vgg16": {
+   "internal": {
+    "brier": 0.08395322235449425,
+    "intercept": -1.2167895488471032,
+    "slope": 0.5183503049251224,
+    "calibration_in_the_large": -1.0767183497618817,
+    "expected_calibration_error": 0.061984210650263494,
+    "mean_predicted": 0.2373237645139156,
+    "prevalence": 0.1791044776119403,
+    "bins": [
+     {
+      "lo": 0.0,
+      "hi": 0.1,
+      "n": 347,
+      "mean_predicted": 0.025547191613519024,
+      "observed": 0.02881844380403458
+     },
+     {
+      "lo": 0.1,
+      "hi": 0.2,
+      "n": 77,
+      "mean_predicted": 0.14244788015584414,
+      "observed": 0.07792207792207792
+     },
+     {
+      "lo": 0.2,
+      "hi": 0.30000000000000004,
+      "n": 31,
+      "mean_predicted": 0.23642259548387098,
+      "observed": 0.12903225806451613
+     },
+     {
+      "lo": 0.30000000000000004,
+      "hi": 0.4,
+      "n": 21,
+      "mean_predicted": 0.3540657338095238,
+      "observed": 0.23809523809523808
+     },
+     {
+      "lo": 0.4,
+      "hi": 0.5,
+      "n": 10,
+      "mean_predicted": 0.451439463,
+      "observed": 0.4
+     },
+     {
+      "lo": 0.5,
+      "hi": 0.6000000000000001,
+      "n": 7,
+      "mean_predicted": 0.5550363371428572,
+      "observed": 0.2857142857142857
+     },
+     {
+      "lo": 0.6000000000000001,
+      "hi": 0.7000000000000001,
+      "n": 13,
+      "mean_predicted": 0.6458128453846155,
+      "observed": 0.23076923076923078
+     },
+     {
+      "lo": 0.7000000000000001,
+      "hi": 0.8,
+      "n": 9,
+      "mean_predicted": 0.7539758444444445,
+      "observed": 0.3333333333333333
+     },
+     {
+      "lo": 0.8,
+      "hi": 0.9,
+      "n": 13,
+      "mean_predicted": 0.8566404638461539,
+      "observed": 0.5384615384615384
+     },
+     {
+      "lo": 0.9,
+      "hi": 1.0,
+      "n": 75,
+      "mean_predicted": 0.9838808301333332,
+      "observed": 0.8533333333333334
+     }
+    ]
+   },
+   "external": {
+    "brier": 0.22615697624534262,
+    "intercept": 0.6822499499332253,
+    "slope": 0.4355014552547122,
+    "calibration_in_the_large": 1.0699824072591149,
+    "expected_calibration_error": 0.17990587590260737,
+    "mean_predicted": 0.5076295696309194,
+    "prevalence": 0.6666010724651941,
+    "bins": [
+     {
+      "lo": 0.0,
+      "hi": 0.1,
+      "n": 1011,
+      "mean_predicted": 0.06979714050118693,
+      "observed": 0.2809099901088032
+     },
+     {
+      "lo": 0.1,
+      "hi": 0.2,
+      "n": 3780,
+      "mean_predicted": 0.15437287178068784,
+      "observed": 0.45132275132275135
+     },
+     {
+      "lo": 0.2,
+      "hi": 0.30000000000000004,
+      "n": 3513,
+      "mean_predicted": 0.2469893263990891,
+      "observed": 0.5226302305721605
+     },
+     {
+      "lo": 0.30000000000000004,
+      "hi": 0.4,
+      "n": 1805,
+      "mean_predicted": 0.34427998485872574,
+      "observed": 0.590027700831025
+     },
+     {
+      "lo": 0.4,
+      "hi": 0.5,
+      "n": 1163,
+      "mean_predicted": 0.4476480892347377,
+      "observed": 0.711092003439381
+     },
+     {
+      "lo": 0.5,
+      "hi": 0.6000000000000001,
+      "n": 939,
+      "mean_predicted": 0.5479866164962727,
+      "observed": 0.7294994675186368
+     },
+     {
+      "lo": 0.6000000000000001,
+      "hi": 0.7000000000000001,
+      "n": 1005,
+      "mean_predicted": 0.6497208715422884,
+      "observed": 0.7761194029850746
+     },
+     {
+      "lo": 0.7000000000000001,
+      "hi": 0.8,
+      "n": 1147,
+      "mean_predicted": 0.7515854204969485,
+      "observed": 0.8142981691368788
+     },
+     {
+      "lo": 0.8,
+      "hi": 0.9,
+      "n": 1461,
+      "mean_predicted": 0.8517552406844626,
+      "observed": 0.865845311430527
+     },
+     {
+      "lo": 0.9,
+      "hi": 1.0,
+      "n": 4503,
+      "mean_predicted": 0.9728550967532755,
+      "observed": 0.9256051521208084
+     }
+    ]
+   }
+  }
+ },
+ "fracatlas_release": {
+  "rows": 4083,
+  "fractured": 719,
+  "hardware": 99,
+  "hardware_and_fractured": 97
+ },
+ "external_release": {
+  "rows": 20327,
+  "patients": 6091,
+  "age_mean": 10.92015053869238,
+  "age_sd": 3.6053132040352294,
+  "age_median": 11.2,
+  "age_min": 0.2,
+  "age_max": 19.0,
+  "patient_age_at_first_image_mean": 10.821983253981285,
+  "patient_age_at_first_image_sd": 3.7760577187439845,
+  "patients_by_sex": {
+   "M": 3401,
+   "F": 2689,
+   "O": 1
+  },
+  "images_by_sex": {
+   "M": 12040,
+   "F": 8285,
+   "O": 2
+  },
+  "images_by_projection": {
+   "2": 10148,
+   "1": 10086,
+   "3": 93
+  },
+  "images_with_cast": 5776,
+  "images_with_metal": 708,
+  "images_with_osteopenia": 2473,
+  "images_with_initial_exam": 10861,
+  "images_with_diagnosis_uncertain": 537,
+  "fracture_visible": 13550,
+  "device_manufacturer": {
+   "Siemens": 20215,
+   "Agfa": 112
+  }
+ },
+ "external_shortcuts": {
+  "efficientnet_b0": {
+   "cast": {
+    "false_positive_rate_with": {
+     "n": 237,
+     "events": 237,
+     "rate": 1.0,
+     "ci": [
+      1.0,
+      1.0
+     ]
+    },
+    "false_positive_rate_without": {
+     "n": 6540,
+     "events": 5041,
+     "rate": 0.7707951070336392,
+     "ci": [
+      0.759809340225633,
+      0.7807990312651131
+     ]
+    },
+    "fractured_share_with": 0.9589681440443213,
+    "fractured_share_without": 0.5505463542024603,
+    "images_with": 5776
+   },
+   "metal": {
+    "false_positive_rate_with": {
+     "n": 115,
+     "events": 111,
+     "rate": 0.9652173913043478,
+     "ci": [
+      0.9245283018867925,
+      1.0
+     ]
+    },
+    "false_positive_rate_without": {
+     "n": 6662,
+     "events": 5167,
+     "rate": 0.7755929150405284,
+     "ci": [
+      0.7645536259825851,
+      0.7854991743837679
+     ]
+    },
+    "fractured_share_with": 0.8375706214689266,
+    "fractured_share_without": 0.6604312146388704,
+    "images_with": 708
+   }
+  },
+  "resnet50": {
+   "cast": {
+    "false_positive_rate_with": {
+     "n": 237,
+     "events": 233,
+     "rate": 0.9831223628691983,
+     "ci": [
+      0.9642817104420244,
+      0.9961089494163424
+     ]
+    },
+    "false_positive_rate_without": {
+     "n": 6540,
+     "events": 3076,
+     "rate": 0.4703363914373089,
+     "ci": [
+      0.4600493520818611,
+      0.48105091809626416
+     ]
+    },
+    "fractured_share_with": 0.9589681440443213,
+    "fractured_share_without": 0.5505463542024603,
+    "images_with": 5776
+   },
+   "metal": {
+    "false_positive_rate_with": {
+     "n": 115,
+     "events": 107,
+     "rate": 0.9304347826086956,
+     "ci": [
+      0.8658491081179468,
+      0.9746862035953622
+     ]
+    },
+    "false_positive_rate_without": {
+     "n": 6662,
+     "events": 3202,
+     "rate": 0.4806364455118583,
+     "ci": [
+      0.4703649294814311,
+      0.49110923576766374
+     ]
+    },
+    "fractured_share_with": 0.8375706214689266,
+    "fractured_share_without": 0.6604312146388704,
+    "images_with": 708
+   }
+  },
+  "vgg16": {
+   "cast": {
+    "false_positive_rate_with": {
+     "n": 237,
+     "events": 201,
+     "rate": 0.8481012658227848,
+     "ci": [
+      0.7939829007425574,
+      0.895751142137398
+     ]
+    },
+    "false_positive_rate_without": {
+     "n": 6540,
+     "events": 1484,
+     "rate": 0.22691131498470948,
+     "ci": [
+      0.21455763646828402,
+      0.23970700018073296
+     ]
+    },
+    "fractured_share_with": 0.9589681440443213,
+    "fractured_share_without": 0.5505463542024603,
+    "images_with": 5776
+   },
+   "metal": {
+    "false_positive_rate_with": {
+     "n": 115,
+     "events": 101,
+     "rate": 0.8782608695652174,
+     "ci": [
+      0.7999561403508773,
+      0.9438467663452179
+     ]
+    },
+    "false_positive_rate_without": {
+     "n": 6662,
+     "events": 1584,
+     "rate": 0.23776643650555387,
+     "ci": [
+      0.22637782168200277,
+      0.24996203492786637
+     ]
+    },
+    "fractured_share_with": 0.8375706214689266,
+    "fractured_share_without": 0.6604312146388704,
+    "images_with": 708
+   }
+  }
+ },
+ "subgroups": {
+  "internal": {
+   "efficientnet_b0": [
+    {
+     "subgroup": "all",
+     "n": 603,
+     "n_fractured": 108,
+     "n_patients": null,
+     "prevalence": 0.1791044776119403,
+     "sensitivity": 0.8148148148148148,
+     "specificity": 0.8787878787878788,
+     "roc_auc": 0.9258885147774036,
+     "roc_auc_ci": [
+      0.8987010692161379,
+      0.9516296157701762
+     ]
+    },
+    {
+     "subgroup": "hardware: yes",
+     "n": 19,
+     "n_fractured": 19,
+     "n_patients": null,
+     "prevalence": 1.0,
+     "sensitivity": 0.9473684210526315,
+     "specificity": null,
+     "roc_auc": null,
+     "roc_auc_ci": null
+    },
+    {
+     "subgroup": "hardware: no",
+     "n": 584,
+     "n_fractured": 89,
+     "n_patients": null,
+     "prevalence": 0.1523972602739726,
+     "sensitivity": 0.7865168539325843,
+     "specificity": 0.8787878787878788,
+     "roc_auc": 0.9146975371694471,
+     "roc_auc_ci": [
+      0.8797991445853103,
+      0.9451050825569983
+     ]
+    },
+    {
+     "subgroup": "region: hand",
+     "n": 222,
+     "n_fractured": 62,
+     "n_patients": null,
+     "prevalence": 0.27927927927927926,
+     "sensitivity": 0.8225806451612904,
+     "specificity": 0.75625,
+     "roc_auc": 0.8631048387096774,
+     "roc_auc_ci": [
+      0.8058462103895927,
+      0.9146304372085002
+     ]
+    },
+    {
+     "subgroup": "region: leg",
+     "n": 342,
+     "n_fractured": 44,
+     "n_patients": null,
+     "prevalence": 0.1286549707602339,
+     "sensitivity": 0.7954545454545454,
+     "specificity": 0.9328859060402684,
+     "roc_auc": 0.9438682123245882,
+     "roc_auc_ci": [
+      0.8988824311914215,
+      0.9777002114775082
+     ]
+    },
+    {
+     "subgroup": "region: hip",
+     "n": 55,
+     "n_fractured": 11,
+     "n_patients": null,
+     "prevalence": 0.2,
+     "sensitivity": 0.8181818181818182,
+     "specificity": 0.8863636363636364,
+     "roc_auc": 0.9545454545454546,
+     "roc_auc_ci": [
+      0.8749787414965986,
+      1.0
+     ]
+    },
+    {
+     "subgroup": "region: shoulder",
+     "n": 50,
+     "n_fractured": 8,
+     "n_patients": null,
+     "prevalence": 0.16,
+     "sensitivity": 0.75,
+     "specificity": 0.8333333333333334,
+     "roc_auc": null,
+     "roc_auc_ci": null
+    }
+   ],
+   "resnet50": [
+    {
+     "subgroup": "all",
+     "n": 603,
+     "n_fractured": 108,
+     "n_patients": null,
+     "prevalence": 0.1791044776119403,
+     "sensitivity": 0.75,
+     "specificity": 0.8565656565656565,
+     "roc_auc": 0.8939206883651328,
+     "roc_auc_ci": [
+      0.8605865885276323,
+      0.9262448300726639
+     ]
+    },
+    {
+     "subgroup": "hardware: yes",
+     "n": 19,
+     "n_fractured": 19,
+     "n_patients": null,
+     "prevalence": 1.0,
+     "sensitivity": 0.8947368421052632,
+     "specificity": null,
+     "roc_auc": null,
+     "roc_auc_ci": null
+    },
+    {
+     "subgroup": "hardware: no",
+     "n": 584,
+     "n_fractured": 89,
+     "n_patients": null,
+     "prevalence": 0.1523972602739726,
+     "sensitivity": 0.7191011235955056,
+     "specificity": 0.8565656565656565,
+     "roc_auc": 0.8843491090682101,
+     "roc_auc_ci": [
+      0.8504014715691831,
+      0.9207206344246798
+     ]
+    },
+    {
+     "subgroup": "region: hand",
+     "n": 222,
+     "n_fractured": 62,
+     "n_patients": null,
+     "prevalence": 0.27927927927927926,
+     "sensitivity": 0.7580645161290323,
+     "specificity": 0.71875,
+     "roc_auc": 0.8019153225806452,
+     "roc_auc_ci": [
+      0.7277230112317831,
+      0.8699646870282217
+     ]
+    },
+    {
+     "subgroup": "region: leg",
+     "n": 342,
+     "n_fractured": 44,
+     "n_patients": null,
+     "prevalence": 0.1286549707602339,
+     "sensitivity": 0.7272727272727273,
+     "specificity": 0.9161073825503355,
+     "roc_auc": 0.9294539353264185,
+     "roc_auc_ci": [
+      0.8837864472388283,
+      0.9645371572871572
+     ]
+    },
+    {
+     "subgroup": "region: hip",
+     "n": 55,
+     "n_fractured": 11,
+     "n_patients": null,
+     "prevalence": 0.2,
+     "sensitivity": 0.9090909090909091,
+     "specificity": 0.7954545454545454,
+     "roc_auc": 0.9400826446280992,
+     "roc_auc_ci": [
+      0.8571428571428572,
+      0.992258710281966
+     ]
+    },
+    {
+     "subgroup": "region: shoulder",
+     "n": 50,
+     "n_fractured": 8,
+     "n_patients": null,
+     "prevalence": 0.16,
+     "sensitivity": 0.75,
+     "specificity": 0.8333333333333334,
+     "roc_auc": null,
+     "roc_auc_ci": null
+    }
+   ],
+   "vgg16": [
+    {
+     "subgroup": "all",
+     "n": 603,
+     "n_fractured": 108,
+     "n_patients": null,
+     "prevalence": 0.1791044776119403,
+     "sensitivity": 0.7870370370370371,
+     "specificity": 0.9030303030303031,
+     "roc_auc": 0.9174148896371118,
+     "roc_auc_ci": [
+      0.8854053566683119,
+      0.9472213328118196
+     ]
+    },
+    {
+     "subgroup": "hardware: yes",
+     "n": 19,
+     "n_fractured": 19,
+     "n_patients": null,
+     "prevalence": 1.0,
+     "sensitivity": 0.8947368421052632,
+     "specificity": null,
+     "roc_auc": null,
+     "roc_auc_ci": null
+    },
+    {
+     "subgroup": "hardware: no",
+     "n": 584,
+     "n_fractured": 89,
+     "n_patients": null,
+     "prevalence": 0.1523972602739726,
+     "sensitivity": 0.7640449438202247,
+     "specificity": 0.9030303030303031,
+     "roc_auc": 0.9088866189989785,
+     "roc_auc_ci": [
+      0.872943069856586,
+      0.9415037179620376
+     ]
+    },
+    {
+     "subgroup": "region: hand",
+     "n": 222,
+     "n_fractured": 62,
+     "n_patients": null,
+     "prevalence": 0.27927927927927926,
+     "sensitivity": 0.8225806451612904,
+     "specificity": 0.75625,
+     "roc_auc": 0.8678427419354839,
+     "roc_auc_ci": [
+      0.8078169643782435,
+      0.9209328491497609
+     ]
+    },
+    {
+     "subgroup": "region: leg",
+     "n": 342,
+     "n_fractured": 44,
+     "n_patients": null,
+     "prevalence": 0.1286549707602339,
+     "sensitivity": 0.7272727272727273,
+     "specificity": 0.9697986577181208,
+     "roc_auc": 0.9288438071995119,
+     "roc_auc_ci": [
+      0.8796719666499849,
+      0.966674397016192
+     ]
+    },
+    {
+     "subgroup": "region: hip",
+     "n": 55,
+     "n_fractured": 11,
+     "n_patients": null,
+     "prevalence": 0.2,
+     "sensitivity": 0.8181818181818182,
+     "specificity": 0.9545454545454546,
+     "roc_auc": 0.9752066115702479,
+     "roc_auc_ci": [
+      0.9345123626373627,
+      1.0
+     ]
+    },
+    {
+     "subgroup": "region: shoulder",
+     "n": 50,
+     "n_fractured": 8,
+     "n_patients": null,
+     "prevalence": 0.16,
+     "sensitivity": 0.875,
+     "specificity": 0.8571428571428572,
+     "roc_auc": null,
+     "roc_auc_ci": null
+    }
+   ]
+  },
+  "external": {
+   "efficientnet_b0": [
+    {
+     "subgroup": "all",
+     "n": 20327,
+     "n_fractured": 13550,
+     "n_patients": 6091,
+     "prevalence": 0.6666010724651941,
+     "sensitivity": 0.9268634686346864,
+     "specificity": 0.22118931680684673,
+     "roc_auc": 0.7162372567948787,
+     "roc_auc_ci": [
+      0.7065478746870372,
+      0.7252261662075995
+     ]
+    },
+    {
+     "subgroup": "sex: male",
+     "n": 12040,
+     "n_fractured": 8731,
+     "n_patients": 3401,
+     "prevalence": 0.7251661129568107,
+     "sensitivity": 0.9283014545871034,
+     "specificity": 0.20036264732547593,
+     "roc_auc": 0.7042537888861049,
+     "roc_auc_ci": [
+      0.6911350813765701,
+      0.7175128165504494
+     ]
+    },
+    {
+     "subgroup": "sex: female",
+     "n": 8285,
+     "n_fractured": 4819,
+     "n_patients": 2689,
+     "prevalence": 0.5816535908267955,
+     "sensitivity": 0.9242581448433285,
+     "specificity": 0.24091171379111365,
+     "roc_auc": 0.7210774706822042,
+     "roc_auc_ci": [
+      0.7079013644953075,
+      0.7340225453088407
+     ]
+    },
+    {
+     "subgroup": "age: under 6 years",
+     "n": 2058,
+     "n_fractured": 1587,
+     "n_patients": 732,
+     "prevalence": 0.7711370262390671,
+     "sensitivity": 0.9287964713295526,
+     "specificity": 0.2144373673036093,
+     "roc_auc": 0.6979371940541315,
+     "roc_auc_ci": [
+      0.6707030531585751,
+      0.724303721079785
+     ]
+    },
+    {
+     "subgroup": "age: 6 to under 12 years",
+     "n": 9787,
+     "n_fractured": 7175,
+     "n_patients": 2888,
+     "prevalence": 0.7331153571063656,
+     "sensitivity": 0.9410452961672474,
+     "specificity": 0.14280245022970905,
+     "roc_auc": 0.6999680114827838,
+     "roc_auc_ci": [
+      0.6867576646377819,
+      0.7128107091765225
+     ]
+    },
+    {
+     "subgroup": "age: 12 years and over",
+     "n": 8482,
+     "n_fractured": 4788,
+     "n_patients": 2686,
+     "prevalence": 0.5644895071917001,
+     "sensitivity": 0.9049707602339181,
+     "specificity": 0.27747698971304824,
+     "roc_auc": 0.7240009991591504,
+     "roc_auc_ci": [
+      0.7092391043608501,
+      0.738214229985292
+     ]
+    },
+    {
+     "subgroup": "projection: 1",
+     "n": 10086,
+     "n_fractured": 6553,
+     "n_patients": 5979,
+     "prevalence": 0.6497124727344834,
+     "sensitivity": 0.8791393254997711,
+     "specificity": 0.32861590716105293,
+     "roc_auc": 0.7323418632432478,
+     "roc_auc_ci": [
+      0.7207813197469995,
+      0.7438218866681018
+     ]
+    },
+    {
+     "subgroup": "projection: 2",
+     "n": 10148,
+     "n_fractured": 6924,
+     "n_patients": 6043,
+     "prevalence": 0.6823019314150571,
+     "sensitivity": 0.9718370883882149,
+     "specificity": 0.10235732009925558,
+     "roc_auc": 0.7105706246335615,
+     "roc_auc_ci": [
+      0.6990933638524762,
+      0.7224668697722115
+     ]
+    },
+    {
+     "subgroup": "projection: 3",
+     "n": 93,
+     "n_fractured": 73,
+     "n_patients": 83,
+     "prevalence": 0.7849462365591398,
+     "sensitivity": 0.9452054794520548,
+     "specificity": 0.4,
+     "roc_auc": 0.8123287671232876,
+     "roc_auc_ci": [
+      0.6831130403968817,
+      0.9117767751039809
+     ]
+    },
+    {
+     "subgroup": "cast: yes",
+     "n": 5776,
+     "n_fractured": 5539,
+     "n_patients": 1486,
+     "prevalence": 0.9589681440443213,
+     "sensitivity": 0.9974724679545044,
+     "specificity": 0.0,
+     "roc_auc": 0.4895866898547545,
+     "roc_auc_ci": [
+      0.4503739763838664,
+      0.5315766876209657
+     ]
+    },
+    {
+     "subgroup": "cast: no",
+     "n": 14551,
+     "n_fractured": 8011,
+     "n_patients": 5769,
+     "prevalence": 0.5505463542024603,
+     "sensitivity": 0.8780426912994632,
+     "specificity": 0.22920489296636082,
+     "roc_auc": 0.6333242575098383,
+     "roc_auc_ci": [
+      0.6228320193079064,
+      0.643092938286023
+     ]
+    },
+    {
+     "subgroup": "metal: yes",
+     "n": 708,
+     "n_fractured": 593,
+     "n_patients": 157,
+     "prevalence": 0.8375706214689266,
+     "sensitivity": 0.984822934232715,
+     "specificity": 0.034782608695652195,
+     "roc_auc": 0.4634943910843904,
+     "roc_auc_ci": [
+      0.344951590064879,
+      0.5889036410932349
+     ]
+    },
+    {
+     "subgroup": "metal: no",
+     "n": 19619,
+     "n_fractured": 12957,
+     "n_patients": 6030,
+     "prevalence": 0.6604312146388704,
+     "sensitivity": 0.9242108512773018,
+     "specificity": 0.2244070849594716,
+     "roc_auc": 0.715860328903073,
+     "roc_auc_ci": [
+      0.7076086620860088,
+      0.7245009868134856
+     ]
+    },
+    {
+     "subgroup": "osteopenia: yes",
+     "n": 2473,
+     "n_fractured": 2408,
+     "n_patients": 1054,
+     "prevalence": 0.9737161342498989,
+     "sensitivity": 0.9447674418604651,
+     "specificity": 0.15384615384615385,
+     "roc_auc": 0.49995527728085865,
+     "roc_auc_ci": [
+      0.3556431529477378,
+      0.6639204527266327
+     ]
+    },
+    {
+     "subgroup": "osteopenia: no",
+     "n": 17854,
+     "n_fractured": 11142,
+     "n_patients": 5961,
+     "prevalence": 0.6240618348829394,
+     "sensitivity": 0.9229940764674206,
+     "specificity": 0.22184147794994036,
+     "roc_auc": 0.7166846956581086,
+     "roc_auc_ci": [
+      0.7072950940877069,
+      0.7255887573608383
+     ]
+    },
+    {
+     "subgroup": "initial_exam: yes",
+     "n": 10861,
+     "n_fractured": 4565,
+     "n_patients": 4929,
+     "prevalence": 0.42031120522972104,
+     "sensitivity": 0.8481927710843373,
+     "specificity": 0.2331639135959339,
+     "roc_auc": 0.5877403688915301,
+     "roc_auc_ci": [
+      0.5771043628624006,
+      0.5984826500847263
+     ]
+    },
+    {
+     "subgroup": "initial_exam: no",
+     "n": 9466,
+     "n_fractured": 8985,
+     "n_patients": 1998,
+     "prevalence": 0.9491865624339743,
+     "sensitivity": 0.9668336115748469,
+     "specificity": 0.0644490644490644,
+     "roc_auc": 0.5050999760515621,
+     "roc_auc_ci": [
+      0.45656488979533977,
+      0.5537995336199798
+     ]
+    }
+   ],
+   "resnet50": [
+    {
+     "subgroup": "all",
+     "n": 20327,
+     "n_fractured": 13550,
+     "n_patients": 6091,
+     "prevalence": 0.6666010724651941,
+     "sensitivity": 0.7799261992619926,
+     "specificity": 0.5117308543603365,
+     "roc_auc": 0.7533584944083174,
+     "roc_auc_ci": [
+      0.7440809327916496,
+      0.7622588529912588
+     ]
+    },
+    {
+     "subgroup": "sex: male",
+     "n": 12040,
+     "n_fractured": 8731,
+     "n_patients": 3401,
+     "prevalence": 0.7251661129568107,
+     "sensitivity": 0.7870805176955675,
+     "specificity": 0.49924448473859173,
+     "roc_auc": 0.749194062250581,
+     "roc_auc_ci": [
+      0.7361421249234854,
+      0.7616055320668021
+     ]
+    },
+    {
+     "subgroup": "sex: female",
+     "n": 8285,
+     "n_fractured": 4819,
+     "n_patients": 2689,
+     "prevalence": 0.5816535908267955,
+     "sensitivity": 0.766964100435775,
+     "specificity": 0.5236583958453549,
+     "roc_auc": 0.7515690620185271,
+     "roc_auc_ci": [
+      0.7395179618301583,
+      0.7636866248356419
+     ]
+    },
+    {
+     "subgroup": "age: under 6 years",
+     "n": 2058,
+     "n_fractured": 1587,
+     "n_patients": 732,
+     "prevalence": 0.7711370262390671,
+     "sensitivity": 0.741650913673598,
+     "specificity": 0.47558386411889597,
+     "roc_auc": 0.7025861665308766,
+     "roc_auc_ci": [
+      0.6735867496832685,
+      0.729043413321971
+     ]
+    },
+    {
+     "subgroup": "age: 6 to under 12 years",
+     "n": 9787,
+     "n_fractured": 7175,
+     "n_patients": 2888,
+     "prevalence": 0.7331153571063656,
+     "sensitivity": 0.8008362369337979,
+     "specificity": 0.4544410413476263,
+     "roc_auc": 0.7480444851156016,
+     "roc_auc_ci": [
+      0.736849458413702,
+      0.7585759401256679
+     ]
+    },
+    {
+     "subgroup": "age: 12 years and over",
+     "n": 8482,
+     "n_fractured": 4788,
+     "n_patients": 2686,
+     "prevalence": 0.5644895071917001,
+     "sensitivity": 0.7612781954887218,
+     "specificity": 0.5568489442338929,
+     "roc_auc": 0.754477190766123,
+     "roc_auc_ci": [
+      0.7398106857110085,
+      0.7679819313365315
+     ]
+    },
+    {
+     "subgroup": "projection: 1",
+     "n": 10086,
+     "n_fractured": 6553,
+     "n_patients": 5979,
+     "prevalence": 0.6497124727344834,
+     "sensitivity": 0.5942316496261254,
+     "specificity": 0.8013020096235494,
+     "roc_auc": 0.7617939361730296,
+     "roc_auc_ci": [
+      0.7498746486742689,
+      0.7732086131703753
+     ]
+    },
+    {
+     "subgroup": "projection: 2",
+     "n": 10148,
+     "n_fractured": 6924,
+     "n_patients": 6043,
+     "prevalence": 0.6823019314150571,
+     "sensitivity": 0.9556614673599075,
+     "specificity": 0.1941687344913151,
+     "roc_auc": 0.7850145070263033,
+     "roc_auc_ci": [
+      0.7739195717249404,
+      0.7952259470074108
+     ]
+    },
+    {
+     "subgroup": "projection: 3",
+     "n": 93,
+     "n_fractured": 73,
+     "n_patients": 83,
+     "prevalence": 0.7849462365591398,
+     "sensitivity": 0.7808219178082192,
+     "specificity": 0.55,
+     "roc_auc": 0.802054794520548,
+     "roc_auc_ci": [
+      0.6651384644766998,
+      0.9043404139433551
+     ]
+    },
+    {
+     "subgroup": "cast: yes",
+     "n": 5776,
+     "n_fractured": 5539,
+     "n_patients": 1486,
+     "prevalence": 0.9589681440443213,
+     "sensitivity": 0.9841126557140278,
+     "specificity": 0.016877637130801704,
+     "roc_auc": 0.5723824084379044,
+     "roc_auc_ci": [
+      0.5300259243992271,
+      0.6132556822726744
+     ]
+    },
+    {
+     "subgroup": "cast: no",
+     "n": 14551,
+     "n_fractured": 8011,
+     "n_patients": 5769,
+     "prevalence": 0.5505463542024603,
+     "sensitivity": 0.6387467232555236,
+     "specificity": 0.5296636085626911,
+     "roc_auc": 0.6413541758522399,
+     "roc_auc_ci": [
+      0.6319626211078374,
+      0.6503244810438114
+     ]
+    },
+    {
+     "subgroup": "metal: yes",
+     "n": 708,
+     "n_fractured": 593,
+     "n_patients": 157,
+     "prevalence": 0.8375706214689266,
+     "sensitivity": 0.9645868465430016,
+     "specificity": 0.06956521739130439,
+     "roc_auc": 0.5223623432802992,
+     "roc_auc_ci": [
+      0.42491713891869975,
+      0.6345648711098575
+     ]
+    },
+    {
+     "subgroup": "metal: no",
+     "n": 19619,
+     "n_fractured": 12957,
+     "n_patients": 6030,
+     "prevalence": 0.6604312146388704,
+     "sensitivity": 0.7714748784440842,
+     "specificity": 0.5193635544881416,
+     "roc_auc": 0.7532763615243798,
+     "roc_auc_ci": [
+      0.7457625481682608,
+      0.761059716528936
+     ]
+    },
+    {
+     "subgroup": "osteopenia: yes",
+     "n": 2473,
+     "n_fractured": 2408,
+     "n_patients": 1054,
+     "prevalence": 0.9737161342498989,
+     "sensitivity": 0.7130398671096345,
+     "specificity": 0.3846153846153846,
+     "roc_auc": 0.4979363659596217,
+     "roc_auc_ci": [
+      0.3491945334148378,
+      0.6610898509318032
+     ]
+    },
+    {
+     "subgroup": "osteopenia: no",
+     "n": 17854,
+     "n_fractured": 11142,
+     "n_patients": 5961,
+     "prevalence": 0.6240618348829394,
+     "sensitivity": 0.794381619098905,
+     "specificity": 0.5129618593563766,
+     "roc_auc": 0.7689271582747281,
+     "roc_auc_ci": [
+      0.7598082146823533,
+      0.7770925220865551
+     ]
+    },
+    {
+     "subgroup": "initial_exam: yes",
+     "n": 10861,
+     "n_fractured": 4565,
+     "n_patients": 4929,
+     "prevalence": 0.42031120522972104,
+     "sensitivity": 0.6024096385542169,
+     "specificity": 0.5384371029224905,
+     "roc_auc": 0.6192690885988218,
+     "roc_auc_ci": [
+      0.6108198597112673,
+      0.6281519988419703
+     ]
+    },
+    {
+     "subgroup": "initial_exam: no",
+     "n": 9466,
+     "n_fractured": 8985,
+     "n_patients": 1998,
+     "prevalence": 0.9491865624339743,
+     "sensitivity": 0.8701168614357262,
+     "specificity": 0.16216216216216217,
+     "roc_auc": 0.5315369690995734,
+     "roc_auc_ci": [
+      0.4885341122359498,
+      0.576020575984533
+     ]
+    }
+   ],
+   "vgg16": [
+    {
+     "subgroup": "all",
+     "n": 20327,
+     "n_fractured": 13550,
+     "n_patients": 6091,
+     "prevalence": 0.6666010724651941,
+     "sensitivity": 0.656309963099631,
+     "specificity": 0.7513649107274605,
+     "roc_auc": 0.7565888312269576,
+     "roc_auc_ci": [
+      0.7471153594034262,
+      0.7657698116382426
+     ]
+    },
+    {
+     "subgroup": "sex: male",
+     "n": 12040,
+     "n_fractured": 8731,
+     "n_patients": 3401,
+     "prevalence": 0.7251661129568107,
+     "sensitivity": 0.6709426182567861,
+     "specificity": 0.732849803566032,
+     "roc_auc": 0.7498913757521881,
+     "roc_auc_ci": [
+      0.7360312658718079,
+      0.7635175334060029
+     ]
+    },
+    {
+     "subgroup": "sex: female",
+     "n": 8285,
+     "n_fractured": 4819,
+     "n_patients": 2689,
+     "prevalence": 0.5816535908267955,
+     "sensitivity": 0.629798713426022,
+     "specificity": 0.7688978649740335,
+     "roc_auc": 0.7574407037348675,
+     "roc_auc_ci": [
+      0.7440420261411812,
+      0.7704792470388406
+     ]
+    },
+    {
+     "subgroup": "age: under 6 years",
+     "n": 2058,
+     "n_fractured": 1587,
+     "n_patients": 732,
+     "prevalence": 0.7711370262390671,
+     "sensitivity": 0.5986137366099559,
+     "specificity": 0.6985138004246285,
+     "roc_auc": 0.6947611765980759,
+     "roc_auc_ci": [
+      0.6649581907602025,
+      0.7232057339198906
+     ]
+    },
+    {
+     "subgroup": "age: 6 to under 12 years",
+     "n": 9787,
+     "n_fractured": 7175,
+     "n_patients": 2888,
+     "prevalence": 0.7331153571063656,
+     "sensitivity": 0.670383275261324,
+     "specificity": 0.7404287901990811,
+     "roc_auc": 0.756527818537866,
+     "roc_auc_ci": [
+      0.7437873715483203,
+      0.7681998908574944
+     ]
+    },
+    {
+     "subgroup": "age: 12 years and over",
+     "n": 8482,
+     "n_fractured": 4788,
+     "n_patients": 2686,
+     "prevalence": 0.5644895071917001,
+     "sensitivity": 0.654344193817878,
+     "specificity": 0.7658364916080129,
+     "roc_auc": 0.7613941289335955,
+     "roc_auc_ci": [
+      0.7466302240296395,
+      0.7762346824994464
+     ]
+    },
+    {
+     "subgroup": "projection: 1",
+     "n": 10086,
+     "n_fractured": 6553,
+     "n_patients": 5979,
+     "prevalence": 0.6497124727344834,
+     "sensitivity": 0.5766824355257134,
+     "specificity": 0.8092272855929805,
+     "roc_auc": 0.7508211366666078,
+     "roc_auc_ci": [
+      0.7394330340497615,
+      0.7624435499952152
+     ]
+    },
+    {
+     "subgroup": "projection: 2",
+     "n": 10148,
+     "n_fractured": 6924,
+     "n_patients": 6043,
+     "prevalence": 0.6823019314150571,
+     "sensitivity": 0.7315135759676488,
+     "specificity": 0.6882754342431762,
+     "roc_auc": 0.770423598538116,
+     "roc_auc_ci": [
+      0.75875321028692,
+      0.7813386591245326
+     ]
+    },
+    {
+     "subgroup": "projection: 3",
+     "n": 93,
+     "n_fractured": 73,
+     "n_patients": 83,
+     "prevalence": 0.7849462365591398,
+     "sensitivity": 0.6712328767123288,
+     "specificity": 0.7,
+     "roc_auc": 0.743835616438356,
+     "roc_auc_ci": [
+      0.5836078265765766,
+      0.8755045544496828
+     ]
+    },
+    {
+     "subgroup": "cast: yes",
+     "n": 5776,
+     "n_fractured": 5539,
+     "n_patients": 1486,
+     "prevalence": 0.9589681440443213,
+     "sensitivity": 0.8633327315399891,
+     "specificity": 0.15189873417721522,
+     "roc_auc": 0.48336346108872796,
+     "roc_auc_ci": [
+      0.4354835127608347,
+      0.5314115876715714
+     ]
+    },
+    {
+     "subgroup": "cast: no",
+     "n": 14551,
+     "n_fractured": 8011,
+     "n_patients": 5769,
+     "prevalence": 0.5505463542024603,
+     "sensitivity": 0.5131693920858819,
+     "specificity": 0.7730886850152905,
+     "roc_auc": 0.6916951347859994,
+     "roc_auc_ci": [
+      0.6805386765312793,
+      0.7021863964355222
+     ]
+    },
+    {
+     "subgroup": "metal: yes",
+     "n": 708,
+     "n_fractured": 593,
+     "n_patients": 157,
+     "prevalence": 0.8375706214689266,
+     "sensitivity": 0.954468802698145,
+     "specificity": 0.12173913043478257,
+     "roc_auc": 0.41317545274580253,
+     "roc_auc_ci": [
+      0.28236918612055545,
+      0.5742459131607497
+     ]
+    },
+    {
+     "subgroup": "metal: no",
+     "n": 19619,
+     "n_fractured": 12957,
+     "n_patients": 6030,
+     "prevalence": 0.6604312146388704,
+     "sensitivity": 0.6426641969591727,
+     "specificity": 0.7622335634944462,
+     "roc_auc": 0.7577826821910323,
+     "roc_auc_ci": [
+      0.7493439348527305,
+      0.7662468926578503
+     ]
+    },
+    {
+     "subgroup": "osteopenia: yes",
+     "n": 2473,
+     "n_fractured": 2408,
+     "n_patients": 1054,
+     "prevalence": 0.9737161342498989,
+     "sensitivity": 0.6976744186046512,
+     "specificity": 0.49230769230769234,
+     "roc_auc": 0.5778846153846152,
+     "roc_auc_ci": [
+      0.40141609913468945,
+      0.764085462033084
+     ]
+    },
+    {
+     "subgroup": "osteopenia: no",
+     "n": 17854,
+     "n_fractured": 11142,
+     "n_patients": 5961,
+     "prevalence": 0.6240618348829394,
+     "sensitivity": 0.6473703105367079,
+     "specificity": 0.7538736591179976,
+     "roc_auc": 0.7523883499580344,
+     "roc_auc_ci": [
+      0.7425709419225317,
+      0.761651668955108
+     ]
+    },
+    {
+     "subgroup": "initial_exam: yes",
+     "n": 10861,
+     "n_fractured": 4565,
+     "n_patients": 4929,
+     "prevalence": 0.42031120522972104,
+     "sensitivity": 0.4100766703176342,
+     "specificity": 0.7860546378653113,
+     "roc_auc": 0.6409147448057216,
+     "roc_auc_ci": [
+      0.6298489345461922,
+      0.6517657938553807
+     ]
+    },
+    {
+     "subgroup": "initial_exam: no",
+     "n": 9466,
+     "n_fractured": 8985,
+     "n_patients": 1998,
+     "prevalence": 0.9491865624339743,
+     "sensitivity": 0.7814134668892598,
+     "specificity": 0.29729729729729726,
+     "roc_auc": 0.5032741101188513,
+     "roc_auc_ci": [
+      0.4530917577002025,
+      0.5531071058542236
+     ]
+    }
+   ]
+  }
+ },
+ "gradcam_localisation": {
+  "external": {
+   "efficientnet_b0": {
+    "scored": 13550,
+    "fractured_images": 13550,
+    "without_a_box": 0,
+    "empty_maps": 0,
+    "hit": {
+     "n": 13550,
+     "events": 1578,
+     "rate": 0.11645756457564575,
+     "ci": [
+      0.11068312381965749,
+      0.12241323925211946
+     ]
+    },
+    "hit_within_15px": {
+     "n": 13550,
+     "events": 4016,
+     "rate": 0.29638376383763837,
+     "ci": [
+      0.28762102401178513,
+      0.3049050425800153
+     ]
+    },
+    "hit_within_15px_detected_only": {
+     "n": 12559,
+     "events": 3962,
+     "rate": 0.31547097698861376,
+     "ci": [
+      0.30604843962193196,
+      0.32509554936159385
+     ]
+    },
+    "hit_within_15px_missed_only": {
+     "n": 991,
+     "events": 54,
+     "rate": 0.054490413723511606,
+     "ci": [
+      0.040280960688602915,
+      0.06834170854271357
+     ]
+    },
+    "mean_energy_in_box": 0.04521056400956605,
+    "mean_box_area": 0.026760992450485684,
+    "median_distance_px": 35.0,
+    "map_size": 224
+   },
+   "resnet50": {
+    "scored": 13550,
+    "fractured_images": 13550,
+    "without_a_box": 0,
+    "empty_maps": 128,
+    "hit": {
+     "n": 13550,
+     "events": 789,
+     "rate": 0.058228782287822876,
+     "ci": [
+      0.054119943036194065,
+      0.06228372982933432
+     ]
+    },
+    "hit_within_15px": {
+     "n": 13550,
+     "events": 2660,
+     "rate": 0.196309963099631,
+     "ci": [
+      0.18912498118017032,
+      0.20383646577970987
+     ]
+    },
+    "hit_within_15px_detected_only": {
+     "n": 10568,
+     "events": 2549,
+     "rate": 0.2411998485995458,
+     "ci": [
+      0.23269062706329746,
+      0.2503296081663133
+     ]
+    },
+    "hit_within_15px_missed_only": {
+     "n": 2982,
+     "events": 111,
+     "rate": 0.03722334004024145,
+     "ci": [
+      0.030758819116078393,
+      0.04428473190890247
+     ]
+    },
+    "mean_energy_in_box": 0.037793100643364275,
+    "mean_box_area": 0.026760992450485684,
+    "median_distance_px": 42.37924020083418,
+    "map_size": 224
+   },
+   "vgg16": {
+    "scored": 13550,
+    "fractured_images": 13550,
+    "without_a_box": 0,
+    "empty_maps": 487,
+    "hit": {
+     "n": 13550,
+     "events": 2815,
+     "rate": 0.2077490774907749,
+     "ci": [
+      0.19968836572608334,
+      0.21555919006081917
+     ]
+    },
+    "hit_within_15px": {
+     "n": 13550,
+     "events": 4727,
+     "rate": 0.3488560885608856,
+     "ci": [
+      0.3388372116654621,
+      0.3585700730959142
+     ]
+    },
+    "hit_within_15px_detected_only": {
+     "n": 8893,
+     "events": 3804,
+     "rate": 0.42775216462386145,
+     "ci": [
+      0.4160196020953271,
+      0.43984228324245567
+     ]
+    },
+    "hit_within_15px_missed_only": {
+     "n": 4657,
+     "events": 923,
+     "rate": 0.19819626368907023,
+     "ci": [
+      0.18695496436358305,
+      0.2091583509991262
+     ]
+    },
+    "mean_energy_in_box": 0.11565045991785276,
+    "mean_box_area": 0.026760992450485684,
+    "median_distance_px": 36.0,
+    "map_size": 224
+   }
+  },
+  "internal": {
+   "efficientnet_b0": {
+    "scored": 108,
+    "fractured_images": 108,
+    "without_a_box": 0,
+    "empty_maps": 0,
+    "hit": {
+     "n": 108,
+     "events": 15,
+     "rate": 0.1388888888888889,
+     "ci": [
+      0.07407407407407407,
+      0.20393518518518391
+     ]
+    },
+    "hit_within_15px": {
+     "n": 108,
+     "events": 45,
+     "rate": 0.4166666666666667,
+     "ci": [
+      0.32407407407407407,
+      0.5092592592592593
+     ]
+    },
+    "hit_within_15px_detected_only": {
+     "n": 88,
+     "events": 45,
+     "rate": 0.5113636363636364,
+     "ci": [
+      0.4090909090909091,
+      0.6136363636363636
+     ]
+    },
+    "hit_within_15px_missed_only": {
+     "n": 20,
+     "events": 0,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "mean_energy_in_box": 0.03206807937735015,
+    "mean_box_area": 0.009533663725906978,
+    "median_distance_px": 22.977249200050075,
+    "map_size": 224
+   },
+   "resnet50": {
+    "scored": 108,
+    "fractured_images": 108,
+    "without_a_box": 0,
+    "empty_maps": 0,
+    "hit": {
+     "n": 108,
+     "events": 10,
+     "rate": 0.09259259259259259,
+     "ci": [
+      0.046296296296296294,
+      0.14814814814814814
+     ]
+    },
+    "hit_within_15px": {
+     "n": 108,
+     "events": 26,
+     "rate": 0.24074074074074073,
+     "ci": [
+      0.16666666666666666,
+      0.32407407407407407
+     ]
+    },
+    "hit_within_15px_detected_only": {
+     "n": 81,
+     "events": 26,
+     "rate": 0.32098765432098764,
+     "ci": [
+      0.2345679012345679,
+      0.41975308641975306
+     ]
+    },
+    "hit_within_15px_missed_only": {
+     "n": 27,
+     "events": 0,
+     "rate": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "mean_energy_in_box": 0.026909889312411908,
+    "mean_box_area": 0.009533663725906978,
+    "median_distance_px": 38.450867124832605,
+    "map_size": 224
+   },
+   "vgg16": {
+    "scored": 108,
+    "fractured_images": 108,
+    "without_a_box": 0,
+    "empty_maps": 7,
+    "hit": {
+     "n": 108,
+     "events": 30,
+     "rate": 0.2777777777777778,
+     "ci": [
+      0.19444444444444445,
+      0.3611111111111111
+     ]
+    },
+    "hit_within_15px": {
+     "n": 108,
+     "events": 58,
+     "rate": 0.5370370370370371,
+     "ci": [
+      0.4444444444444444,
+      0.6296296296296297
+     ]
+    },
+    "hit_within_15px_detected_only": {
+     "n": 85,
+     "events": 55,
+     "rate": 0.6470588235294118,
+     "ci": [
+      0.5411764705882353,
+      0.7411764705882353
+     ]
+    },
+    "hit_within_15px_missed_only": {
+     "n": 23,
+     "events": 3,
+     "rate": 0.13043478260869565,
+     "ci": [
+      0.0,
+      0.2608695652173913
+     ]
+    },
+    "mean_energy_in_box": 0.09387728566122568,
+    "mean_box_area": 0.009533663725906978,
+    "median_distance_px": 8.94427190999916,
+    "map_size": 224
+   }
+  }
+ },
+ "status": {
+  "code_commit": "0b7ec9c",
+  "pipeline_exit_status": 0,
+  "kind": "run",
+  "smoke_test_on_synthetic_data": false,
+  "selftest_epochs": null,
+  "where": "local computer",
+  "fracatlas_root": "D:\\fracture\\data\\FracAtlas_unpacked\\FracAtlas",
+  "grazpedwri_root": "D:\\fracture\\data\\archive_unpacked",
+  "seeds": [
+   "43",
+   "44",
+   "45",
+   "46"
+  ],
+  "hours_this_start": 123.385,
+  "finished": "2026-12-04 16:30:46",
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "cpu_count": 8,
+  "free_disk_gb": 18.5,
+  "base": "D:\\fracture",
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "cuda": false,
+  "torch_threads": 4,
+  "ram_gb": 34.2,
+  "cpu": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+  "run_finished": true
+ },
+ "journal_status": {
+  "stages": [
+   {
+    "stage": "pretrained weights",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.15
+   },
+   {
+    "stage": "which FracAtlas copy",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.05
+   },
+   {
+    "stage": "train efficientnet_b0",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 140.29
+   },
+   {
+    "stage": "train resnet50",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 252.6
+   },
+   {
+    "stage": "train vgg16",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 1028.94
+   },
+   {
+    "stage": "collect predictions and classical baselines",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 2.59
+   },
+   {
+    "stage": "metrics, intervals, paired tests",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 3.29
+   },
+   {
+    "stage": "decode the external cohort once",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 3.13
+   },
+   {
+    "stage": "external test efficientnet_b0",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 12.2
+   },
+   {
+    "stage": "external test resnet50",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 33.01
+   },
+   {
+    "stage": "external test vgg16",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 70.34
+   },
+   {
+    "stage": "figures and CPU latency",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.43
+   },
+   {
+    "stage": "Grad-CAM internal efficientnet_b0",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.4
+   },
+   {
+    "stage": "Grad-CAM internal resnet50",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.66
+   },
+   {
+    "stage": "Grad-CAM internal vgg16",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 1.45
+   },
+   {
+    "stage": "Grad-CAM external efficientnet_b0",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 29.91
+   },
+   {
+    "stage": "Grad-CAM external resnet50",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 67.7
+   },
+   {
+    "stage": "Grad-CAM external vgg16",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 191.91
+   },
+   {
+    "stage": "train efficientnet_b0 seed 43",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 160.29
+   },
+   {
+    "stage": "metrics efficientnet_b0 seed 43",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.76
+   },
+   {
+    "stage": "external test efficientnet_b0 seed 43",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 12.45
+   },
+   {
+    "stage": "train efficientnet_b0 seed 44",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 210.02
+   },
+   {
+    "stage": "metrics efficientnet_b0 seed 44",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.77
+   },
+   {
+    "stage": "external test efficientnet_b0 seed 44",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 12.59
+   },
+   {
+    "stage": "train efficientnet_b0 seed 45",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 137.69
+   },
+   {
+    "stage": "metrics efficientnet_b0 seed 45",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.76
+   },
+   {
+    "stage": "external test efficientnet_b0 seed 45",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 12.52
+   },
+   {
+    "stage": "train efficientnet_b0 seed 46",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 166.4
+   },
+   {
+    "stage": "metrics efficientnet_b0 seed 46",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.75
+   },
+   {
+    "stage": "external test efficientnet_b0 seed 46",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 12.11
+   },
+   {
+    "stage": "train resnet50 seed 43",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 391.71
+   },
+   {
+    "stage": "metrics resnet50 seed 43",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.86
+   },
+   {
+    "stage": "external test resnet50 seed 43",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 35.91
+   },
+   {
+    "stage": "train resnet50 seed 44",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 444.49
+   },
+   {
+    "stage": "metrics resnet50 seed 44",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.88
+   },
+   {
+    "stage": "external test resnet50 seed 44",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 33.11
+   },
+   {
+    "stage": "train resnet50 seed 45",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 272.4
+   },
+   {
+    "stage": "metrics resnet50 seed 45",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.74
+   },
+   {
+    "stage": "external test resnet50 seed 45",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 30.92
+   },
+   {
+    "stage": "train resnet50 seed 46",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 226.59
+   },
+   {
+    "stage": "metrics resnet50 seed 46",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.68
+   },
+   {
+    "stage": "external test resnet50 seed 46",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 28.15
+   },
+   {
+    "stage": "train vgg16 seed 43",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 727.21
+   },
+   {
+    "stage": "metrics vgg16 seed 43",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.8
+   },
+   {
+    "stage": "external test vgg16 seed 43",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 69.41
+   },
+   {
+    "stage": "train vgg16 seed 44",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 675.57
+   },
+   {
+    "stage": "metrics vgg16 seed 44",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.92
+   },
+   {
+    "stage": "external test vgg16 seed 44",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 79.14
+   },
+   {
+    "stage": "train vgg16 seed 45",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 868.22
+   },
+   {
+    "stage": "metrics vgg16 seed 45",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.82
+   },
+   {
+    "stage": "external test vgg16 seed 45",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 69.21
+   },
+   {
+    "stage": "train vgg16 seed 46",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 799.12
+   },
+   {
+    "stage": "metrics vgg16 seed 46",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 0.76
+   },
+   {
+    "stage": "external test vgg16 seed 46",
+    "state": "ok",
+    "returncode": 0,
+    "minutes": 79.0
+   },
+   {
+    "stage": "run",
+    "state": "complete",
+    "failed": [],
+    "skipped": []
+   }
+  ],
+  "notes": {
+   "smoke_test_on_synthetic_data": false,
+   "protocol_overrides": null,
+   "archs_requested": [
+    "efficientnet_b0",
+    "resnet50",
+    "vgg16"
+   ],
+   "further_seeds_requested": [
+    43,
+    44,
+    45,
+    46
+   ],
+   "frac_root": "D:\\fracture\\data\\FracAtlas_unpacked\\FracAtlas",
+   "ext_root": "D:\\fracture\\data\\archive_unpacked",
+   "started": "2026-11-29 13:07:44 +0100",
+   "archs_with_weights": [
+    "efficientnet_b0",
+    "resnet50",
+    "vgg16"
+   ],
+   "reference_model": "efficientnet_b0",
+   "external_boxes": {
+    "labels_dir": "D:\\fracture\\data\\archive_unpacked\\folder_structure\\yolov5\\labels",
+    "label_files": 20327,
+    "class_id": 3,
+    "class_id_source": "'fracture' in meta.yaml: ['boneanomaly', 'bonelesion', 'foreignbody', 'fracture', 'metal', 'periostealreaction', 'pronatorsign', 'softtissue', 'text']"
+   },
+   "finished": "2026-12-04 16:30:34 +0100"
+  },
+  "starts": 1,
+  "hours_of_earlier_starts": 0.0,
+  "elapsed_hours": 123.381
+ },
+ "weights": {
+  "efficientnet_b0": {
+   "architecture": "efficientnet_b0",
+   "source": "timm efficientnet_b0 (RandAugment recipe), ImageNet-1k",
+   "url": "https://github.com/rwightman/pytorch-image-models/releases/download/v0.1-weights/efficientnet_b0_ra-3dd342df.pth",
+   "weights_path": "D:\\fracture\\weights\\efficientnet_b0_imagenet_timm_as_torchvision.pth",
+   "error": null,
+   "file_sha256": "3dd342dfa1fee25ae65e7bbdf8998cad6e45d6e77e69d580f0bd14d3eeb0b3f3",
+   "tensor_digest": "cdbd6ef60086740d3300fafb0ddf3c839f1bf1368f76ed20faff3cbbccf90732",
+   "identical_to_cpu_run_of_2026_11_18": true
+  },
+  "resnet50": {
+   "architecture": "resnet50",
+   "source": "timm resnet50 (RandAugment + AugMix recipe), ImageNet-1k",
+   "url": "https://github.com/rwightman/pytorch-image-models/releases/download/v0.1-weights/resnet50_ram-a26f946b.pth",
+   "weights_path": "D:\\fracture\\weights\\resnet50_ram-a26f946b.pth",
+   "error": null,
+   "file_sha256": "a26f946bdcb2e618263d03d8b60b66a26f7788dbadc1940c315b2bf62020a3e7",
+   "tensor_digest": "81ceee049ed2b0370564e2eea80f1a3621b144847ce53b9ddcc6180892d30444",
+   "identical_to_cpu_run_of_2026_11_18": true
+  },
+  "vgg16": {
+   "architecture": "vgg16",
+   "source": "torchvision vgg16 IMAGENET1K_V1",
+   "url": "https://download.pytorch.org/models/vgg16-397923af.pth",
+   "weights_path": "D:\\fracture\\weights\\vgg16-397923af.pth",
+   "error": null,
+   "file_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+   "tensor_digest": "eb6c885f9fe9aed6bd4af01c7498e81c4ddc433caeb3f2f977d4fb35a014a8ee"
+  }
+ },
+ "fracatlas_copy_check": {
+  "reference_files": 4085,
+  "files_here": 4085,
+  "identical": 4085,
+  "different_content": 0,
+  "missing_here": 0,
+  "extra_here": 0,
+  "examples_different": [],
+  "dataset_csv_identical": true,
+  "same_copy": true
+ },
+ "external_cache": {
+  "csv_rows": 20327,
+  "csv_id_column": "filestem",
+  "csv_fracture_column": "fracture_visible",
+  "csv_encoding": "utf-8-sig",
+  "csv_delimiter": ",",
+  "csv_rows_without_png": [],
+  "n_csv_rows_without_png": 0,
+  "n_png_not_in_csv": 0,
+  "source_root": "D:\\fracture\\data\\archive_unpacked",
+  "image_size": 224,
+  "png_files_found": 20327,
+  "cached": 20327,
+  "limit": null,
+  "png_files_on_disk": 20327,
+  "stems_with_identical_copies": 0,
+  "stems_with_differing_copies_release_folder_used": 0,
+  "failed": [],
+  "source_modes": {
+   "I;16": 20327
+  },
+  "source_width": {
+   "min": 212,
+   "median": 549.0,
+   "max": 1664
+  },
+  "source_height": {
+   "min": 324,
+   "median": 999.0,
+   "max": 2328
+  },
+  "seconds_this_pass": 171.1,
+  "pillow": "12.3.0",
+  "torchvision": "0.29.2+cpu",
+  "verification": {
+   "checked": 200,
+   "identical": true,
+   "max_abs_difference": 0.0
+  }
+ },
+ "inference_timing": {
+  "efficientnet_b0": {
+   "device": "cpu",
+   "n_runs": 30,
+   "n_warmup": 5,
+   "torch_threads": 4,
+   "mean_ms": 33.93664000711093,
+   "std_ms": 5.5844626165363795,
+   "median_ms": 34.743850061204284,
+   "p95_ms": 41.724539984716095,
+   "cpu_model": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+   "image_size": 224
+  },
+  "resnet50": {
+   "device": "cpu",
+   "n_runs": 30,
+   "n_warmup": 5,
+   "torch_threads": 4,
+   "mean_ms": 87.32074666380261,
+   "std_ms": 11.823861921214341,
+   "median_ms": 87.64954999787733,
+   "p95_ms": 103.34036001586355,
+   "cpu_model": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+   "image_size": 224
+  },
+  "vgg16": {
+   "device": "cpu",
+   "n_runs": 30,
+   "n_warmup": 5,
+   "torch_threads": 4,
+   "mean_ms": 217.6187900089038,
+   "std_ms": 20.88333002082492,
+   "median_ms": 218.77149998908862,
+   "p95_ms": 235.90688000549562,
+   "cpu_model": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+   "image_size": 224
+  }
+ },
+ "efficientnet_b0_training": {
+  "architecture": "efficientnet_b0",
+  "best_val_auc": 0.9140291806958474,
+  "best_epoch": 17,
+  "epochs_run": 26,
+  "train_seconds": 8237.83,
+  "environment": {
+   "python": "3.13.17",
+   "platform": "Windows-11-10.0.26200-SP0",
+   "processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+   "cpu_count": 8,
+   "cpu_model": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+   "torch": "2.15.0+cpu",
+   "torchvision": "0.29.2+cpu",
+   "numpy": "2.5.3",
+   "pandas": "3.0.5",
+   "pillow": "12.3.0",
+   "sklearn": "1.9.1",
+   "cuda_available": false,
+   "cuda_version": null,
+   "gpu": null,
+   "git_commit": null,
+   "ram_gb": 31.9
+  },
+  "config": {
+   "seed": 42,
+   "output_dir": "D:\\fracture\\results\\fracatlas_efficientnet_b0",
+   "data": {
+    "name": "fracatlas",
+    "root": "D:\\fracture\\data\\FracAtlas_unpacked\\FracAtlas",
+    "image_size": 224,
+    "val_fraction": 0.15,
+    "test_fraction": 0.15,
+    "group_column": "patient_id"
+   },
+   "model": {
+    "architecture": "efficientnet_b0",
+    "pretrained": true,
+    "dropout": 0.5,
+    "head_hidden": 128,
+    "in_channels": 3,
+    "weights_path": "D:\\fracture\\weights\\efficientnet_b0_imagenet_timm_as_torchvision.pth"
+   },
+   "train": {
+    "epochs": 50,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "optimizer": "adam",
+    "head_only_epochs": 10,
+    "early_stopping_patience": 8,
+    "use_class_weights": true,
+    "num_workers": 0,
+    "amp": true
+   },
+   "eval": {
+    "threshold_strategy": "youden",
+    "fixed_threshold": 0.5,
+    "bootstrap_n": 2000,
+    "bootstrap_ci": 0.95
+   }
+  },
+  "checkpoint": "D:\\fracture\\results\\fracatlas_efficientnet_b0\\efficientnet_b0_best.pt",
+  "split_sizes": {
+   "train": 2818,
+   "val": 603,
+   "test": 603
+  },
+  "class_balance": {
+   "train": {
+    "n": 2818,
+    "positive": 503,
+    "negative": 2315,
+    "positive_rate": 0.1785
+   },
+   "val": {
+    "n": 603,
+    "positive": 108,
+    "negative": 495,
+    "positive_rate": 0.1791
+   },
+   "test": {
+    "n": 603,
+    "positive": 108,
+    "negative": 495,
+    "positive_rate": 0.1791
+   }
+  },
+  "near_duplicate_audit": {
+   "method": "dHash 64-bit within 4 bits, then correlation of 32 x 32 thumbnails (same picture >= 0.98, near-identical >= 0.95)",
+   "cross_partition_pairs": {
+    "train&val": 2977,
+    "train&test": 4257,
+    "val&test": 668
+   },
+   "total": 7902,
+   "identical_hash_pairs": 118,
+   "same_picture_pairs": 0,
+   "near_identical_pairs": 111,
+   "flagged_pairs": 111,
+   "pairs_listed": [
+    {
+     "correlation": 0.98,
+     "hamming": 0,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Fractured\\IMG0002646.jpg",
+      "label": 1
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Fractured\\IMG0004072.jpg",
+      "label": 1
+     }
+    },
+    {
+     "correlation": 0.9796,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001016.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0003015.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9794,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001311.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001430.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9782,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003719.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003029.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9777,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003379.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003494.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9773,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001978.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Fractured\\IMG0003070.jpg",
+      "label": 1
+     }
+    },
+    {
+     "correlation": 0.9763,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003481.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Fractured\\IMG0001933.jpg",
+      "label": 1
+     }
+    },
+    {
+     "correlation": 0.9756,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002863.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003760.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9754,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001791.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001182.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9752,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003640.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0002895.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9748,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001237.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0000674.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9746,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001807.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001182.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9745,
+     "hamming": 1,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003693.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001430.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9743,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001727.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0002803.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9726,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002773.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0002854.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9726,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0004164.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0002854.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9718,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001542.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0002128.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9716,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001027.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0000686.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9713,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003107.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003193.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.971,
+     "hamming": 1,
+     "a": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003760.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000509.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9709,
+     "hamming": 1,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003665.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000509.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9705,
+     "hamming": 2,
+     "a": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0000686.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000653.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9701,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002686.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000855.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9696,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001996.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003412.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9691,
+     "hamming": 0,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003674.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001430.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9685,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002863.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0003015.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9681,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002861.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0003244.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9676,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003413.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003645.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9671,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003118.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000509.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.967,
+     "hamming": 1,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003632.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001979.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9668,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0000089.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000090.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9666,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Fractured\\IMG0002518.jpg",
+      "label": 1
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Fractured\\IMG0001365.jpg",
+      "label": 1
+     }
+    },
+    {
+     "correlation": 0.9666,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003268.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000653.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9662,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003640.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000956.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9662,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0000542.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003464.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9655,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0000557.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Fractured\\IMG0003569.jpg",
+      "label": 1
+     }
+    },
+    {
+     "correlation": 0.9654,
+     "hamming": 2,
+     "a": {
+      "split": "val",
+      "filepath": "images\\Fractured\\IMG0001933.jpg",
+      "label": 1
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001977.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9649,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001010.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001095.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9645,
+     "hamming": 4,
+     "a": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003645.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001687.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9641,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002728.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0003205.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9639,
+     "hamming": 1,
+     "a": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0002949.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001977.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9639,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001807.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0001797.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9638,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0000556.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0002864.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9633,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003242.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0000686.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9633,
+     "hamming": 1,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Fractured\\IMG0002524.jpg",
+      "label": 1
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Fractured\\IMG0001933.jpg",
+      "label": 1
+     }
+    },
+    {
+     "correlation": 0.9627,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003669.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0003015.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9623,
+     "hamming": 1,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001647.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0002656.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9622,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003062.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Fractured\\IMG0003121.jpg",
+      "label": 1
+     }
+    },
+    {
+     "correlation": 0.9621,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003024.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0002718.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9617,
+     "hamming": 2,
+     "a": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0000481.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0003410.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9615,
+     "hamming": 1,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003045.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Fractured\\IMG0001933.jpg",
+      "label": 1
+     }
+    },
+    {
+     "correlation": 0.9615,
+     "hamming": 1,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0004307.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Fractured\\IMG0001933.jpg",
+      "label": 1
+     }
+    },
+    {
+     "correlation": 0.9614,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001851.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000547.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9611,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002023.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003444.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9609,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003472.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0003779.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9606,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Fractured\\IMG0002650.jpg",
+      "label": 1
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001403.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9603,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0000992.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0000686.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9602,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003447.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0003655.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9601,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003417.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0002854.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.96,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003189.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0003410.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.96,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002837.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0002718.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9599,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001972.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0000585.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9593,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001949.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0001106.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9588,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002837.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000653.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9588,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002029.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000915.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9588,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0000510.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0000362.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.958,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002048.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0000686.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9577,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003413.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Fractured\\IMG0002126.jpg",
+      "label": 1
+     }
+    },
+    {
+     "correlation": 0.9577,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001811.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001167.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9576,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001016.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003137.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9575,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003318.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000966.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9575,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001202.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0001797.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9573,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002723.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0002642.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9568,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003665.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003760.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9558,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003189.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0004027.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9553,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003242.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000653.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9552,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003808.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003061.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9549,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001898.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0000971.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9549,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003842.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0002894.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9546,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003118.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001430.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9544,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003062.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003061.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9542,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0000853.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0003868.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9541,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001727.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003464.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9539,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003425.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0003426.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9535,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001502.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001309.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9535,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002755.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0002718.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9533,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003209.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0002718.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9533,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0000885.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001399.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9532,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002629.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003464.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9531,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002629.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001167.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.953,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003347.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003137.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9529,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0000706.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0003163.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9529,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Fractured\\IMG0002524.jpg",
+      "label": 1
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001977.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9527,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Fractured\\IMG0003396.jpg",
+      "label": 1
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0002835.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9525,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002842.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003137.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9523,
+     "hamming": 1,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003642.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0001430.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9523,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003209.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0002854.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9522,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002906.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000915.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9522,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Fractured\\IMG0002516.jpg",
+      "label": 1
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Fractured\\IMG0001365.jpg",
+      "label": 1
+     }
+    },
+    {
+     "correlation": 0.9521,
+     "hamming": 0,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002735.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Fractured\\IMG0002737.jpg",
+      "label": 1
+     }
+    },
+    {
+     "correlation": 0.9515,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001972.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000488.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9515,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003209.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0002060.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9514,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001672.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0003360.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9513,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003669.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000509.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9512,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003716.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0002713.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9511,
+     "hamming": 0,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0001242.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0001134.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9507,
+     "hamming": 1,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0002747.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0003042.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9507,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003347.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0001775.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9507,
+     "hamming": 2,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003347.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000915.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9504,
+     "hamming": 3,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0003669.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "val",
+      "filepath": "images\\Non_fractured\\IMG0003760.jpg",
+      "label": 0
+     }
+    },
+    {
+     "correlation": 0.9503,
+     "hamming": 4,
+     "a": {
+      "split": "train",
+      "filepath": "images\\Non_fractured\\IMG0000313.jpg",
+      "label": 0
+     },
+     "b": {
+      "split": "test",
+      "filepath": "images\\Non_fractured\\IMG0000509.jpg",
+      "label": 0
+     }
+    }
+   ],
+   "pairs_listed_n": 111,
+   "listed_pairs_with_different_labels": 12
+  },
+  "data_audit": {
+   "label_source": "dataset.csv column 'fractured'",
+   "files_found": 4085,
+   "unique_image_ids": 4083,
+   "csv_rows": 4083,
+   "in_both_class_folders": [
+    "IMG0003375",
+    "IMG0003376"
+   ],
+   "excluded_ambiguous_label": [],
+   "excluded_folder_csv_conflict": [],
+   "excluded_unreadable": [
+    {
+     "image_id": "IMG0004028",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004028.jpg",
+     "error": "OSError: image file is truncated (20 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004029",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004029.jpg",
+     "error": "OSError: image file is truncated (22 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004036",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004036.jpg",
+     "error": "OSError: image file is truncated (14 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004070",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004070.jpg",
+     "error": "OSError: image file is truncated (41 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004073",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004073.jpg",
+     "error": "OSError: image file is truncated (3 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004076",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004076.jpg",
+     "error": "OSError: image file is truncated (0 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004079",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004079.jpg",
+     "error": "OSError: image file is truncated (24 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004084",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004084.jpg",
+     "error": "OSError: image file is truncated (5 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004092",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004092.jpg",
+     "error": "OSError: image file is truncated (3 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004098",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004098.jpg",
+     "error": "OSError: image file is truncated (17 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004100",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004100.jpg",
+     "error": "OSError: image file is truncated (15 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004109",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004109.jpg",
+     "error": "OSError: image file is truncated (5 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004119",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004119.jpg",
+     "error": "OSError: image file is truncated (6 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004120",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004120.jpg",
+     "error": "OSError: image file is truncated (8 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004121",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004121.jpg",
+     "error": "OSError: image file is truncated (40 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004122",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004122.jpg",
+     "error": "OSError: image file is truncated (26 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004123",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004123.jpg",
+     "error": "OSError: image file is truncated (17 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004129",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004129.jpg",
+     "error": "OSError: image file is truncated (6 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004130",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004130.jpg",
+     "error": "OSError: image file is truncated (8 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004134",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004134.jpg",
+     "error": "OSError: image file is truncated (1 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004142",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004142.jpg",
+     "error": "OSError: image file is truncated (32 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004143",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004143.jpg",
+     "error": "OSError: image file is truncated (10 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004145",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004145.jpg",
+     "error": "OSError: image file is truncated (10 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004148",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004148.jpg",
+     "error": "OSError: image file is truncated (14 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004149",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004149.jpg",
+     "error": "OSError: image file is truncated (33 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004154",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004154.jpg",
+     "error": "OSError: image file is truncated (22 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004155",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004155.jpg",
+     "error": "OSError: image file is truncated (18 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004159",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004159.jpg",
+     "error": "OSError: image file is truncated (8 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004169",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004169.jpg",
+     "error": "OSError: image file is truncated (14 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004170",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004170.jpg",
+     "error": "OSError: image file is truncated (11 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004173",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004173.jpg",
+     "error": "OSError: image file is truncated (0 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004174",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004174.jpg",
+     "error": "OSError: image file is truncated (4 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004177",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004177.jpg",
+     "error": "OSError: image file is truncated (34 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004189",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004189.jpg",
+     "error": "OSError: image file is truncated (16 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004194",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004194.jpg",
+     "error": "OSError: image file is truncated (10 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004226",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004226.jpg",
+     "error": "OSError: image file is truncated (23 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004227",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004227.jpg",
+     "error": "OSError: image file is truncated (30 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004228",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004228.jpg",
+     "error": "OSError: image file is truncated (17 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004251",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004251.jpg",
+     "error": "OSError: image file is truncated (19 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004252",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004252.jpg",
+     "error": "OSError: image file is truncated (67 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004255",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004255.jpg",
+     "error": "OSError: image file is truncated (20 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004256",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004256.jpg",
+     "error": "OSError: image file is truncated (66 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004258",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004258.jpg",
+     "error": "OSError: image file is truncated (0 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004259",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004259.jpg",
+     "error": "OSError: image file is truncated (7 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004263",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004263.jpg",
+     "error": "OSError: image file is truncated (24 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004273",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004273.jpg",
+     "error": "OSError: image file is truncated (8 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004275",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004275.jpg",
+     "error": "OSError: image file is truncated (24 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004278",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004278.jpg",
+     "error": "OSError: image file is truncated (29 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004279",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004279.jpg",
+     "error": "OSError: image file is truncated (5 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004285",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004285.jpg",
+     "error": "OSError: image file is truncated (9 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004286",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004286.jpg",
+     "error": "OSError: image file is truncated (46 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004288",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004288.jpg",
+     "error": "OSError: image file is truncated (1 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004290",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004290.jpg",
+     "error": "OSError: image file is truncated (54 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004291",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004291.jpg",
+     "error": "OSError: image file is truncated (13 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004297",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004297.jpg",
+     "error": "OSError: image file is truncated (5 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004298",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004298.jpg",
+     "error": "OSError: image file is truncated (19 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004304",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004304.jpg",
+     "error": "OSError: image file is truncated (22 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004308",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004308.jpg",
+     "error": "OSError: image file is truncated (40 bytes not processed)"
+    },
+    {
+     "image_id": "IMG0004347",
+     "label": 0,
+     "filepath": "images\\Non_fractured\\IMG0004347.jpg",
+     "error": "OSError: image file is truncated (40 bytes not processed)"
+    }
+   ],
+   "excluded_unreadable_positive": 0,
+   "images_verified": true,
+   "same_picture_rule": "64-bit dHash within 4 bits AND a correlation of 32 x 32 thumbnails of at least 0.98",
+   "same_picture_groups": 93,
+   "images_in_same_picture_groups": 198,
+   "same_picture_groups_with_both_labels": 5,
+   "same_picture_group_members": [
+    [
+     "IMG0000000",
+     "IMG0001370",
+     "IMG0002292"
+    ],
+    [
+     "IMG0000001",
+     "IMG0001508",
+     "IMG0002295"
+    ],
+    [
+     "IMG0000002",
+     "IMG0001295",
+     "IMG0002296"
+    ],
+    [
+     "IMG0000003",
+     "IMG0000005",
+     "IMG0001378",
+     "IMG0002291",
+     "IMG0002293"
+    ],
+    [
+     "IMG0000004",
+     "IMG0001414",
+     "IMG0002297"
+    ],
+    [
+     "IMG0000006",
+     "IMG0001998",
+     "IMG0002294"
+    ],
+    [
+     "IMG0000239",
+     "IMG0000240"
+    ],
+    [
+     "IMG0000261",
+     "IMG0002299",
+     "IMG0002300"
+    ],
+    [
+     "IMG0001593",
+     "IMG0001620"
+    ],
+    [
+     "IMG0001763",
+     "IMG0002615"
+    ],
+    [
+     "IMG0001831",
+     "IMG0001833"
+    ],
+    [
+     "IMG0002298",
+     "IMG0002379",
+     "IMG0002467"
+    ],
+    [
+     "IMG0002337",
+     "IMG0002340"
+    ],
+    [
+     "IMG0002533",
+     "IMG0002911"
+    ],
+    [
+     "IMG0002626",
+     "IMG0004081"
+    ],
+    [
+     "IMG0002640",
+     "IMG0004075"
+    ],
+    [
+     "IMG0002647",
+     "IMG0004071"
+    ],
+    [
+     "IMG0002653",
+     "IMG0004068"
+    ],
+    [
+     "IMG0002659",
+     "IMG0004065"
+    ],
+    [
+     "IMG0002662",
+     "IMG0004062"
+    ],
+    [
+     "IMG0002667",
+     "IMG0004060"
+    ],
+    [
+     "IMG0002668",
+     "IMG0004061"
+    ],
+    [
+     "IMG0002669",
+     "IMG0004059"
+    ],
+    [
+     "IMG0002676",
+     "IMG0004108"
+    ],
+    [
+     "IMG0002680",
+     "IMG0004107"
+    ],
+    [
+     "IMG0002682",
+     "IMG0004105"
+    ],
+    [
+     "IMG0002683",
+     "IMG0004106"
+    ],
+    [
+     "IMG0002693",
+     "IMG0004097"
+    ],
+    [
+     "IMG0002694",
+     "IMG0004096"
+    ],
+    [
+     "IMG0002696",
+     "IMG0004094"
+    ],
+    [
+     "IMG0002709",
+     "IMG0004087"
+    ],
+    [
+     "IMG0002741",
+     "IMG0004118"
+    ],
+    [
+     "IMG0002745",
+     "IMG0004116"
+    ],
+    [
+     "IMG0002749",
+     "IMG0004113"
+    ],
+    [
+     "IMG0002750",
+     "IMG0004114"
+    ],
+    [
+     "IMG0002752",
+     "IMG0004112"
+    ],
+    [
+     "IMG0002762",
+     "IMG0004172"
+    ],
+    [
+     "IMG0002767",
+     "IMG0004168"
+    ],
+    [
+     "IMG0002770",
+     "IMG0004167"
+    ],
+    [
+     "IMG0002773",
+     "IMG0004164"
+    ],
+    [
+     "IMG0002777",
+     "IMG0004161"
+    ],
+    [
+     "IMG0002779",
+     "IMG0004160"
+    ],
+    [
+     "IMG0002790",
+     "IMG0004151"
+    ],
+    [
+     "IMG0002796",
+     "IMG0004146"
+    ],
+    [
+     "IMG0002808",
+     "IMG0004138"
+    ],
+    [
+     "IMG0002816",
+     "IMG0004185"
+    ],
+    [
+     "IMG0002822",
+     "IMG0004182"
+    ],
+    [
+     "IMG0002825",
+     "IMG0004179"
+    ],
+    [
+     "IMG0002828",
+     "IMG0004178"
+    ],
+    [
+     "IMG0002830",
+     "IMG0004176"
+    ],
+    [
+     "IMG0002836",
+     "IMG0004214"
+    ],
+    [
+     "IMG0002846",
+     "IMG0004209"
+    ],
+    [
+     "IMG0002847",
+     "IMG0004208"
+    ],
+    [
+     "IMG0002848",
+     "IMG0004206"
+    ],
+    [
+     "IMG0002849",
+     "IMG0004207"
+    ],
+    [
+     "IMG0002858",
+     "IMG0004201"
+    ],
+    [
+     "IMG0002866",
+     "IMG0004195"
+    ],
+    [
+     "IMG0002868",
+     "IMG0004193"
+    ],
+    [
+     "IMG0002875",
+     "IMG0004188"
+    ],
+    [
+     "IMG0002882",
+     "IMG0004245"
+    ],
+    [
+     "IMG0002883",
+     "IMG0004244"
+    ],
+    [
+     "IMG0002886",
+     "IMG0004243"
+    ],
+    [
+     "IMG0002890",
+     "IMG0004241"
+    ],
+    [
+     "IMG0002897",
+     "IMG0004236"
+    ],
+    [
+     "IMG0002905",
+     "IMG0004233"
+    ],
+    [
+     "IMG0002919",
+     "IMG0004225"
+    ],
+    [
+     "IMG0002922",
+     "IMG0004223"
+    ],
+    [
+     "IMG0002935",
+     "IMG0004217"
+    ],
+    [
+     "IMG0002940",
+     "IMG0004270"
+    ],
+    [
+     "IMG0002945",
+     "IMG0004266"
+    ],
+    [
+     "IMG0002946",
+     "IMG0004267"
+    ],
+    [
+     "IMG0002947",
+     "IMG0004264"
+    ],
+    [
+     "IMG0002948",
+     "IMG0004265"
+    ],
+    [
+     "IMG0002952",
+     "IMG0004262"
+    ],
+    [
+     "IMG0002956",
+     "IMG0004260"
+    ],
+    [
+     "IMG0002988",
+     "IMG0004287"
+    ],
+    [
+     "IMG0002994",
+     "IMG0004284"
+    ],
+    [
+     "IMG0002998",
+     "IMG0004280"
+    ],
+    [
+     "IMG0003002",
+     "IMG0004277"
+    ],
+    [
+     "IMG0003012",
+     "IMG0004274"
+    ],
+    [
+     "IMG0003016",
+     "IMG0004294"
+    ],
+    [
+     "IMG0003020",
+     "IMG0004320"
+    ],
+    [
+     "IMG0003034",
+     "IMG0004314",
+     "IMG0004341"
+    ],
+    [
+     "IMG0003040",
+     "IMG0004310",
+     "IMG0004346"
+    ],
+    [
+     "IMG0003045",
+     "IMG0004307"
+    ],
+    [
+     "IMG0003052",
+     "IMG0004302"
+    ],
+    [
+     "IMG0003060",
+     "IMG0004299"
+    ],
+    [
+     "IMG0003063",
+     "IMG0004295"
+    ],
+    [
+     "IMG0003064",
+     "IMG0004296"
+    ],
+    [
+     "IMG0003677",
+     "IMG0003799"
+    ],
+    [
+     "IMG0004042",
+     "IMG0004375"
+    ],
+    [
+     "IMG0004043",
+     "IMG0004376"
+    ],
+    [
+     "IMG0004044",
+     "IMG0004374"
+    ]
+   ],
+   "files_not_in_csv": [],
+   "csv_rows_without_file": [],
+   "n_excluded": 59,
+   "n_included": 4024,
+   "included_positive": 719,
+   "included_negative": 3305
+  },
+  "split_seed": 42,
+  "train_seed": 42,
+  "split_level": "image, stratified by label; copies of the same picture kept in one partition (no patient identifier in the release)",
+  "pretrained_weights": {
+   "source": "D:\\fracture\\weights\\efficientnet_b0_imagenet_timm_as_torchvision.pth",
+   "sha256": "32bee483e91799287acfa5bf6d2680ab41ef5fa331caff471b4989e7ef59fa3e"
+  },
+  "resumed_at_epochs": [],
+  "history_length": 26
+ }
+}

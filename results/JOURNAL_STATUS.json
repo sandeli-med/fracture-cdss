@@ -1,0 +1,368 @@
+{
+ "stages": [
+  {
+   "stage": "pretrained weights",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.15
+  },
+  {
+   "stage": "which FracAtlas copy",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.05
+  },
+  {
+   "stage": "train efficientnet_b0",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 140.29
+  },
+  {
+   "stage": "train resnet50",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 252.6
+  },
+  {
+   "stage": "train vgg16",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 1028.94
+  },
+  {
+   "stage": "collect predictions and classical baselines",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 2.59
+  },
+  {
+   "stage": "metrics, intervals, paired tests",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 3.29
+  },
+  {
+   "stage": "decode the external cohort once",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 3.13
+  },
+  {
+   "stage": "external test efficientnet_b0",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 12.2
+  },
+  {
+   "stage": "external test resnet50",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 33.01
+  },
+  {
+   "stage": "external test vgg16",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 70.34
+  },
+  {
+   "stage": "figures and CPU latency",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.43
+  },
+  {
+   "stage": "Grad-CAM internal efficientnet_b0",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.4
+  },
+  {
+   "stage": "Grad-CAM internal resnet50",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.66
+  },
+  {
+   "stage": "Grad-CAM internal vgg16",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 1.45
+  },
+  {
+   "stage": "Grad-CAM external efficientnet_b0",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 29.91
+  },
+  {
+   "stage": "Grad-CAM external resnet50",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 67.7
+  },
+  {
+   "stage": "Grad-CAM external vgg16",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 191.91
+  },
+  {
+   "stage": "train efficientnet_b0 seed 43",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 160.29
+  },
+  {
+   "stage": "metrics efficientnet_b0 seed 43",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.76
+  },
+  {
+   "stage": "external test efficientnet_b0 seed 43",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 12.45
+  },
+  {
+   "stage": "train efficientnet_b0 seed 44",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 210.02
+  },
+  {
+   "stage": "metrics efficientnet_b0 seed 44",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.77
+  },
+  {
+   "stage": "external test efficientnet_b0 seed 44",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 12.59
+  },
+  {
+   "stage": "train efficientnet_b0 seed 45",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 137.69
+  },
+  {
+   "stage": "metrics efficientnet_b0 seed 45",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.76
+  },
+  {
+   "stage": "external test efficientnet_b0 seed 45",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 12.52
+  },
+  {
+   "stage": "train efficientnet_b0 seed 46",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 166.4
+  },
+  {
+   "stage": "metrics efficientnet_b0 seed 46",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.75
+  },
+  {
+   "stage": "external test efficientnet_b0 seed 46",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 12.11
+  },
+  {
+   "stage": "train resnet50 seed 43",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 391.71
+  },
+  {
+   "stage": "metrics resnet50 seed 43",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.86
+  },
+  {
+   "stage": "external test resnet50 seed 43",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 35.91
+  },
+  {
+   "stage": "train resnet50 seed 44",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 444.49
+  },
+  {
+   "stage": "metrics resnet50 seed 44",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.88
+  },
+  {
+   "stage": "external test resnet50 seed 44",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 33.11
+  },
+  {
+   "stage": "train resnet50 seed 45",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 272.4
+  },
+  {
+   "stage": "metrics resnet50 seed 45",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.74
+  },
+  {
+   "stage": "external test resnet50 seed 45",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 30.92
+  },
+  {
+   "stage": "train resnet50 seed 46",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 226.59
+  },
+  {
+   "stage": "metrics resnet50 seed 46",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.68
+  },
+  {
+   "stage": "external test resnet50 seed 46",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 28.15
+  },
+  {
+   "stage": "train vgg16 seed 43",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 727.21
+  },
+  {
+   "stage": "metrics vgg16 seed 43",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.8
+  },
+  {
+   "stage": "external test vgg16 seed 43",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 69.41
+  },
+  {
+   "stage": "train vgg16 seed 44",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 675.57
+  },
+  {
+   "stage": "metrics vgg16 seed 44",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.92
+  },
+  {
+   "stage": "external test vgg16 seed 44",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 79.14
+  },
+  {
+   "stage": "train vgg16 seed 45",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 868.22
+  },
+  {
+   "stage": "metrics vgg16 seed 45",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.82
+  },
+  {
+   "stage": "external test vgg16 seed 45",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 69.21
+  },
+  {
+   "stage": "train vgg16 seed 46",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 799.12
+  },
+  {
+   "stage": "metrics vgg16 seed 46",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 0.76
+  },
+  {
+   "stage": "external test vgg16 seed 46",
+   "state": "ok",
+   "returncode": 0,
+   "minutes": 79.0
+  },
+  {
+   "stage": "run",
+   "state": "complete",
+   "failed": [],
+   "skipped": []
+  }
+ ],
+ "notes": {
+  "smoke_test_on_synthetic_data": false,
+  "protocol_overrides": null,
+  "archs_requested": [
+   "efficientnet_b0",
+   "resnet50",
+   "vgg16"
+  ],
+  "further_seeds_requested": [
+   43,
+   44,
+   45,
+   46
+  ],
+  "frac_root": "D:\\fracture\\data\\FracAtlas_unpacked\\FracAtlas",
+  "ext_root": "D:\\fracture\\data\\archive_unpacked",
+  "started": "2026-11-29 13:07:44 +0100",
+  "archs_with_weights": [
+   "efficientnet_b0",
+   "resnet50",
+   "vgg16"
+  ],
+  "reference_model": "efficientnet_b0",
+  "external_boxes": {
+   "labels_dir": "D:\\fracture\\data\\archive_unpacked\\folder_structure\\yolov5\\labels",
+   "label_files": 20327,
+   "class_id": 3,
+   "class_id_source": "'fracture' in meta.yaml: ['boneanomaly', 'bonelesion', 'foreignbody', 'fracture', 'metal', 'periostealreaction', 'pronatorsign', 'softtissue', 'text']"
+  },
+  "finished": "2026-12-04 16:30:34 +0100"
+ },
+ "starts": 1,
+ "hours_of_earlier_starts": 0.0,
+ "elapsed_hours": 123.381
+}

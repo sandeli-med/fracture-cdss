@@ -1,0 +1,4 @@
+2026-11-30 14:54:31,854 | INFO    | figures | efficientnet_b0: 33.9 +/- 5.6 ms on CPU (4 threads, Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz)
+2026-11-30 14:54:35,328 | INFO    | figures | resnet50: 87.3 +/- 11.8 ms on CPU (4 threads, Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz)
+2026-11-30 14:54:44,647 | INFO    | figures | vgg16: 217.6 +/- 20.9 ms on CPU (4 threads, Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz)
+2026-11-30 14:54:44,850 | INFO    | figures | external ROC-AUC 0.7162 (delta -0.2097)

@@ -1,0 +1,23 @@
+CHECK REPORT 2026-11-29 11:31
+
+python: 3.13.17
+platform: Windows-11-10.0.26200-SP0
+machine: AMD64
+cpu_count: 8
+free_disk_gb: 41.1
+base: D:\fracture
+torch: 2.15.0+cpu
+torchvision: 0.29.2+cpu
+cuda: False
+torch_threads: 4
+ram_gb: 34.2
+cpu: Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz
+
+code: 0b7ec9c
+tests: 235 passed, 2 skipped, 1 warning in 194.15s (0:03:14)
+FracAtlas: D:\fracture\data\FracAtlas_unpacked\FracAtlas
+GRAZPEDWRI-DX: D:\fracture\data\archive_unpacked
+estimated hours for the whole study: 152.6
+milestones (hours): [['primary analysis complete: three networks with training seed 42, external test, Grad-CAM', 37.3], ['4 further training seeds of efficientnet_b0 complete', 48.9], ['4 further training seeds of resnet50 complete', 78.9], ['4 further training seeds of vgg16 complete', 152.6]]
+
+RESULT: READY FOR 2_RUN.bat

@@ -1,0 +1,895 @@
+
+===== run started 2026-11-29 13:07 =====
+Looking for the data sets
+   FracAtlas found in D:\fracture\data\FracAtlas_unpacked\FracAtlas: 719 + 3,366 image files
+   dataset.csv with 20,327 PNG files in D:\fracture\data\archive_unpacked
+      written as utf-8-sig, separator ','; file-name column: filestem, fracture column: fracture_visible
+
+FracAtlas:      D:\fracture\data\FracAtlas_unpacked\FracAtlas
+GRAZPEDWRI-DX:  D:\fracture\data\archive_unpacked
+results folder: D:\fracture\results
+
+Keep the computer plugged in, with the lid open. To stop: press Ctrl+C once, or close this window.
+To continue after any stop: start 2_RUN.bat again. Finished work is not repeated.
+Order: first the primary analysis (three networks, training seed 42), then the further training seeds,
+one network after the other. A line starting with MILESTONE marks the end of each part.
+
+[13:07:44 +0.00h] journal run | work D:\fracture\results | smoke False | overrides none
+[13:07:44 +0.00h] === pretrained weights
+[13:07:53 +0.00h] [ok] pretrained weights in 0.2 min
+[13:07:53 +0.00h] === which FracAtlas copy
+[13:07:55 +0.00h] [ok] which FracAtlas copy in 0.0 min
+[13:07:55 +0.00h] === train efficientnet_b0
+      29 Nov 13:10 fracatlas_efficientnet_b0 | Stage 1: head-only for 10 epochs
+      29 Nov 13:12 fracatlas_efficientnet_b0 | epoch   0 | train_loss=1.1137 | val_loss=0.6676 | val_auc=0.8037
+      29 Nov 13:15 fracatlas_efficientnet_b0 | epoch   1 | train_loss=1.0695 | val_loss=0.6004 | val_auc=0.8178
+      29 Nov 13:18 fracatlas_efficientnet_b0 | epoch   2 | train_loss=1.0070 | val_loss=0.5479 | val_auc=0.8156
+      29 Nov 13:21 fracatlas_efficientnet_b0 | epoch   3 | train_loss=0.9672 | val_loss=0.5285 | val_auc=0.8219
+      29 Nov 13:24 fracatlas_efficientnet_b0 | epoch   4 | train_loss=0.9516 | val_loss=0.5124 | val_auc=0.8331
+      29 Nov 13:27 fracatlas_efficientnet_b0 | epoch   5 | train_loss=0.9337 | val_loss=0.5374 | val_auc=0.8378
+      29 Nov 13:30 fracatlas_efficientnet_b0 | epoch   6 | train_loss=0.9280 | val_loss=0.5212 | val_auc=0.8264
+      29 Nov 13:33 fracatlas_efficientnet_b0 | epoch   7 | train_loss=0.8969 | val_loss=0.4867 | val_auc=0.8292
+      29 Nov 13:36 fracatlas_efficientnet_b0 | epoch   8 | train_loss=0.8833 | val_loss=0.4787 | val_auc=0.8325
+      29 Nov 13:38 fracatlas_efficientnet_b0 | epoch   9 | train_loss=0.8853 | val_loss=0.4692 | val_auc=0.8336
+      29 Nov 13:38 fracatlas_efficientnet_b0 | Stage 2: backbone unfrozen
+      29 Nov 13:45 fracatlas_efficientnet_b0 | epoch  10 | train_loss=0.8412 | val_loss=0.4794 | val_auc=0.8651
+      29 Nov 13:52 fracatlas_efficientnet_b0 | epoch  11 | train_loss=0.6890 | val_loss=0.4834 | val_auc=0.8666
+      29 Nov 13:59 fracatlas_efficientnet_b0 | epoch  12 | train_loss=0.6166 | val_loss=0.3676 | val_auc=0.8865
+      29 Nov 14:06 fracatlas_efficientnet_b0 | epoch  13 | train_loss=0.5928 | val_loss=0.3185 | val_auc=0.8986
+      29 Nov 14:12 fracatlas_efficientnet_b0 | epoch  14 | train_loss=0.5957 | val_loss=0.3522 | val_auc=0.9113
+      29 Nov 14:19 fracatlas_efficientnet_b0 | epoch  15 | train_loss=0.4907 | val_loss=0.3231 | val_auc=0.9123
+      29 Nov 14:26 fracatlas_efficientnet_b0 | epoch  16 | train_loss=0.4324 | val_loss=0.3064 | val_auc=0.8859
+      29 Nov 14:33 fracatlas_efficientnet_b0 | epoch  17 | train_loss=0.4343 | val_loss=0.2795 | val_auc=0.9140
+      29 Nov 14:40 fracatlas_efficientnet_b0 | epoch  18 | train_loss=0.3601 | val_loss=0.3185 | val_auc=0.8876
+      29 Nov 14:46 fracatlas_efficientnet_b0 | epoch  19 | train_loss=0.3136 | val_loss=0.3227 | val_auc=0.8867
+      29 Nov 14:53 fracatlas_efficientnet_b0 | epoch  20 | train_loss=0.3355 | val_loss=0.3107 | val_auc=0.8914
+      29 Nov 15:00 fracatlas_efficientnet_b0 | epoch  21 | train_loss=0.3115 | val_loss=0.3556 | val_auc=0.9053
+      29 Nov 15:07 fracatlas_efficientnet_b0 | epoch  22 | train_loss=0.3160 | val_loss=0.3577 | val_auc=0.8827
+      29 Nov 15:14 fracatlas_efficientnet_b0 | epoch  23 | train_loss=0.2774 | val_loss=0.3364 | val_auc=0.9083
+      29 Nov 15:20 fracatlas_efficientnet_b0 | epoch  24 | train_loss=0.2408 | val_loss=0.3612 | val_auc=0.8935
+      29 Nov 15:27 fracatlas_efficientnet_b0 | epoch  25 | train_loss=0.2264 | val_loss=0.3509 | val_auc=0.8940
+      29 Nov 15:27 fracatlas_efficientnet_b0 | early stopping at epoch 25 (best=0.9140 @ 17)
+[15:28:13 +2.34h] [ok] train efficientnet_b0 in 140.3 min
+[15:28:13 +2.34h] === train resnet50
+      29 Nov 15:30 fracatlas_resnet50 | Stage 1: head-only for 10 epochs
+      29 Nov 15:37 fracatlas_resnet50 | epoch   0 | train_loss=1.1202 | val_loss=0.7643 | val_auc=0.7082
+      29 Nov 15:45 fracatlas_resnet50 | epoch   1 | train_loss=1.1031 | val_loss=0.6261 | val_auc=0.7938
+      29 Nov 15:52 fracatlas_resnet50 | epoch   2 | train_loss=1.0582 | val_loss=0.5606 | val_auc=0.8048
+      29 Nov 15:59 fracatlas_resnet50 | epoch   3 | train_loss=1.0221 | val_loss=0.5274 | val_auc=0.8169
+      29 Nov 16:06 fracatlas_resnet50 | epoch   4 | train_loss=1.0029 | val_loss=0.6119 | val_auc=0.8121
+      29 Nov 16:14 fracatlas_resnet50 | epoch   5 | train_loss=0.9808 | val_loss=0.6333 | val_auc=0.8044
+      29 Nov 16:21 fracatlas_resnet50 | epoch   6 | train_loss=0.9820 | val_loss=0.5169 | val_auc=0.8127
+      29 Nov 16:27 fracatlas_resnet50 | epoch   7 | train_loss=0.9513 | val_loss=0.5252 | val_auc=0.8099
+      29 Nov 16:34 fracatlas_resnet50 | epoch   8 | train_loss=0.9354 | val_loss=0.4600 | val_auc=0.8277
+      29 Nov 16:42 fracatlas_resnet50 | epoch   9 | train_loss=0.9408 | val_loss=0.4584 | val_auc=0.8219
+      29 Nov 16:42 fracatlas_resnet50 | Stage 2: backbone unfrozen
+      29 Nov 16:57 still working (a long step shows no line for a while)
+      29 Nov 16:59 fracatlas_resnet50 | epoch  10 | train_loss=0.8607 | val_loss=0.4100 | val_auc=0.8537
+      29 Nov 17:14 still working (a long step shows no line for a while)
+      29 Nov 17:16 fracatlas_resnet50 | epoch  11 | train_loss=0.7320 | val_loss=0.4659 | val_auc=0.8916
+      29 Nov 17:31 still working (a long step shows no line for a while)
+      29 Nov 17:31 fracatlas_resnet50 | epoch  12 | train_loss=0.6306 | val_loss=0.2760 | val_auc=0.9039
+      29 Nov 17:46 fracatlas_resnet50 | epoch  13 | train_loss=0.5863 | val_loss=0.4007 | val_auc=0.8276
+      29 Nov 18:01 still working (a long step shows no line for a while)
+      29 Nov 18:01 fracatlas_resnet50 | epoch  14 | train_loss=0.5822 | val_loss=0.4025 | val_auc=0.8661
+      29 Nov 18:16 still working (a long step shows no line for a while)
+      29 Nov 18:17 fracatlas_resnet50 | epoch  15 | train_loss=0.5149 | val_loss=0.3348 | val_auc=0.8846
+      29 Nov 18:32 still working (a long step shows no line for a while)
+      29 Nov 18:34 fracatlas_resnet50 | epoch  16 | train_loss=0.5034 | val_loss=0.3962 | val_auc=0.8499
+      29 Nov 18:49 still working (a long step shows no line for a while)
+      29 Nov 18:50 fracatlas_resnet50 | epoch  17 | train_loss=0.4395 | val_loss=0.3123 | val_auc=0.8562
+      29 Nov 19:05 still working (a long step shows no line for a while)
+      29 Nov 19:06 fracatlas_resnet50 | epoch  18 | train_loss=0.3748 | val_loss=0.3980 | val_auc=0.8084
+      29 Nov 19:21 still working (a long step shows no line for a while)
+      29 Nov 19:22 fracatlas_resnet50 | epoch  19 | train_loss=0.3773 | val_loss=0.3908 | val_auc=0.8724
+      29 Nov 19:37 still working (a long step shows no line for a while)
+      29 Nov 19:38 fracatlas_resnet50 | epoch  20 | train_loss=0.3560 | val_loss=0.3758 | val_auc=0.8627
+      29 Nov 19:38 fracatlas_resnet50 | early stopping at epoch 20 (best=0.9039 @ 12)
+[19:40:49 +6.55h] [ok] train resnet50 in 252.6 min
+[19:40:49 +6.55h] === train vgg16
+      29 Nov 19:43 fracatlas_vgg16 | Stage 1: head-only for 10 epochs
+      29 Nov 19:57 fracatlas_vgg16 | epoch   0 | train_loss=1.1292 | val_loss=0.6999 | val_auc=0.7721
+      29 Nov 20:11 fracatlas_vgg16 | epoch   1 | train_loss=1.1256 | val_loss=0.6509 | val_auc=0.8221
+      29 Nov 20:24 fracatlas_vgg16 | epoch   2 | train_loss=1.0948 | val_loss=0.6193 | val_auc=0.8337
+      29 Nov 20:38 fracatlas_vgg16 | epoch   3 | train_loss=1.0762 | val_loss=0.6100 | val_auc=0.8383
+      29 Nov 20:52 fracatlas_vgg16 | epoch   4 | train_loss=1.0686 | val_loss=0.5943 | val_auc=0.8439
+      29 Nov 21:06 fracatlas_vgg16 | epoch   5 | train_loss=1.0518 | val_loss=0.6017 | val_auc=0.8436
+      29 Nov 21:20 fracatlas_vgg16 | epoch   6 | train_loss=1.0391 | val_loss=0.5662 | val_auc=0.8467
+      29 Nov 21:34 fracatlas_vgg16 | epoch   7 | train_loss=1.0097 | val_loss=0.5160 | val_auc=0.8522
+      29 Nov 21:48 fracatlas_vgg16 | epoch   8 | train_loss=0.9984 | val_loss=0.4794 | val_auc=0.8530
+      29 Nov 22:02 fracatlas_vgg16 | epoch   9 | train_loss=0.9930 | val_loss=0.5038 | val_auc=0.8555
+      29 Nov 22:02 fracatlas_vgg16 | Stage 2: backbone unfrozen
+      29 Nov 22:17 still working (a long step shows no line for a while)
+      29 Nov 22:32 still working (a long step shows no line for a while)
+      29 Nov 22:37 fracatlas_vgg16 | epoch  10 | train_loss=0.9404 | val_loss=0.4685 | val_auc=0.8459
+      29 Nov 22:52 still working (a long step shows no line for a while)
+      29 Nov 23:07 still working (a long step shows no line for a while)
+      29 Nov 23:12 fracatlas_vgg16 | epoch  11 | train_loss=0.7748 | val_loss=0.5393 | val_auc=0.8822
+      29 Nov 23:27 still working (a long step shows no line for a while)
+      29 Nov 23:42 still working (a long step shows no line for a while)
+      29 Nov 23:47 fracatlas_vgg16 | epoch  12 | train_loss=0.7201 | val_loss=0.3752 | val_auc=0.8910
+      30 Nov 00:02 still working (a long step shows no line for a while)
+      30 Nov 00:17 still working (a long step shows no line for a while)
+      30 Nov 00:22 fracatlas_vgg16 | epoch  13 | train_loss=0.6740 | val_loss=0.3503 | val_auc=0.8901
+      30 Nov 00:37 still working (a long step shows no line for a while)
+      30 Nov 00:52 still working (a long step shows no line for a while)
+      30 Nov 00:57 fracatlas_vgg16 | epoch  14 | train_loss=0.6488 | val_loss=0.3092 | val_auc=0.8924
+      30 Nov 01:12 still working (a long step shows no line for a while)
+      30 Nov 01:27 still working (a long step shows no line for a while)
+      30 Nov 01:32 fracatlas_vgg16 | epoch  15 | train_loss=0.6184 | val_loss=0.4811 | val_auc=0.9069
+      30 Nov 01:47 still working (a long step shows no line for a while)
+      30 Nov 02:02 still working (a long step shows no line for a while)
+      30 Nov 02:08 fracatlas_vgg16 | epoch  16 | train_loss=0.5691 | val_loss=0.4102 | val_auc=0.8842
+      30 Nov 02:23 still working (a long step shows no line for a while)
+      30 Nov 02:38 still working (a long step shows no line for a while)
+      30 Nov 02:42 fracatlas_vgg16 | epoch  17 | train_loss=0.5154 | val_loss=0.2760 | val_auc=0.9010
+      30 Nov 02:57 still working (a long step shows no line for a while)
+      30 Nov 03:12 still working (a long step shows no line for a while)
+      30 Nov 03:17 fracatlas_vgg16 | epoch  18 | train_loss=0.4731 | val_loss=0.3365 | val_auc=0.8856
+      30 Nov 03:32 still working (a long step shows no line for a while)
+      30 Nov 03:47 still working (a long step shows no line for a while)
+      30 Nov 03:52 fracatlas_vgg16 | epoch  19 | train_loss=0.4401 | val_loss=0.3434 | val_auc=0.9079
+      30 Nov 04:07 still working (a long step shows no line for a while)
+      30 Nov 04:22 still working (a long step shows no line for a while)
+      30 Nov 04:27 fracatlas_vgg16 | epoch  20 | train_loss=0.4639 | val_loss=0.2668 | val_auc=0.9142
+      30 Nov 04:42 still working (a long step shows no line for a while)
+      30 Nov 04:57 still working (a long step shows no line for a while)
+      30 Nov 05:02 fracatlas_vgg16 | epoch  21 | train_loss=0.4357 | val_loss=0.3413 | val_auc=0.9014
+      30 Nov 05:17 still working (a long step shows no line for a while)
+      30 Nov 05:32 still working (a long step shows no line for a while)
+      30 Nov 05:37 fracatlas_vgg16 | epoch  22 | train_loss=0.4169 | val_loss=0.3501 | val_auc=0.8938
+      30 Nov 05:52 still working (a long step shows no line for a while)
+      30 Nov 06:07 still working (a long step shows no line for a while)
+      30 Nov 06:12 fracatlas_vgg16 | epoch  23 | train_loss=0.3649 | val_loss=0.3098 | val_auc=0.8660
+      30 Nov 06:27 still working (a long step shows no line for a while)
+      30 Nov 06:42 still working (a long step shows no line for a while)
+      30 Nov 06:46 fracatlas_vgg16 | epoch  24 | train_loss=0.3605 | val_loss=0.2715 | val_auc=0.9106
+      30 Nov 07:01 still working (a long step shows no line for a while)
+      30 Nov 07:16 still working (a long step shows no line for a while)
+      30 Nov 07:21 fracatlas_vgg16 | epoch  25 | train_loss=0.2892 | val_loss=0.3592 | val_auc=0.9063
+      30 Nov 07:36 still working (a long step shows no line for a while)
+      30 Nov 07:51 still working (a long step shows no line for a while)
+      30 Nov 07:56 fracatlas_vgg16 | epoch  26 | train_loss=0.3081 | val_loss=0.3165 | val_auc=0.9260
+      30 Nov 08:11 still working (a long step shows no line for a while)
+      30 Nov 08:26 still working (a long step shows no line for a while)
+      30 Nov 08:28 fracatlas_vgg16 | epoch  27 | train_loss=0.2781 | val_loss=0.3042 | val_auc=0.9045
+      30 Nov 08:43 still working (a long step shows no line for a while)
+      30 Nov 08:58 still working (a long step shows no line for a while)
+      30 Nov 09:05 fracatlas_vgg16 | epoch  28 | train_loss=0.2611 | val_loss=0.2743 | val_auc=0.9177
+      30 Nov 09:20 still working (a long step shows no line for a while)
+      30 Nov 09:35 still working (a long step shows no line for a while)
+      30 Nov 09:41 fracatlas_vgg16 | epoch  29 | train_loss=0.2568 | val_loss=0.3262 | val_auc=0.9192
+      30 Nov 09:56 still working (a long step shows no line for a while)
+      30 Nov 10:11 still working (a long step shows no line for a while)
+      30 Nov 10:16 fracatlas_vgg16 | epoch  30 | train_loss=0.2686 | val_loss=0.2622 | val_auc=0.9203
+      30 Nov 10:31 still working (a long step shows no line for a while)
+      30 Nov 10:46 still working (a long step shows no line for a while)
+      30 Nov 10:52 fracatlas_vgg16 | epoch  31 | train_loss=0.2490 | val_loss=0.2921 | val_auc=0.9037
+      30 Nov 11:07 still working (a long step shows no line for a while)
+      30 Nov 11:22 still working (a long step shows no line for a while)
+      30 Nov 11:29 fracatlas_vgg16 | epoch  32 | train_loss=0.2354 | val_loss=0.2983 | val_auc=0.9026
+      30 Nov 11:44 still working (a long step shows no line for a while)
+      30 Nov 11:59 still working (a long step shows no line for a while)
+      30 Nov 12:09 fracatlas_vgg16 | epoch  33 | train_loss=0.2455 | val_loss=0.3193 | val_auc=0.9029
+      30 Nov 12:24 still working (a long step shows no line for a while)
+      30 Nov 12:39 still working (a long step shows no line for a while)
+      30 Nov 12:45 fracatlas_vgg16 | epoch  34 | train_loss=0.2378 | val_loss=0.3734 | val_auc=0.8966
+      30 Nov 12:45 fracatlas_vgg16 | early stopping at epoch 34 (best=0.9260 @ 26)
+[12:49:45 +23.70h] [ok] train vgg16 in 1028.9 min
+[12:49:45 +23.70h] === collect predictions and classical baselines
+[12:52:21 +23.74h] [ok] collect predictions and classical baselines in 2.6 min
+[12:52:21 +23.74h] === metrics, intervals, paired tests
+[12:55:38 +23.80h] [ok] metrics, intervals, paired tests in 3.3 min
+[12:55:38 +23.80h] === decode the external cohort once
+[12:58:46 +23.85h] [ok] decode the external cohort once in 3.1 min
+[12:58:46 +23.85h] === external test efficientnet_b0
+[13:10:58 +24.05h] [ok] external test efficientnet_b0 in 12.2 min
+[13:10:58 +24.05h] === external test resnet50
+      30 Nov 13:11 fracatlas_efficientnet_b0 | EXTERNAL  n=20327  acc=0.6916 sens=0.9269 spec=0.2212 auc=0.7162
+      30 Nov 13:26 still working (a long step shows no line for a while)
+      30 Nov 13:41 still working (a long step shows no line for a while)
+[13:43:59 +24.60h] [ok] external test resnet50 in 33.0 min
+[13:43:59 +24.60h] === external test vgg16
+      30 Nov 13:44 fracatlas_resnet50 | EXTERNAL  n=20327  acc=0.6905 sens=0.7799 spec=0.5117 auc=0.7534
+      30 Nov 13:59 still working (a long step shows no line for a while)
+      30 Nov 14:14 still working (a long step shows no line for a while)
+      30 Nov 14:29 still working (a long step shows no line for a while)
+      30 Nov 14:44 still working (a long step shows no line for a while)
+[14:54:19 +25.78h] [ok] external test vgg16 in 70.3 min
+[14:54:19 +25.78h] === figures and CPU latency
+      30 Nov 14:54 fracatlas_vgg16 | EXTERNAL  n=20327  acc=0.6880 sens=0.6563 spec=0.7514 auc=0.7566
+[14:54:45 +25.78h] [ok] figures and CPU latency in 0.4 min
+[14:54:45 +25.78h] === Grad-CAM internal efficientnet_b0
+[14:55:09 +25.79h] [ok] Grad-CAM internal efficientnet_b0 in 0.4 min
+[14:55:09 +25.79h] === Grad-CAM internal resnet50
+[14:55:49 +25.80h] [ok] Grad-CAM internal resnet50 in 0.7 min
+[14:55:49 +25.80h] === Grad-CAM internal vgg16
+[14:57:16 +25.83h] [ok] Grad-CAM internal vgg16 in 1.5 min
+[14:57:16 +25.83h] === Grad-CAM external efficientnet_b0
+      30 Nov 15:12 still working (a long step shows no line for a while)
+[15:27:11 +26.32h] [ok] Grad-CAM external efficientnet_b0 in 29.9 min
+[15:27:11 +26.32h] === Grad-CAM external resnet50
+      30 Nov 15:42 still working (a long step shows no line for a while)
+      30 Nov 15:57 still working (a long step shows no line for a while)
+      30 Nov 16:12 still working (a long step shows no line for a while)
+      30 Nov 16:27 still working (a long step shows no line for a while)
+[16:34:53 +27.45h] [ok] Grad-CAM external resnet50 in 67.7 min
+[16:34:53 +27.45h] === Grad-CAM external vgg16
+      30 Nov 16:49 still working (a long step shows no line for a while)
+      30 Nov 17:04 still working (a long step shows no line for a while)
+      30 Nov 17:19 still working (a long step shows no line for a while)
+      30 Nov 17:34 still working (a long step shows no line for a while)
+      30 Nov 17:49 still working (a long step shows no line for a while)
+      30 Nov 18:04 still working (a long step shows no line for a while)
+      30 Nov 18:19 still working (a long step shows no line for a while)
+      30 Nov 18:34 still working (a long step shows no line for a while)
+      30 Nov 18:49 still working (a long step shows no line for a while)
+      30 Nov 19:04 still working (a long step shows no line for a while)
+      30 Nov 19:19 still working (a long step shows no line for a while)
+      30 Nov 19:34 still working (a long step shows no line for a while)
+[19:46:48 +30.65h] [ok] Grad-CAM external vgg16 in 191.9 min
+[19:46:48 +30.65h] MILESTONE: the primary analysis (training seed 42) is complete for efficientnet_b0, resnet50, vgg16. What follows adds further training seeds only.
+[19:46:48 +30.65h] === train efficientnet_b0 seed 43
+      30 Nov 19:49 fracatlas_efficientnet_b0_seed43 | Stage 1: head-only for 10 epochs
+      30 Nov 19:52 fracatlas_efficientnet_b0_seed43 | epoch   0 | train_loss=1.1484 | val_loss=0.6491 | val_auc=0.8083
+      30 Nov 19:55 fracatlas_efficientnet_b0_seed43 | epoch   1 | train_loss=1.0607 | val_loss=0.6091 | val_auc=0.8121
+      30 Nov 19:58 fracatlas_efficientnet_b0_seed43 | epoch   2 | train_loss=1.0302 | val_loss=0.5751 | val_auc=0.8294
+      30 Nov 20:01 fracatlas_efficientnet_b0_seed43 | epoch   3 | train_loss=0.9787 | val_loss=0.5532 | val_auc=0.8259
+      30 Nov 20:05 fracatlas_efficientnet_b0_seed43 | epoch   4 | train_loss=0.9689 | val_loss=0.5623 | val_auc=0.8323
+      30 Nov 20:08 fracatlas_efficientnet_b0_seed43 | epoch   5 | train_loss=0.9461 | val_loss=0.5206 | val_auc=0.8320
+      30 Nov 20:11 fracatlas_efficientnet_b0_seed43 | epoch   6 | train_loss=0.9470 | val_loss=0.5209 | val_auc=0.8287
+      30 Nov 20:14 fracatlas_efficientnet_b0_seed43 | epoch   7 | train_loss=0.8949 | val_loss=0.4868 | val_auc=0.8351
+      30 Nov 20:17 fracatlas_efficientnet_b0_seed43 | epoch   8 | train_loss=0.8993 | val_loss=0.5111 | val_auc=0.8324
+      30 Nov 20:20 fracatlas_efficientnet_b0_seed43 | epoch   9 | train_loss=0.9144 | val_loss=0.4740 | val_auc=0.8382
+      30 Nov 20:20 fracatlas_efficientnet_b0_seed43 | Stage 2: backbone unfrozen
+      30 Nov 20:28 fracatlas_efficientnet_b0_seed43 | epoch  10 | train_loss=0.8369 | val_loss=0.4138 | val_auc=0.8768
+      30 Nov 20:36 fracatlas_efficientnet_b0_seed43 | epoch  11 | train_loss=0.6960 | val_loss=0.4264 | val_auc=0.8703
+      30 Nov 20:45 fracatlas_efficientnet_b0_seed43 | epoch  12 | train_loss=0.7012 | val_loss=0.3301 | val_auc=0.8832
+      30 Nov 20:53 fracatlas_efficientnet_b0_seed43 | epoch  13 | train_loss=0.5504 | val_loss=0.3527 | val_auc=0.8967
+      30 Nov 21:04 fracatlas_efficientnet_b0_seed43 | epoch  14 | train_loss=0.5277 | val_loss=0.3660 | val_auc=0.8924
+      30 Nov 21:11 fracatlas_efficientnet_b0_seed43 | epoch  15 | train_loss=0.4942 | val_loss=0.3516 | val_auc=0.8940
+      30 Nov 21:19 fracatlas_efficientnet_b0_seed43 | epoch  16 | train_loss=0.4207 | val_loss=0.3235 | val_auc=0.9036
+      30 Nov 21:26 fracatlas_efficientnet_b0_seed43 | epoch  17 | train_loss=0.3669 | val_loss=0.3128 | val_auc=0.8919
+      30 Nov 21:34 fracatlas_efficientnet_b0_seed43 | epoch  18 | train_loss=0.3237 | val_loss=0.3510 | val_auc=0.8780
+      30 Nov 21:42 fracatlas_efficientnet_b0_seed43 | epoch  19 | train_loss=0.3318 | val_loss=0.3269 | val_auc=0.8955
+      30 Nov 21:51 fracatlas_efficientnet_b0_seed43 | epoch  20 | train_loss=0.3112 | val_loss=0.3750 | val_auc=0.8956
+      30 Nov 21:59 fracatlas_efficientnet_b0_seed43 | epoch  21 | train_loss=0.2996 | val_loss=0.3467 | val_auc=0.8782
+      30 Nov 22:10 fracatlas_efficientnet_b0_seed43 | epoch  22 | train_loss=0.2210 | val_loss=0.4167 | val_auc=0.8839
+      30 Nov 22:18 fracatlas_efficientnet_b0_seed43 | epoch  23 | train_loss=0.2714 | val_loss=0.3929 | val_auc=0.8724
+      30 Nov 22:26 fracatlas_efficientnet_b0_seed43 | epoch  24 | train_loss=0.2908 | val_loss=0.3727 | val_auc=0.8775
+      30 Nov 22:26 fracatlas_efficientnet_b0_seed43 | early stopping at epoch 24 (best=0.9036 @ 16)
+[22:27:05 +33.32h] [ok] train efficientnet_b0 seed 43 in 160.3 min
+[22:27:05 +33.32h] === metrics efficientnet_b0 seed 43
+[22:27:51 +33.34h] [ok] metrics efficientnet_b0 seed 43 in 0.8 min
+[22:27:51 +33.34h] === external test efficientnet_b0 seed 43
+      30 Nov 22:40 fracatlas_efficientnet_b0_seed43 | EXTERNAL  n=20327  acc=0.7160 sens=0.8035 spec=0.5411 auc=0.7708
+[22:40:18 +33.54h] [ok] external test efficientnet_b0 seed 43 in 12.5 min
+[22:40:18 +33.54h] === train efficientnet_b0 seed 44
+      30 Nov 22:42 fracatlas_efficientnet_b0_seed44 | Stage 1: head-only for 10 epochs
+      30 Nov 22:45 fracatlas_efficientnet_b0_seed44 | epoch   0 | train_loss=1.1215 | val_loss=0.6543 | val_auc=0.7659
+      30 Nov 22:49 fracatlas_efficientnet_b0_seed44 | epoch   1 | train_loss=1.0645 | val_loss=0.5821 | val_auc=0.8109
+      30 Nov 22:52 fracatlas_efficientnet_b0_seed44 | epoch   2 | train_loss=1.0095 | val_loss=0.5280 | val_auc=0.8196
+      30 Nov 22:55 fracatlas_efficientnet_b0_seed44 | epoch   3 | train_loss=0.9876 | val_loss=0.4964 | val_auc=0.8232
+      30 Nov 22:59 fracatlas_efficientnet_b0_seed44 | epoch   4 | train_loss=0.9378 | val_loss=0.5066 | val_auc=0.8266
+      30 Nov 23:02 fracatlas_efficientnet_b0_seed44 | epoch   5 | train_loss=0.9319 | val_loss=0.4828 | val_auc=0.8282
+      30 Nov 23:05 fracatlas_efficientnet_b0_seed44 | epoch   6 | train_loss=0.9295 | val_loss=0.4621 | val_auc=0.8338
+      30 Nov 23:08 fracatlas_efficientnet_b0_seed44 | epoch   7 | train_loss=0.9265 | val_loss=0.4789 | val_auc=0.8375
+      30 Nov 23:11 fracatlas_efficientnet_b0_seed44 | epoch   8 | train_loss=0.9250 | val_loss=0.4703 | val_auc=0.8360
+      30 Nov 23:14 fracatlas_efficientnet_b0_seed44 | epoch   9 | train_loss=0.8782 | val_loss=0.4713 | val_auc=0.8382
+      30 Nov 23:14 fracatlas_efficientnet_b0_seed44 | Stage 2: backbone unfrozen
+      30 Nov 23:21 fracatlas_efficientnet_b0_seed44 | epoch  10 | train_loss=0.8558 | val_loss=0.3860 | val_auc=0.8527
+      30 Nov 23:28 fracatlas_efficientnet_b0_seed44 | epoch  11 | train_loss=0.7058 | val_loss=0.3739 | val_auc=0.8813
+      30 Nov 23:34 fracatlas_efficientnet_b0_seed44 | epoch  12 | train_loss=0.6141 | val_loss=0.4283 | val_auc=0.8811
+      30 Nov 23:41 fracatlas_efficientnet_b0_seed44 | epoch  13 | train_loss=0.6195 | val_loss=0.3831 | val_auc=0.8964
+      30 Nov 23:48 fracatlas_efficientnet_b0_seed44 | epoch  14 | train_loss=0.5325 | val_loss=0.3988 | val_auc=0.8953
+      30 Nov 23:56 fracatlas_efficientnet_b0_seed44 | epoch  15 | train_loss=0.4739 | val_loss=0.3029 | val_auc=0.8892
+      01 Dec 00:03 fracatlas_efficientnet_b0_seed44 | epoch  16 | train_loss=0.4365 | val_loss=0.3230 | val_auc=0.9044
+      01 Dec 00:11 fracatlas_efficientnet_b0_seed44 | epoch  17 | train_loss=0.3700 | val_loss=0.3040 | val_auc=0.9062
+      01 Dec 00:18 fracatlas_efficientnet_b0_seed44 | epoch  18 | train_loss=0.3624 | val_loss=0.3529 | val_auc=0.8880
+      01 Dec 00:25 fracatlas_efficientnet_b0_seed44 | epoch  19 | train_loss=0.3850 | val_loss=0.3264 | val_auc=0.9060
+      01 Dec 00:33 fracatlas_efficientnet_b0_seed44 | epoch  20 | train_loss=0.3197 | val_loss=0.3147 | val_auc=0.9061
+      01 Dec 00:40 fracatlas_efficientnet_b0_seed44 | epoch  21 | train_loss=0.2769 | val_loss=0.3408 | val_auc=0.8800
+      01 Dec 00:48 fracatlas_efficientnet_b0_seed44 | epoch  22 | train_loss=0.2314 | val_loss=0.3608 | val_auc=0.8654
+      01 Dec 00:55 fracatlas_efficientnet_b0_seed44 | epoch  23 | train_loss=0.3152 | val_loss=0.3911 | val_auc=0.8989
+      01 Dec 01:02 fracatlas_efficientnet_b0_seed44 | epoch  24 | train_loss=0.3888 | val_loss=0.3226 | val_auc=0.8935
+      01 Dec 01:10 fracatlas_efficientnet_b0_seed44 | epoch  25 | train_loss=0.2475 | val_loss=0.3464 | val_auc=0.9121
+      01 Dec 01:17 fracatlas_efficientnet_b0_seed44 | epoch  26 | train_loss=0.2405 | val_loss=0.3509 | val_auc=0.9056
+      01 Dec 01:25 fracatlas_efficientnet_b0_seed44 | epoch  27 | train_loss=0.2237 | val_loss=0.3192 | val_auc=0.9105
+      01 Dec 01:32 fracatlas_efficientnet_b0_seed44 | epoch  28 | train_loss=0.2048 | val_loss=0.3502 | val_auc=0.9108
+      01 Dec 01:40 fracatlas_efficientnet_b0_seed44 | epoch  29 | train_loss=0.3080 | val_loss=0.3435 | val_auc=0.8970
+      01 Dec 01:47 fracatlas_efficientnet_b0_seed44 | epoch  30 | train_loss=0.2011 | val_loss=0.3494 | val_auc=0.8959
+      01 Dec 01:54 fracatlas_efficientnet_b0_seed44 | epoch  31 | train_loss=0.1975 | val_loss=0.3457 | val_auc=0.9010
+      01 Dec 02:02 fracatlas_efficientnet_b0_seed44 | epoch  32 | train_loss=0.1565 | val_loss=0.3720 | val_auc=0.8969
+      01 Dec 02:09 fracatlas_efficientnet_b0_seed44 | epoch  33 | train_loss=0.1143 | val_loss=0.3788 | val_auc=0.9000
+      01 Dec 02:09 fracatlas_efficientnet_b0_seed44 | early stopping at epoch 33 (best=0.9121 @ 25)
+[02:10:19 +37.04h] [ok] train efficientnet_b0 seed 44 in 210.0 min
+[02:10:19 +37.04h] === metrics efficientnet_b0 seed 44
+[02:11:06 +37.06h] [ok] metrics efficientnet_b0 seed 44 in 0.8 min
+[02:11:06 +37.06h] === external test efficientnet_b0 seed 44
+[02:23:41 +37.27h] [ok] external test efficientnet_b0 seed 44 in 12.6 min
+[02:23:41 +37.27h] === train efficientnet_b0 seed 45
+      01 Dec 02:24 fracatlas_efficientnet_b0_seed44 | EXTERNAL  n=20327  acc=0.7039 sens=0.9555 spec=0.2010 auc=0.7663
+      01 Dec 02:26 fracatlas_efficientnet_b0_seed45 | Stage 1: head-only for 10 epochs
+      01 Dec 02:29 fracatlas_efficientnet_b0_seed45 | epoch   0 | train_loss=1.1236 | val_loss=0.6419 | val_auc=0.8021
+      01 Dec 02:32 fracatlas_efficientnet_b0_seed45 | epoch   1 | train_loss=1.0498 | val_loss=0.5670 | val_auc=0.8076
+      01 Dec 02:35 fracatlas_efficientnet_b0_seed45 | epoch   2 | train_loss=1.0073 | val_loss=0.5739 | val_auc=0.8137
+      01 Dec 02:38 fracatlas_efficientnet_b0_seed45 | epoch   3 | train_loss=0.9958 | val_loss=0.5624 | val_auc=0.8176
+      01 Dec 02:41 fracatlas_efficientnet_b0_seed45 | epoch   4 | train_loss=0.9484 | val_loss=0.5036 | val_auc=0.8181
+      01 Dec 02:44 fracatlas_efficientnet_b0_seed45 | epoch   5 | train_loss=0.9352 | val_loss=0.4927 | val_auc=0.8324
+      01 Dec 02:48 fracatlas_efficientnet_b0_seed45 | epoch   6 | train_loss=0.9006 | val_loss=0.5225 | val_auc=0.8237
+      01 Dec 02:51 fracatlas_efficientnet_b0_seed45 | epoch   7 | train_loss=0.8985 | val_loss=0.5101 | val_auc=0.8293
+      01 Dec 02:54 fracatlas_efficientnet_b0_seed45 | epoch   8 | train_loss=0.9220 | val_loss=0.4820 | val_auc=0.8384
+      01 Dec 02:57 fracatlas_efficientnet_b0_seed45 | epoch   9 | train_loss=0.8973 | val_loss=0.4868 | val_auc=0.8373
+      01 Dec 02:57 fracatlas_efficientnet_b0_seed45 | Stage 2: backbone unfrozen
+      01 Dec 03:04 fracatlas_efficientnet_b0_seed45 | epoch  10 | train_loss=0.8189 | val_loss=0.3494 | val_auc=0.8726
+      01 Dec 03:12 fracatlas_efficientnet_b0_seed45 | epoch  11 | train_loss=0.7028 | val_loss=0.3604 | val_auc=0.8782
+      01 Dec 03:19 fracatlas_efficientnet_b0_seed45 | epoch  12 | train_loss=0.6375 | val_loss=0.3720 | val_auc=0.8895
+      01 Dec 03:26 fracatlas_efficientnet_b0_seed45 | epoch  13 | train_loss=0.5524 | val_loss=0.3321 | val_auc=0.9062
+      01 Dec 03:34 fracatlas_efficientnet_b0_seed45 | epoch  14 | train_loss=0.5087 | val_loss=0.3132 | val_auc=0.8910
+      01 Dec 03:41 fracatlas_efficientnet_b0_seed45 | epoch  15 | train_loss=0.4519 | val_loss=0.3046 | val_auc=0.9166
+      01 Dec 03:49 fracatlas_efficientnet_b0_seed45 | epoch  16 | train_loss=0.4354 | val_loss=0.3271 | val_auc=0.9094
+      01 Dec 03:56 fracatlas_efficientnet_b0_seed45 | epoch  17 | train_loss=0.3673 | val_loss=0.3096 | val_auc=0.8975
+      01 Dec 04:03 fracatlas_efficientnet_b0_seed45 | epoch  18 | train_loss=0.3602 | val_loss=0.3383 | val_auc=0.9093
+      01 Dec 04:11 fracatlas_efficientnet_b0_seed45 | epoch  19 | train_loss=0.3338 | val_loss=0.3108 | val_auc=0.8979
+      01 Dec 04:18 fracatlas_efficientnet_b0_seed45 | epoch  20 | train_loss=0.2924 | val_loss=0.3442 | val_auc=0.9124
+      01 Dec 04:26 fracatlas_efficientnet_b0_seed45 | epoch  21 | train_loss=0.2922 | val_loss=0.3565 | val_auc=0.8945
+      01 Dec 04:33 fracatlas_efficientnet_b0_seed45 | epoch  22 | train_loss=0.3167 | val_loss=0.3554 | val_auc=0.9153
+      01 Dec 04:40 fracatlas_efficientnet_b0_seed45 | epoch  23 | train_loss=0.3271 | val_loss=0.4130 | val_auc=0.8869
+      01 Dec 04:40 fracatlas_efficientnet_b0_seed45 | early stopping at epoch 23 (best=0.9166 @ 15)
+[04:41:23 +39.56h] [ok] train efficientnet_b0 seed 45 in 137.7 min
+[04:41:23 +39.56h] === metrics efficientnet_b0 seed 45
+[04:42:08 +39.57h] [ok] metrics efficientnet_b0 seed 45 in 0.8 min
+[04:42:08 +39.57h] === external test efficientnet_b0 seed 45
+[04:54:39 +39.78h] [ok] external test efficientnet_b0 seed 45 in 12.5 min
+[04:54:39 +39.78h] === train efficientnet_b0 seed 46
+      01 Dec 04:54 fracatlas_efficientnet_b0_seed45 | EXTERNAL  n=20327  acc=0.6906 sens=0.9445 spec=0.1830 auc=0.6967
+      01 Dec 04:57 fracatlas_efficientnet_b0_seed46 | Stage 1: head-only for 10 epochs
+      01 Dec 05:00 fracatlas_efficientnet_b0_seed46 | epoch   0 | train_loss=1.1038 | val_loss=0.6340 | val_auc=0.8034
+      01 Dec 05:03 fracatlas_efficientnet_b0_seed46 | epoch   1 | train_loss=1.0616 | val_loss=0.5719 | val_auc=0.8218
+      01 Dec 05:06 fracatlas_efficientnet_b0_seed46 | epoch   2 | train_loss=1.0072 | val_loss=0.5641 | val_auc=0.8348
+      01 Dec 05:09 fracatlas_efficientnet_b0_seed46 | epoch   3 | train_loss=0.9569 | val_loss=0.5120 | val_auc=0.8314
+      01 Dec 05:12 fracatlas_efficientnet_b0_seed46 | epoch   4 | train_loss=0.9490 | val_loss=0.5310 | val_auc=0.8344
+      01 Dec 05:15 fracatlas_efficientnet_b0_seed46 | epoch   5 | train_loss=0.9365 | val_loss=0.4710 | val_auc=0.8336
+      01 Dec 05:18 fracatlas_efficientnet_b0_seed46 | epoch   6 | train_loss=0.9144 | val_loss=0.4924 | val_auc=0.8251
+      01 Dec 05:22 fracatlas_efficientnet_b0_seed46 | epoch   7 | train_loss=0.9031 | val_loss=0.5035 | val_auc=0.8274
+      01 Dec 05:25 fracatlas_efficientnet_b0_seed46 | epoch   8 | train_loss=0.9124 | val_loss=0.4500 | val_auc=0.8347
+      01 Dec 05:28 fracatlas_efficientnet_b0_seed46 | epoch   9 | train_loss=0.8787 | val_loss=0.4427 | val_auc=0.8385
+      01 Dec 05:28 fracatlas_efficientnet_b0_seed46 | Stage 2: backbone unfrozen
+      01 Dec 05:35 fracatlas_efficientnet_b0_seed46 | epoch  10 | train_loss=0.8352 | val_loss=0.3703 | val_auc=0.8554
+      01 Dec 05:42 fracatlas_efficientnet_b0_seed46 | epoch  11 | train_loss=0.7143 | val_loss=0.4111 | val_auc=0.8855
+      01 Dec 05:50 fracatlas_efficientnet_b0_seed46 | epoch  12 | train_loss=0.6240 | val_loss=0.3879 | val_auc=0.9035
+      01 Dec 05:57 fracatlas_efficientnet_b0_seed46 | epoch  13 | train_loss=0.5701 | val_loss=0.3079 | val_auc=0.8929
+      01 Dec 06:05 fracatlas_efficientnet_b0_seed46 | epoch  14 | train_loss=0.4921 | val_loss=0.3331 | val_auc=0.8912
+      01 Dec 06:12 fracatlas_efficientnet_b0_seed46 | epoch  15 | train_loss=0.4189 | val_loss=0.3448 | val_auc=0.8928
+      01 Dec 06:20 fracatlas_efficientnet_b0_seed46 | epoch  16 | train_loss=0.3796 | val_loss=0.3195 | val_auc=0.8983
+      01 Dec 06:27 fracatlas_efficientnet_b0_seed46 | epoch  17 | train_loss=0.4134 | val_loss=0.3083 | val_auc=0.8921
+      01 Dec 06:34 fracatlas_efficientnet_b0_seed46 | epoch  18 | train_loss=0.4060 | val_loss=0.3708 | val_auc=0.9096
+      01 Dec 06:42 fracatlas_efficientnet_b0_seed46 | epoch  19 | train_loss=0.3985 | val_loss=0.3539 | val_auc=0.9134
+      01 Dec 06:49 fracatlas_efficientnet_b0_seed46 | epoch  20 | train_loss=0.3117 | val_loss=0.3048 | val_auc=0.9015
+      01 Dec 06:57 fracatlas_efficientnet_b0_seed46 | epoch  21 | train_loss=0.3053 | val_loss=0.3592 | val_auc=0.8970
+      01 Dec 07:04 fracatlas_efficientnet_b0_seed46 | epoch  22 | train_loss=0.2278 | val_loss=0.3374 | val_auc=0.9085
+      01 Dec 07:11 fracatlas_efficientnet_b0_seed46 | epoch  23 | train_loss=0.3960 | val_loss=0.3460 | val_auc=0.9067
+      01 Dec 07:19 fracatlas_efficientnet_b0_seed46 | epoch  24 | train_loss=0.3062 | val_loss=0.3357 | val_auc=0.9028
+      01 Dec 07:26 fracatlas_efficientnet_b0_seed46 | epoch  25 | train_loss=0.2378 | val_loss=0.3214 | val_auc=0.9004
+      01 Dec 07:33 fracatlas_efficientnet_b0_seed46 | epoch  26 | train_loss=0.1907 | val_loss=0.3636 | val_auc=0.8935
+      01 Dec 07:40 fracatlas_efficientnet_b0_seed46 | epoch  27 | train_loss=0.1967 | val_loss=0.3701 | val_auc=0.9013
+      01 Dec 07:40 fracatlas_efficientnet_b0_seed46 | early stopping at epoch 27 (best=0.9134 @ 19)
+[07:41:03 +42.56h] [ok] train efficientnet_b0 seed 46 in 166.4 min
+[07:41:03 +42.56h] === metrics efficientnet_b0 seed 46
+[07:41:48 +42.57h] [ok] metrics efficientnet_b0 seed 46 in 0.7 min
+[07:41:48 +42.57h] === external test efficientnet_b0 seed 46
+[07:53:54 +42.77h] [ok] external test efficientnet_b0 seed 46 in 12.1 min
+[07:53:54 +42.77h] MILESTONE: efficientnet_b0 has 5 of 5 training seeds.
+[07:53:54 +42.77h] === train resnet50 seed 43
+      01 Dec 07:54 fracatlas_efficientnet_b0_seed46 | EXTERNAL  n=20327  acc=0.6944 sens=0.7268 spec=0.6298 auc=0.7477
+      01 Dec 07:56 fracatlas_resnet50_seed43 | Stage 1: head-only for 10 epochs
+      01 Dec 08:02 fracatlas_resnet50_seed43 | epoch   0 | train_loss=1.1478 | val_loss=0.6736 | val_auc=0.7923
+      01 Dec 08:08 fracatlas_resnet50_seed43 | epoch   1 | train_loss=1.0938 | val_loss=0.6410 | val_auc=0.8021
+      01 Dec 08:14 fracatlas_resnet50_seed43 | epoch   2 | train_loss=1.0733 | val_loss=0.5835 | val_auc=0.7964
+      01 Dec 08:20 fracatlas_resnet50_seed43 | epoch   3 | train_loss=1.0288 | val_loss=0.5900 | val_auc=0.7957
+      01 Dec 08:28 fracatlas_resnet50_seed43 | epoch   4 | train_loss=1.0066 | val_loss=0.5789 | val_auc=0.8044
+      01 Dec 08:36 fracatlas_resnet50_seed43 | epoch   5 | train_loss=0.9870 | val_loss=0.5229 | val_auc=0.8096
+      01 Dec 08:43 fracatlas_resnet50_seed43 | epoch   6 | train_loss=0.9701 | val_loss=0.5144 | val_auc=0.8206
+      01 Dec 08:51 fracatlas_resnet50_seed43 | epoch   7 | train_loss=0.9505 | val_loss=0.5486 | val_auc=0.8115
+      01 Dec 08:58 fracatlas_resnet50_seed43 | epoch   8 | train_loss=0.9430 | val_loss=0.5106 | val_auc=0.8152
+      01 Dec 09:06 fracatlas_resnet50_seed43 | epoch   9 | train_loss=0.9616 | val_loss=0.4692 | val_auc=0.8335
+      01 Dec 09:06 fracatlas_resnet50_seed43 | Stage 2: backbone unfrozen
+      01 Dec 09:21 still working (a long step shows no line for a while)
+      01 Dec 09:22 fracatlas_resnet50_seed43 | epoch  10 | train_loss=0.8519 | val_loss=0.4169 | val_auc=0.8799
+      01 Dec 09:37 still working (a long step shows no line for a while)
+      01 Dec 09:38 fracatlas_resnet50_seed43 | epoch  11 | train_loss=0.7151 | val_loss=0.3101 | val_auc=0.8771
+      01 Dec 09:53 still working (a long step shows no line for a while)
+      01 Dec 09:55 fracatlas_resnet50_seed43 | epoch  12 | train_loss=0.6953 | val_loss=0.4343 | val_auc=0.8780
+      01 Dec 10:10 still working (a long step shows no line for a while)
+      01 Dec 10:13 fracatlas_resnet50_seed43 | epoch  13 | train_loss=0.5903 | val_loss=0.3694 | val_auc=0.8851
+      01 Dec 10:28 still working (a long step shows no line for a while)
+      01 Dec 10:30 fracatlas_resnet50_seed43 | epoch  14 | train_loss=0.5373 | val_loss=0.4060 | val_auc=0.8894
+      01 Dec 10:45 still working (a long step shows no line for a while)
+      01 Dec 10:47 fracatlas_resnet50_seed43 | epoch  15 | train_loss=0.5029 | val_loss=0.3092 | val_auc=0.8806
+      01 Dec 11:02 still working (a long step shows no line for a while)
+      01 Dec 11:05 fracatlas_resnet50_seed43 | epoch  16 | train_loss=0.5017 | val_loss=0.3110 | val_auc=0.8606
+      01 Dec 11:20 still working (a long step shows no line for a while)
+      01 Dec 11:21 fracatlas_resnet50_seed43 | epoch  17 | train_loss=0.3819 | val_loss=0.3708 | val_auc=0.8634
+      01 Dec 11:36 still working (a long step shows no line for a while)
+      01 Dec 11:37 fracatlas_resnet50_seed43 | epoch  18 | train_loss=0.4345 | val_loss=0.4158 | val_auc=0.8895
+      01 Dec 11:52 still working (a long step shows no line for a while)
+      01 Dec 11:53 fracatlas_resnet50_seed43 | epoch  19 | train_loss=0.3996 | val_loss=0.3178 | val_auc=0.8852
+      01 Dec 12:08 still working (a long step shows no line for a while)
+      01 Dec 12:09 fracatlas_resnet50_seed43 | epoch  20 | train_loss=0.3312 | val_loss=0.4857 | val_auc=0.9023
+      01 Dec 12:24 still working (a long step shows no line for a while)
+      01 Dec 12:26 fracatlas_resnet50_seed43 | epoch  21 | train_loss=0.3236 | val_loss=0.4048 | val_auc=0.8784
+      01 Dec 12:41 still working (a long step shows no line for a while)
+      01 Dec 12:42 fracatlas_resnet50_seed43 | epoch  22 | train_loss=0.3143 | val_loss=0.4740 | val_auc=0.8281
+      01 Dec 12:57 still working (a long step shows no line for a while)
+      01 Dec 12:59 fracatlas_resnet50_seed43 | epoch  23 | train_loss=0.3726 | val_loss=0.4070 | val_auc=0.8523
+      01 Dec 13:14 still working (a long step shows no line for a while)
+      01 Dec 13:16 fracatlas_resnet50_seed43 | epoch  24 | train_loss=0.3283 | val_loss=0.3765 | val_auc=0.8588
+      01 Dec 13:31 still working (a long step shows no line for a while)
+      01 Dec 13:32 fracatlas_resnet50_seed43 | epoch  25 | train_loss=0.2609 | val_loss=0.4252 | val_auc=0.8981
+      01 Dec 13:47 still working (a long step shows no line for a while)
+      01 Dec 13:49 fracatlas_resnet50_seed43 | epoch  26 | train_loss=0.2453 | val_loss=0.4156 | val_auc=0.8725
+      01 Dec 14:04 still working (a long step shows no line for a while)
+      01 Dec 14:06 fracatlas_resnet50_seed43 | epoch  27 | train_loss=0.2693 | val_loss=0.3886 | val_auc=0.8841
+      01 Dec 14:21 still working (a long step shows no line for a while)
+      01 Dec 14:23 fracatlas_resnet50_seed43 | epoch  28 | train_loss=0.2324 | val_loss=0.5506 | val_auc=0.8643
+      01 Dec 14:23 fracatlas_resnet50_seed43 | early stopping at epoch 28 (best=0.9023 @ 20)
+[14:25:37 +49.30h] [ok] train resnet50 seed 43 in 391.7 min
+[14:25:37 +49.30h] === metrics resnet50 seed 43
+[14:26:29 +49.31h] [ok] metrics resnet50 seed 43 in 0.9 min
+[14:26:29 +49.31h] === external test resnet50 seed 43
+      01 Dec 14:41 still working (a long step shows no line for a while)
+      01 Dec 14:56 still working (a long step shows no line for a while)
+[15:02:23 +49.91h] [ok] external test resnet50 seed 43 in 35.9 min
+[15:02:23 +49.91h] === train resnet50 seed 44
+      01 Dec 15:02 fracatlas_resnet50_seed43 | EXTERNAL  n=20327  acc=0.7301 sens=0.7655 spec=0.6594 auc=0.7964
+      01 Dec 15:05 fracatlas_resnet50_seed44 | Stage 1: head-only for 10 epochs
+      01 Dec 15:12 fracatlas_resnet50_seed44 | epoch   0 | train_loss=1.1256 | val_loss=0.7264 | val_auc=0.7406
+      01 Dec 15:19 fracatlas_resnet50_seed44 | epoch   1 | train_loss=1.0845 | val_loss=0.6333 | val_auc=0.8021
+      01 Dec 15:26 fracatlas_resnet50_seed44 | epoch   2 | train_loss=1.0500 | val_loss=0.5598 | val_auc=0.8022
+      01 Dec 15:34 fracatlas_resnet50_seed44 | epoch   3 | train_loss=1.0302 | val_loss=0.5148 | val_auc=0.8126
+      01 Dec 15:40 fracatlas_resnet50_seed44 | epoch   4 | train_loss=0.9937 | val_loss=0.5524 | val_auc=0.8083
+      01 Dec 15:47 fracatlas_resnet50_seed44 | epoch   5 | train_loss=0.9671 | val_loss=0.4846 | val_auc=0.8130
+      01 Dec 15:53 fracatlas_resnet50_seed44 | epoch   6 | train_loss=0.9495 | val_loss=0.4983 | val_auc=0.8152
+      01 Dec 16:00 fracatlas_resnet50_seed44 | epoch   7 | train_loss=0.9608 | val_loss=0.5135 | val_auc=0.8184
+      01 Dec 16:06 fracatlas_resnet50_seed44 | epoch   8 | train_loss=0.9580 | val_loss=0.4511 | val_auc=0.8294
+      01 Dec 16:13 fracatlas_resnet50_seed44 | epoch   9 | train_loss=0.9165 | val_loss=0.5475 | val_auc=0.8147
+      01 Dec 16:13 fracatlas_resnet50_seed44 | Stage 2: backbone unfrozen
+      01 Dec 16:28 still working (a long step shows no line for a while)
+      01 Dec 16:30 fracatlas_resnet50_seed44 | epoch  10 | train_loss=0.8785 | val_loss=0.4273 | val_auc=0.8464
+      01 Dec 16:45 still working (a long step shows no line for a while)
+      01 Dec 16:47 fracatlas_resnet50_seed44 | epoch  11 | train_loss=0.7394 | val_loss=0.3307 | val_auc=0.8839
+      01 Dec 17:02 still working (a long step shows no line for a while)
+      01 Dec 17:03 fracatlas_resnet50_seed44 | epoch  12 | train_loss=0.6469 | val_loss=0.4078 | val_auc=0.8825
+      01 Dec 17:18 still working (a long step shows no line for a while)
+      01 Dec 17:19 fracatlas_resnet50_seed44 | epoch  13 | train_loss=0.6445 | val_loss=0.3751 | val_auc=0.8890
+      01 Dec 17:34 still working (a long step shows no line for a while)
+      01 Dec 17:35 fracatlas_resnet50_seed44 | epoch  14 | train_loss=0.6089 | val_loss=0.4994 | val_auc=0.8711
+      01 Dec 17:50 still working (a long step shows no line for a while)
+      01 Dec 17:52 fracatlas_resnet50_seed44 | epoch  15 | train_loss=0.4774 | val_loss=0.3231 | val_auc=0.8759
+      01 Dec 18:07 still working (a long step shows no line for a while)
+      01 Dec 18:09 fracatlas_resnet50_seed44 | epoch  16 | train_loss=0.4483 | val_loss=0.2936 | val_auc=0.8806
+      01 Dec 18:24 still working (a long step shows no line for a while)
+      01 Dec 18:27 fracatlas_resnet50_seed44 | epoch  17 | train_loss=0.4174 | val_loss=0.3967 | val_auc=0.9048
+      01 Dec 18:42 still working (a long step shows no line for a while)
+      01 Dec 18:44 fracatlas_resnet50_seed44 | epoch  18 | train_loss=0.4196 | val_loss=0.3600 | val_auc=0.8542
+      01 Dec 19:00 still working (a long step shows no line for a while)
+      01 Dec 19:02 fracatlas_resnet50_seed44 | epoch  19 | train_loss=0.5000 | val_loss=0.3062 | val_auc=0.8783
+      01 Dec 19:17 still working (a long step shows no line for a while)
+      01 Dec 19:18 fracatlas_resnet50_seed44 | epoch  20 | train_loss=0.4331 | val_loss=0.3734 | val_auc=0.8805
+      01 Dec 19:33 still working (a long step shows no line for a while)
+      01 Dec 19:34 fracatlas_resnet50_seed44 | epoch  21 | train_loss=0.3611 | val_loss=0.5073 | val_auc=0.8928
+      01 Dec 19:49 still working (a long step shows no line for a while)
+      01 Dec 19:52 fracatlas_resnet50_seed44 | epoch  22 | train_loss=0.4391 | val_loss=0.3740 | val_auc=0.8558
+      01 Dec 20:07 still working (a long step shows no line for a while)
+      01 Dec 20:09 fracatlas_resnet50_seed44 | epoch  23 | train_loss=0.4311 | val_loss=0.2981 | val_auc=0.9119
+      01 Dec 20:24 still working (a long step shows no line for a while)
+      01 Dec 20:26 fracatlas_resnet50_seed44 | epoch  24 | train_loss=0.3620 | val_loss=0.3210 | val_auc=0.9009
+      01 Dec 20:41 still working (a long step shows no line for a while)
+      01 Dec 20:45 fracatlas_resnet50_seed44 | epoch  25 | train_loss=0.3126 | val_loss=0.4130 | val_auc=0.8502
+      01 Dec 21:00 still working (a long step shows no line for a while)
+      01 Dec 21:03 fracatlas_resnet50_seed44 | epoch  26 | train_loss=0.2718 | val_loss=0.4285 | val_auc=0.8690
+      01 Dec 21:18 still working (a long step shows no line for a while)
+      01 Dec 21:21 fracatlas_resnet50_seed44 | epoch  27 | train_loss=0.3057 | val_loss=0.4526 | val_auc=0.8600
+      01 Dec 21:36 still working (a long step shows no line for a while)
+      01 Dec 21:39 fracatlas_resnet50_seed44 | epoch  28 | train_loss=0.2523 | val_loss=0.3949 | val_auc=0.8923
+      01 Dec 21:54 still working (a long step shows no line for a while)
+      01 Dec 21:54 fracatlas_resnet50_seed44 | epoch  29 | train_loss=0.1853 | val_loss=0.5189 | val_auc=0.8581
+      01 Dec 22:09 still working (a long step shows no line for a while)
+      01 Dec 22:09 fracatlas_resnet50_seed44 | epoch  30 | train_loss=0.1939 | val_loss=0.4414 | val_auc=0.8732
+      01 Dec 22:24 still working (a long step shows no line for a while)
+      01 Dec 22:25 fracatlas_resnet50_seed44 | epoch  31 | train_loss=0.1946 | val_loss=1.0348 | val_auc=0.7818
+      01 Dec 22:25 fracatlas_resnet50_seed44 | early stopping at epoch 31 (best=0.9119 @ 23)
+[22:26:53 +57.32h] [ok] train resnet50 seed 44 in 444.5 min
+[22:26:53 +57.32h] === metrics resnet50 seed 44
+[22:27:46 +57.33h] [ok] metrics resnet50 seed 44 in 0.9 min
+[22:27:46 +57.33h] === external test resnet50 seed 44
+      01 Dec 22:43 still working (a long step shows no line for a while)
+      01 Dec 22:58 still working (a long step shows no line for a while)
+[23:00:52 +57.89h] [ok] external test resnet50 seed 44 in 33.1 min
+[23:00:52 +57.89h] === train resnet50 seed 45
+      01 Dec 23:01 fracatlas_resnet50_seed44 | EXTERNAL  n=20327  acc=0.7008 sens=0.8306 spec=0.4413 auc=0.7425
+      01 Dec 23:03 fracatlas_resnet50_seed45 | Stage 1: head-only for 10 epochs
+      01 Dec 23:09 fracatlas_resnet50_seed45 | epoch   0 | train_loss=1.1317 | val_loss=0.6900 | val_auc=0.7627
+      01 Dec 23:16 fracatlas_resnet50_seed45 | epoch   1 | train_loss=1.0823 | val_loss=0.5967 | val_auc=0.8097
+      01 Dec 23:22 fracatlas_resnet50_seed45 | epoch   2 | train_loss=1.0657 | val_loss=0.6113 | val_auc=0.7974
+      01 Dec 23:28 fracatlas_resnet50_seed45 | epoch   3 | train_loss=1.0332 | val_loss=0.5831 | val_auc=0.8058
+      01 Dec 23:35 fracatlas_resnet50_seed45 | epoch   4 | train_loss=1.0035 | val_loss=0.5383 | val_auc=0.8217
+      01 Dec 23:41 fracatlas_resnet50_seed45 | epoch   5 | train_loss=0.9940 | val_loss=0.4993 | val_auc=0.8250
+      01 Dec 23:47 fracatlas_resnet50_seed45 | epoch   6 | train_loss=0.9677 | val_loss=0.5541 | val_auc=0.8045
+      01 Dec 23:54 fracatlas_resnet50_seed45 | epoch   7 | train_loss=0.9548 | val_loss=0.4836 | val_auc=0.8285
+      02 Dec 00:00 fracatlas_resnet50_seed45 | epoch   8 | train_loss=0.9531 | val_loss=0.4891 | val_auc=0.8331
+      02 Dec 00:07 fracatlas_resnet50_seed45 | epoch   9 | train_loss=0.9294 | val_loss=0.5115 | val_auc=0.8297
+      02 Dec 00:07 fracatlas_resnet50_seed45 | Stage 2: backbone unfrozen
+      02 Dec 00:21 fracatlas_resnet50_seed45 | epoch  10 | train_loss=0.8632 | val_loss=0.3548 | val_auc=0.8489
+      02 Dec 00:36 fracatlas_resnet50_seed45 | epoch  11 | train_loss=0.7205 | val_loss=0.3410 | val_auc=0.8629
+      02 Dec 00:50 fracatlas_resnet50_seed45 | epoch  12 | train_loss=0.6418 | val_loss=0.6295 | val_auc=0.7296
+      02 Dec 01:05 fracatlas_resnet50_seed45 | epoch  13 | train_loss=0.6349 | val_loss=0.3449 | val_auc=0.8474
+      02 Dec 01:19 fracatlas_resnet50_seed45 | epoch  14 | train_loss=0.5467 | val_loss=0.2971 | val_auc=0.8653
+      02 Dec 01:33 fracatlas_resnet50_seed45 | epoch  15 | train_loss=0.4996 | val_loss=0.3150 | val_auc=0.8939
+      02 Dec 01:48 fracatlas_resnet50_seed45 | epoch  16 | train_loss=0.4655 | val_loss=0.5025 | val_auc=0.8813
+      02 Dec 02:02 fracatlas_resnet50_seed45 | epoch  17 | train_loss=0.4324 | val_loss=0.3382 | val_auc=0.8748
+      02 Dec 02:17 fracatlas_resnet50_seed45 | epoch  18 | train_loss=0.4235 | val_loss=0.3750 | val_auc=0.8867
+      02 Dec 02:32 fracatlas_resnet50_seed45 | epoch  19 | train_loss=0.3752 | val_loss=0.3400 | val_auc=0.8867
+      02 Dec 02:46 fracatlas_resnet50_seed45 | epoch  20 | train_loss=0.3465 | val_loss=0.4587 | val_auc=0.8823
+      02 Dec 03:01 fracatlas_resnet50_seed45 | epoch  21 | train_loss=0.3445 | val_loss=0.4763 | val_auc=0.8460
+      02 Dec 03:16 fracatlas_resnet50_seed45 | epoch  22 | train_loss=0.3417 | val_loss=0.5412 | val_auc=0.8718
+      02 Dec 03:31 fracatlas_resnet50_seed45 | epoch  23 | train_loss=0.3361 | val_loss=0.5328 | val_auc=0.8591
+      02 Dec 03:31 fracatlas_resnet50_seed45 | early stopping at epoch 23 (best=0.8939 @ 15)
+[03:33:17 +62.43h] [ok] train resnet50 seed 45 in 272.4 min
+[03:33:17 +62.43h] === metrics resnet50 seed 45
+[03:34:01 +62.44h] [ok] metrics resnet50 seed 45 in 0.7 min
+[03:34:01 +62.44h] === external test resnet50 seed 45
+      02 Dec 03:49 still working (a long step shows no line for a while)
+      02 Dec 04:04 still working (a long step shows no line for a while)
+[04:04:56 +62.95h] [ok] external test resnet50 seed 45 in 30.9 min
+[04:04:56 +62.95h] === train resnet50 seed 46
+      02 Dec 04:05 fracatlas_resnet50_seed45 | EXTERNAL  n=20327  acc=0.6897 sens=0.9312 spec=0.2067 auc=0.7579
+      02 Dec 04:07 fracatlas_resnet50_seed46 | Stage 1: head-only for 10 epochs
+      02 Dec 04:13 fracatlas_resnet50_seed46 | epoch   0 | train_loss=1.1199 | val_loss=0.6750 | val_auc=0.7767
+      02 Dec 04:20 fracatlas_resnet50_seed46 | epoch   1 | train_loss=1.0988 | val_loss=0.6500 | val_auc=0.7929
+      02 Dec 04:26 fracatlas_resnet50_seed46 | epoch   2 | train_loss=1.0491 | val_loss=0.6055 | val_auc=0.8056
+      02 Dec 04:32 fracatlas_resnet50_seed46 | epoch   3 | train_loss=1.0219 | val_loss=0.5559 | val_auc=0.8082
+      02 Dec 04:39 fracatlas_resnet50_seed46 | epoch   4 | train_loss=0.9896 | val_loss=0.5457 | val_auc=0.8122
+      02 Dec 04:45 fracatlas_resnet50_seed46 | epoch   5 | train_loss=0.9824 | val_loss=0.5261 | val_auc=0.8072
+      02 Dec 04:51 fracatlas_resnet50_seed46 | epoch   6 | train_loss=0.9627 | val_loss=0.5328 | val_auc=0.8083
+      02 Dec 04:57 fracatlas_resnet50_seed46 | epoch   7 | train_loss=0.9627 | val_loss=0.5349 | val_auc=0.8196
+      02 Dec 05:04 fracatlas_resnet50_seed46 | epoch   8 | train_loss=0.9666 | val_loss=0.4895 | val_auc=0.8168
+      02 Dec 05:10 fracatlas_resnet50_seed46 | epoch   9 | train_loss=0.9303 | val_loss=0.4572 | val_auc=0.8196
+      02 Dec 05:10 fracatlas_resnet50_seed46 | Stage 2: backbone unfrozen
+      02 Dec 05:25 fracatlas_resnet50_seed46 | epoch  10 | train_loss=0.8519 | val_loss=0.3944 | val_auc=0.8258
+      02 Dec 05:39 fracatlas_resnet50_seed46 | epoch  11 | train_loss=0.6888 | val_loss=0.3893 | val_auc=0.8776
+      02 Dec 05:54 fracatlas_resnet50_seed46 | epoch  12 | train_loss=0.6268 | val_loss=0.4219 | val_auc=0.8913
+      02 Dec 06:08 fracatlas_resnet50_seed46 | epoch  13 | train_loss=0.5868 | val_loss=0.3145 | val_auc=0.8766
+      02 Dec 06:23 fracatlas_resnet50_seed46 | epoch  14 | train_loss=0.5515 | val_loss=0.3707 | val_auc=0.8569
+      02 Dec 06:37 fracatlas_resnet50_seed46 | epoch  15 | train_loss=0.4959 | val_loss=0.4049 | val_auc=0.8788
+      02 Dec 06:51 fracatlas_resnet50_seed46 | epoch  16 | train_loss=0.4672 | val_loss=0.4267 | val_auc=0.8889
+      02 Dec 07:06 fracatlas_resnet50_seed46 | epoch  17 | train_loss=0.4497 | val_loss=0.3649 | val_auc=0.8567
+      02 Dec 07:20 fracatlas_resnet50_seed46 | epoch  18 | train_loss=0.4381 | val_loss=0.4390 | val_auc=0.8667
+      02 Dec 07:35 fracatlas_resnet50_seed46 | epoch  19 | train_loss=0.3882 | val_loss=0.3360 | val_auc=0.8734
+      02 Dec 07:49 fracatlas_resnet50_seed46 | epoch  20 | train_loss=0.3806 | val_loss=0.5744 | val_auc=0.8902
+      02 Dec 07:49 fracatlas_resnet50_seed46 | early stopping at epoch 20 (best=0.8913 @ 12)
+[07:51:32 +66.73h] [ok] train resnet50 seed 46 in 226.6 min
+[07:51:32 +66.73h] === metrics resnet50 seed 46
+[07:52:13 +66.74h] [ok] metrics resnet50 seed 46 in 0.7 min
+[07:52:13 +66.74h] === external test resnet50 seed 46
+      02 Dec 08:07 still working (a long step shows no line for a while)
+[08:20:22 +67.21h] [ok] external test resnet50 seed 46 in 28.2 min
+[08:20:22 +67.21h] MILESTONE: resnet50 has 5 of 5 training seeds.
+[08:20:22 +67.21h] === train vgg16 seed 43
+      02 Dec 08:20 fracatlas_resnet50_seed46 | EXTERNAL  n=20327  acc=0.6773 sens=0.6899 spec=0.6522 auc=0.7471
+      02 Dec 08:22 fracatlas_vgg16_seed43 | Stage 1: head-only for 10 epochs
+      02 Dec 08:34 fracatlas_vgg16_seed43 | epoch   0 | train_loss=1.1534 | val_loss=0.6855 | val_auc=0.7791
+      02 Dec 08:49 still working (a long step shows no line for a while)
+      02 Dec 08:54 fracatlas_vgg16_seed43 | epoch   1 | train_loss=1.1083 | val_loss=0.6769 | val_auc=0.8182
+      02 Dec 09:06 fracatlas_vgg16_seed43 | epoch   2 | train_loss=1.1076 | val_loss=0.6407 | val_auc=0.8331
+      02 Dec 09:21 fracatlas_vgg16_seed43 | epoch   3 | train_loss=1.0763 | val_loss=0.6166 | val_auc=0.8375
+      02 Dec 09:35 fracatlas_vgg16_seed43 | epoch   4 | train_loss=1.0726 | val_loss=0.5994 | val_auc=0.8469
+      02 Dec 09:49 fracatlas_vgg16_seed43 | epoch   5 | train_loss=1.0506 | val_loss=0.5452 | val_auc=0.8562
+      02 Dec 10:03 fracatlas_vgg16_seed43 | epoch   6 | train_loss=1.0249 | val_loss=0.5777 | val_auc=0.8538
+      02 Dec 10:17 fracatlas_vgg16_seed43 | epoch   7 | train_loss=0.9947 | val_loss=0.5162 | val_auc=0.8560
+      02 Dec 10:31 fracatlas_vgg16_seed43 | epoch   8 | train_loss=0.9951 | val_loss=0.5305 | val_auc=0.8553
+      02 Dec 10:45 fracatlas_vgg16_seed43 | epoch   9 | train_loss=0.9958 | val_loss=0.5120 | val_auc=0.8576
+      02 Dec 10:45 fracatlas_vgg16_seed43 | Stage 2: backbone unfrozen
+      02 Dec 11:01 still working (a long step shows no line for a while)
+      02 Dec 11:16 still working (a long step shows no line for a while)
+      02 Dec 11:21 fracatlas_vgg16_seed43 | epoch  10 | train_loss=0.9026 | val_loss=0.4217 | val_auc=0.8642
+      02 Dec 11:36 still working (a long step shows no line for a while)
+      02 Dec 11:51 still working (a long step shows no line for a while)
+      02 Dec 11:59 fracatlas_vgg16_seed43 | epoch  11 | train_loss=0.7819 | val_loss=0.3049 | val_auc=0.8837
+      02 Dec 12:14 still working (a long step shows no line for a while)
+      02 Dec 12:29 still working (a long step shows no line for a while)
+      02 Dec 12:35 fracatlas_vgg16_seed43 | epoch  12 | train_loss=0.7170 | val_loss=0.5643 | val_auc=0.8881
+      02 Dec 12:50 still working (a long step shows no line for a while)
+      02 Dec 13:05 still working (a long step shows no line for a while)
+      02 Dec 13:12 fracatlas_vgg16_seed43 | epoch  13 | train_loss=0.6719 | val_loss=0.3560 | val_auc=0.8968
+      02 Dec 13:27 still working (a long step shows no line for a while)
+      02 Dec 13:42 still working (a long step shows no line for a while)
+      02 Dec 13:50 fracatlas_vgg16_seed43 | epoch  14 | train_loss=0.5907 | val_loss=1.0918 | val_auc=0.8862
+      02 Dec 14:05 still working (a long step shows no line for a while)
+      02 Dec 14:20 still working (a long step shows no line for a while)
+      02 Dec 14:24 fracatlas_vgg16_seed43 | epoch  15 | train_loss=0.6384 | val_loss=0.3956 | val_auc=0.9178
+      02 Dec 14:39 still working (a long step shows no line for a while)
+      02 Dec 14:54 still working (a long step shows no line for a while)
+      02 Dec 14:55 fracatlas_vgg16_seed43 | epoch  16 | train_loss=0.5383 | val_loss=0.2663 | val_auc=0.9059
+      02 Dec 15:10 still working (a long step shows no line for a while)
+      02 Dec 15:25 still working (a long step shows no line for a while)
+      02 Dec 15:33 fracatlas_vgg16_seed43 | epoch  17 | train_loss=0.5277 | val_loss=0.3121 | val_auc=0.9166
+      02 Dec 15:48 still working (a long step shows no line for a while)
+      02 Dec 16:03 still working (a long step shows no line for a while)
+      02 Dec 16:05 fracatlas_vgg16_seed43 | epoch  18 | train_loss=0.4550 | val_loss=0.2902 | val_auc=0.9340
+      02 Dec 16:20 still working (a long step shows no line for a while)
+      02 Dec 16:35 still working (a long step shows no line for a while)
+      02 Dec 16:38 fracatlas_vgg16_seed43 | epoch  19 | train_loss=0.4220 | val_loss=0.2985 | val_auc=0.8802
+      02 Dec 16:53 still working (a long step shows no line for a while)
+      02 Dec 17:08 still working (a long step shows no line for a while)
+      02 Dec 17:14 fracatlas_vgg16_seed43 | epoch  20 | train_loss=0.4245 | val_loss=0.2878 | val_auc=0.8999
+      02 Dec 17:29 still working (a long step shows no line for a while)
+      02 Dec 17:44 still working (a long step shows no line for a while)
+      02 Dec 17:47 fracatlas_vgg16_seed43 | epoch  21 | train_loss=0.4230 | val_loss=0.3264 | val_auc=0.9244
+      02 Dec 18:02 still working (a long step shows no line for a while)
+      02 Dec 18:17 still working (a long step shows no line for a while)
+      02 Dec 18:21 fracatlas_vgg16_seed43 | epoch  22 | train_loss=0.3922 | val_loss=0.2768 | val_auc=0.9247
+      02 Dec 18:36 still working (a long step shows no line for a while)
+      02 Dec 18:51 still working (a long step shows no line for a while)
+      02 Dec 18:52 fracatlas_vgg16_seed43 | epoch  23 | train_loss=0.3702 | val_loss=0.3718 | val_auc=0.9240
+      02 Dec 19:07 still working (a long step shows no line for a while)
+      02 Dec 19:22 still working (a long step shows no line for a while)
+      02 Dec 19:23 fracatlas_vgg16_seed43 | epoch  24 | train_loss=0.3202 | val_loss=0.3680 | val_auc=0.9165
+      02 Dec 19:38 still working (a long step shows no line for a while)
+      02 Dec 19:53 fracatlas_vgg16_seed43 | epoch  25 | train_loss=0.3003 | val_loss=0.3084 | val_auc=0.9189
+      02 Dec 20:08 still working (a long step shows no line for a while)
+      02 Dec 20:23 still working (a long step shows no line for a while)
+      02 Dec 20:23 fracatlas_vgg16_seed43 | epoch  26 | train_loss=0.3285 | val_loss=0.2835 | val_auc=0.9066
+      02 Dec 20:23 fracatlas_vgg16_seed43 | early stopping at epoch 26 (best=0.9340 @ 18)
+[20:27:35 +79.33h] [ok] train vgg16 seed 43 in 727.2 min
+[20:27:35 +79.33h] === metrics vgg16 seed 43
+[20:28:23 +79.34h] [ok] metrics vgg16 seed 43 in 0.8 min
+[20:28:23 +79.34h] === external test vgg16 seed 43
+      02 Dec 20:43 still working (a long step shows no line for a while)
+      02 Dec 20:58 still working (a long step shows no line for a while)
+      02 Dec 21:13 still working (a long step shows no line for a while)
+      02 Dec 21:28 still working (a long step shows no line for a while)
+[21:37:48 +80.50h] [ok] external test vgg16 seed 43 in 69.4 min
+[21:37:48 +80.50h] === train vgg16 seed 44
+      02 Dec 21:38 fracatlas_vgg16_seed43 | EXTERNAL  n=20327  acc=0.7258 sens=0.6895 spec=0.7983 auc=0.7995
+      02 Dec 21:40 fracatlas_vgg16_seed44 | Stage 1: head-only for 10 epochs
+      02 Dec 21:54 fracatlas_vgg16_seed44 | epoch   0 | train_loss=1.1322 | val_loss=0.6978 | val_auc=0.7852
+      02 Dec 22:08 fracatlas_vgg16_seed44 | epoch   1 | train_loss=1.1071 | val_loss=0.6414 | val_auc=0.8266
+      02 Dec 22:22 fracatlas_vgg16_seed44 | epoch   2 | train_loss=1.0853 | val_loss=0.6127 | val_auc=0.8367
+      02 Dec 22:35 fracatlas_vgg16_seed44 | epoch   3 | train_loss=1.0729 | val_loss=0.5801 | val_auc=0.8437
+      02 Dec 22:47 fracatlas_vgg16_seed44 | epoch   4 | train_loss=1.0494 | val_loss=0.5850 | val_auc=0.8425
+      02 Dec 22:59 fracatlas_vgg16_seed44 | epoch   5 | train_loss=1.0259 | val_loss=0.5411 | val_auc=0.8469
+      02 Dec 23:11 fracatlas_vgg16_seed44 | epoch   6 | train_loss=1.0104 | val_loss=0.5567 | val_auc=0.8460
+      02 Dec 23:23 fracatlas_vgg16_seed44 | epoch   7 | train_loss=1.0124 | val_loss=0.5529 | val_auc=0.8487
+      02 Dec 23:35 fracatlas_vgg16_seed44 | epoch   8 | train_loss=1.0021 | val_loss=0.5164 | val_auc=0.8519
+      02 Dec 23:47 fracatlas_vgg16_seed44 | epoch   9 | train_loss=0.9753 | val_loss=0.5304 | val_auc=0.8529
+      02 Dec 23:47 fracatlas_vgg16_seed44 | Stage 2: backbone unfrozen
+      03 Dec 00:02 still working (a long step shows no line for a while)
+      03 Dec 00:17 fracatlas_vgg16_seed44 | epoch  10 | train_loss=0.9757 | val_loss=0.7824 | val_auc=0.8322
+      03 Dec 00:32 still working (a long step shows no line for a while)
+      03 Dec 00:47 still working (a long step shows no line for a while)
+      03 Dec 00:48 fracatlas_vgg16_seed44 | epoch  11 | train_loss=0.7836 | val_loss=0.3559 | val_auc=0.8576
+      03 Dec 01:03 still working (a long step shows no line for a while)
+      03 Dec 01:18 fracatlas_vgg16_seed44 | epoch  12 | train_loss=0.7378 | val_loss=0.3420 | val_auc=0.8838
+      03 Dec 01:33 still working (a long step shows no line for a while)
+      03 Dec 01:47 fracatlas_vgg16_seed44 | epoch  13 | train_loss=0.6816 | val_loss=0.3561 | val_auc=0.9016
+      03 Dec 02:02 still working (a long step shows no line for a while)
+      03 Dec 02:17 fracatlas_vgg16_seed44 | epoch  14 | train_loss=0.6338 | val_loss=0.3695 | val_auc=0.8766
+      03 Dec 02:32 still working (a long step shows no line for a while)
+      03 Dec 02:47 still working (a long step shows no line for a while)
+      03 Dec 02:48 fracatlas_vgg16_seed44 | epoch  15 | train_loss=0.5735 | val_loss=0.3749 | val_auc=0.8703
+      03 Dec 03:03 still working (a long step shows no line for a while)
+      03 Dec 03:17 fracatlas_vgg16_seed44 | epoch  16 | train_loss=0.5871 | val_loss=0.4463 | val_auc=0.8977
+      03 Dec 03:32 still working (a long step shows no line for a while)
+      03 Dec 03:47 still working (a long step shows no line for a while)
+      03 Dec 03:48 fracatlas_vgg16_seed44 | epoch  17 | train_loss=0.5395 | val_loss=0.2978 | val_auc=0.8961
+      03 Dec 04:03 still working (a long step shows no line for a while)
+      03 Dec 04:18 fracatlas_vgg16_seed44 | epoch  18 | train_loss=0.4745 | val_loss=0.7193 | val_auc=0.9326
+      03 Dec 04:33 still working (a long step shows no line for a while)
+      03 Dec 04:48 fracatlas_vgg16_seed44 | epoch  19 | train_loss=0.6652 | val_loss=0.3683 | val_auc=0.8888
+      03 Dec 05:03 still working (a long step shows no line for a while)
+      03 Dec 05:18 still working (a long step shows no line for a while)
+      03 Dec 05:25 fracatlas_vgg16_seed44 | epoch  20 | train_loss=0.4865 | val_loss=0.3394 | val_auc=0.9008
+      03 Dec 05:40 still working (a long step shows no line for a while)
+      03 Dec 05:55 still working (a long step shows no line for a while)
+      03 Dec 06:02 fracatlas_vgg16_seed44 | epoch  21 | train_loss=0.4449 | val_loss=0.3130 | val_auc=0.8952
+      03 Dec 06:17 still working (a long step shows no line for a while)
+      03 Dec 06:32 still working (a long step shows no line for a while)
+      03 Dec 06:40 fracatlas_vgg16_seed44 | epoch  22 | train_loss=0.3762 | val_loss=0.2999 | val_auc=0.8846
+      03 Dec 06:55 still working (a long step shows no line for a while)
+      03 Dec 07:10 still working (a long step shows no line for a while)
+      03 Dec 07:16 fracatlas_vgg16_seed44 | epoch  23 | train_loss=0.4363 | val_loss=0.2906 | val_auc=0.9093
+      03 Dec 07:31 still working (a long step shows no line for a while)
+      03 Dec 07:46 still working (a long step shows no line for a while)
+      03 Dec 07:50 fracatlas_vgg16_seed44 | epoch  24 | train_loss=0.3914 | val_loss=0.3070 | val_auc=0.9143
+      03 Dec 08:05 still working (a long step shows no line for a while)
+      03 Dec 08:16 fracatlas_vgg16_seed44 | epoch  25 | train_loss=0.4386 | val_loss=0.3100 | val_auc=0.9188
+      03 Dec 08:31 still working (a long step shows no line for a while)
+      03 Dec 08:46 still working (a long step shows no line for a while)
+      03 Dec 08:48 fracatlas_vgg16_seed44 | epoch  26 | train_loss=0.2906 | val_loss=0.3385 | val_auc=0.9060
+      03 Dec 08:48 fracatlas_vgg16_seed44 | early stopping at epoch 26 (best=0.9326 @ 18)
+[08:53:22 +91.76h] [ok] train vgg16 seed 44 in 675.6 min
+[08:53:22 +91.76h] === metrics vgg16 seed 44
+[08:54:18 +91.78h] [ok] metrics vgg16 seed 44 in 0.9 min
+[08:54:18 +91.78h] === external test vgg16 seed 44
+      03 Dec 09:09 still working (a long step shows no line for a while)
+      03 Dec 09:24 still working (a long step shows no line for a while)
+      03 Dec 09:39 still working (a long step shows no line for a while)
+      03 Dec 09:54 still working (a long step shows no line for a while)
+      03 Dec 10:09 still working (a long step shows no line for a while)
+[10:13:26 +93.10h] [ok] external test vgg16 seed 44 in 79.1 min
+[10:13:26 +93.10h] === train vgg16 seed 45
+      03 Dec 10:13 fracatlas_vgg16_seed44 | EXTERNAL  n=20327  acc=0.7217 sens=0.8181 spec=0.5288 auc=0.7773
+      03 Dec 10:16 fracatlas_vgg16_seed45 | Stage 1: head-only for 10 epochs
+      03 Dec 10:31 still working (a long step shows no line for a while)
+      03 Dec 10:32 fracatlas_vgg16_seed45 | epoch   0 | train_loss=1.1416 | val_loss=0.6842 | val_auc=0.7542
+      03 Dec 10:47 still working (a long step shows no line for a while)
+      03 Dec 10:49 fracatlas_vgg16_seed45 | epoch   1 | train_loss=1.1072 | val_loss=0.6370 | val_auc=0.8268
+      03 Dec 11:04 still working (a long step shows no line for a while)
+      03 Dec 11:06 fracatlas_vgg16_seed45 | epoch   2 | train_loss=1.1034 | val_loss=0.6137 | val_auc=0.8410
+      03 Dec 11:21 still working (a long step shows no line for a while)
+      03 Dec 11:22 fracatlas_vgg16_seed45 | epoch   3 | train_loss=1.0822 | val_loss=0.5939 | val_auc=0.8497
+      03 Dec 11:37 still working (a long step shows no line for a while)
+      03 Dec 11:37 fracatlas_vgg16_seed45 | epoch   4 | train_loss=1.0427 | val_loss=0.5805 | val_auc=0.8468
+      03 Dec 11:52 still working (a long step shows no line for a while)
+      03 Dec 11:53 fracatlas_vgg16_seed45 | epoch   5 | train_loss=1.0228 | val_loss=0.5283 | val_auc=0.8485
+      03 Dec 12:07 fracatlas_vgg16_seed45 | epoch   6 | train_loss=1.0066 | val_loss=0.5297 | val_auc=0.8515
+      03 Dec 12:21 fracatlas_vgg16_seed45 | epoch   7 | train_loss=0.9885 | val_loss=0.5023 | val_auc=0.8519
+      03 Dec 12:35 fracatlas_vgg16_seed45 | epoch   8 | train_loss=0.9981 | val_loss=0.5036 | val_auc=0.8510
+      03 Dec 12:49 fracatlas_vgg16_seed45 | epoch   9 | train_loss=0.9727 | val_loss=0.5158 | val_auc=0.8504
+      03 Dec 12:49 fracatlas_vgg16_seed45 | Stage 2: backbone unfrozen
+      03 Dec 13:04 still working (a long step shows no line for a while)
+      03 Dec 13:19 still working (a long step shows no line for a while)
+      03 Dec 13:24 fracatlas_vgg16_seed45 | epoch  10 | train_loss=1.0045 | val_loss=0.3666 | val_auc=0.8223
+      03 Dec 13:39 still working (a long step shows no line for a while)
+      03 Dec 13:54 still working (a long step shows no line for a while)
+      03 Dec 14:00 fracatlas_vgg16_seed45 | epoch  11 | train_loss=0.9673 | val_loss=0.5548 | val_auc=0.8363
+      03 Dec 14:15 still working (a long step shows no line for a while)
+      03 Dec 14:30 still working (a long step shows no line for a while)
+      03 Dec 14:36 fracatlas_vgg16_seed45 | epoch  12 | train_loss=0.7908 | val_loss=0.4493 | val_auc=0.8767
+      03 Dec 14:51 still working (a long step shows no line for a while)
+      03 Dec 15:06 still working (a long step shows no line for a while)
+      03 Dec 15:12 fracatlas_vgg16_seed45 | epoch  13 | train_loss=0.7428 | val_loss=0.3640 | val_auc=0.8718
+      03 Dec 15:27 still working (a long step shows no line for a while)
+      03 Dec 15:42 still working (a long step shows no line for a while)
+      03 Dec 15:44 fracatlas_vgg16_seed45 | epoch  14 | train_loss=0.6523 | val_loss=0.3270 | val_auc=0.8934
+      03 Dec 15:59 still working (a long step shows no line for a while)
+      03 Dec 16:14 still working (a long step shows no line for a while)
+      03 Dec 16:19 fracatlas_vgg16_seed45 | epoch  15 | train_loss=0.6736 | val_loss=0.3258 | val_auc=0.9028
+      03 Dec 16:34 still working (a long step shows no line for a while)
+      03 Dec 16:49 still working (a long step shows no line for a while)
+      03 Dec 16:54 fracatlas_vgg16_seed45 | epoch  16 | train_loss=0.5911 | val_loss=0.3705 | val_auc=0.8641
+      03 Dec 17:09 still working (a long step shows no line for a while)
+      03 Dec 17:24 still working (a long step shows no line for a while)
+      03 Dec 17:30 fracatlas_vgg16_seed45 | epoch  17 | train_loss=0.6105 | val_loss=0.3317 | val_auc=0.8853
+      03 Dec 17:45 still working (a long step shows no line for a while)
+      03 Dec 18:00 still working (a long step shows no line for a while)
+      03 Dec 18:06 fracatlas_vgg16_seed45 | epoch  18 | train_loss=0.5993 | val_loss=0.4368 | val_auc=0.9066
+      03 Dec 18:21 still working (a long step shows no line for a while)
+      03 Dec 18:36 still working (a long step shows no line for a while)
+      03 Dec 18:42 fracatlas_vgg16_seed45 | epoch  19 | train_loss=0.5378 | val_loss=0.3662 | val_auc=0.8950
+      03 Dec 18:57 still working (a long step shows no line for a while)
+      03 Dec 19:12 still working (a long step shows no line for a while)
+      03 Dec 19:17 fracatlas_vgg16_seed45 | epoch  20 | train_loss=0.5464 | val_loss=0.4814 | val_auc=0.8869
+      03 Dec 19:32 still working (a long step shows no line for a while)
+      03 Dec 19:47 still working (a long step shows no line for a while)
+      03 Dec 19:52 fracatlas_vgg16_seed45 | epoch  21 | train_loss=0.4627 | val_loss=0.3125 | val_auc=0.8900
+      03 Dec 20:07 still working (a long step shows no line for a while)
+      03 Dec 20:22 still working (a long step shows no line for a while)
+      03 Dec 20:28 fracatlas_vgg16_seed45 | epoch  22 | train_loss=0.4002 | val_loss=0.3314 | val_auc=0.9192
+      03 Dec 20:43 still working (a long step shows no line for a while)
+      03 Dec 20:58 still working (a long step shows no line for a while)
+      03 Dec 21:06 fracatlas_vgg16_seed45 | epoch  23 | train_loss=0.4174 | val_loss=0.3212 | val_auc=0.8956
+      03 Dec 21:21 still working (a long step shows no line for a while)
+      03 Dec 21:36 still working (a long step shows no line for a while)
+      03 Dec 21:37 fracatlas_vgg16_seed45 | epoch  24 | train_loss=0.3787 | val_loss=0.3431 | val_auc=0.8942
+      03 Dec 21:52 still working (a long step shows no line for a while)
+      03 Dec 22:07 fracatlas_vgg16_seed45 | epoch  25 | train_loss=0.4282 | val_loss=0.4402 | val_auc=0.8360
+      03 Dec 22:22 still working (a long step shows no line for a while)
+      03 Dec 22:37 fracatlas_vgg16_seed45 | epoch  26 | train_loss=0.6409 | val_loss=0.3733 | val_auc=0.8655
+      03 Dec 22:52 still working (a long step shows no line for a while)
+      03 Dec 23:07 fracatlas_vgg16_seed45 | epoch  27 | train_loss=0.4292 | val_loss=0.3619 | val_auc=0.9020
+      03 Dec 23:22 still working (a long step shows no line for a while)
+      03 Dec 23:37 fracatlas_vgg16_seed45 | epoch  28 | train_loss=0.3166 | val_loss=0.3424 | val_auc=0.8856
+      03 Dec 23:52 still working (a long step shows no line for a while)
+      04 Dec 00:07 fracatlas_vgg16_seed45 | epoch  29 | train_loss=0.3074 | val_loss=0.3260 | val_auc=0.8718
+      04 Dec 00:22 still working (a long step shows no line for a while)
+      04 Dec 00:37 fracatlas_vgg16_seed45 | epoch  30 | train_loss=0.2957 | val_loss=0.3892 | val_auc=0.8790
+      04 Dec 00:37 fracatlas_vgg16_seed45 | early stopping at epoch 30 (best=0.9192 @ 22)
+[00:41:39 +107.57h] [ok] train vgg16 seed 45 in 868.2 min
+[00:41:39 +107.57h] === metrics vgg16 seed 45
+[00:42:29 +107.58h] [ok] metrics vgg16 seed 45 in 0.8 min
+[00:42:29 +107.58h] === external test vgg16 seed 45
+      04 Dec 00:57 still working (a long step shows no line for a while)
+      04 Dec 01:12 still working (a long step shows no line for a while)
+      04 Dec 01:27 still working (a long step shows no line for a while)
+      04 Dec 01:42 still working (a long step shows no line for a while)
+[01:51:41 +108.73h] [ok] external test vgg16 seed 45 in 69.2 min
+[01:51:41 +108.73h] === train vgg16 seed 46
+      04 Dec 01:51 fracatlas_vgg16_seed45 | EXTERNAL  n=20327  acc=0.6991 sens=0.9150 spec=0.2675 auc=0.7769
+      04 Dec 01:54 fracatlas_vgg16_seed46 | Stage 1: head-only for 10 epochs
+      04 Dec 02:06 fracatlas_vgg16_seed46 | epoch   0 | train_loss=1.1269 | val_loss=0.6682 | val_auc=0.7720
+      04 Dec 02:18 fracatlas_vgg16_seed46 | epoch   1 | train_loss=1.1198 | val_loss=0.6463 | val_auc=0.8257
+      04 Dec 02:30 fracatlas_vgg16_seed46 | epoch   2 | train_loss=1.0812 | val_loss=0.6047 | val_auc=0.8345
+      04 Dec 02:42 fracatlas_vgg16_seed46 | epoch   3 | train_loss=1.0620 | val_loss=0.5773 | val_auc=0.8400
+      04 Dec 02:54 fracatlas_vgg16_seed46 | epoch   4 | train_loss=1.0473 | val_loss=0.5701 | val_auc=0.8466
+      04 Dec 03:06 fracatlas_vgg16_seed46 | epoch   5 | train_loss=1.0311 | val_loss=0.5328 | val_auc=0.8481
+      04 Dec 03:18 fracatlas_vgg16_seed46 | epoch   6 | train_loss=1.0141 | val_loss=0.5321 | val_auc=0.8522
+      04 Dec 03:30 fracatlas_vgg16_seed46 | epoch   7 | train_loss=1.0111 | val_loss=0.5240 | val_auc=0.8534
+      04 Dec 03:42 fracatlas_vgg16_seed46 | epoch   8 | train_loss=0.9853 | val_loss=0.5060 | val_auc=0.8550
+      04 Dec 03:54 fracatlas_vgg16_seed46 | epoch   9 | train_loss=0.9651 | val_loss=0.4716 | val_auc=0.8573
+      04 Dec 03:54 fracatlas_vgg16_seed46 | Stage 2: backbone unfrozen
+      04 Dec 04:09 still working (a long step shows no line for a while)
+      04 Dec 04:24 fracatlas_vgg16_seed46 | epoch  10 | train_loss=1.1039 | val_loss=0.5625 | val_auc=0.7213
+      04 Dec 04:39 still working (a long step shows no line for a while)
+      04 Dec 04:54 fracatlas_vgg16_seed46 | epoch  11 | train_loss=0.9611 | val_loss=0.3661 | val_auc=0.8482
+      04 Dec 05:09 still working (a long step shows no line for a while)
+      04 Dec 05:24 fracatlas_vgg16_seed46 | epoch  12 | train_loss=0.8866 | val_loss=0.3867 | val_auc=0.8487
+      04 Dec 05:39 still working (a long step shows no line for a while)
+      04 Dec 05:54 still working (a long step shows no line for a while)
+      04 Dec 05:55 fracatlas_vgg16_seed46 | epoch  13 | train_loss=0.7565 | val_loss=0.4191 | val_auc=0.8886
+      04 Dec 06:10 still working (a long step shows no line for a while)
+      04 Dec 06:25 still working (a long step shows no line for a while)
+      04 Dec 06:25 fracatlas_vgg16_seed46 | epoch  14 | train_loss=0.7205 | val_loss=0.3052 | val_auc=0.8905
+      04 Dec 06:40 still working (a long step shows no line for a while)
+      04 Dec 06:55 still working (a long step shows no line for a while)
+      04 Dec 06:55 fracatlas_vgg16_seed46 | epoch  15 | train_loss=0.6594 | val_loss=0.3419 | val_auc=0.8827
+      04 Dec 07:10 still working (a long step shows no line for a while)
+      04 Dec 07:25 fracatlas_vgg16_seed46 | epoch  16 | train_loss=0.6232 | val_loss=0.3958 | val_auc=0.9064
+      04 Dec 07:40 still working (a long step shows no line for a while)
+      04 Dec 07:55 still working (a long step shows no line for a while)
+      04 Dec 07:56 fracatlas_vgg16_seed46 | epoch  17 | train_loss=0.6298 | val_loss=0.3059 | val_auc=0.9058
+      04 Dec 08:11 still working (a long step shows no line for a while)
+      04 Dec 08:26 still working (a long step shows no line for a while)
+      04 Dec 08:26 fracatlas_vgg16_seed46 | epoch  18 | train_loss=0.5788 | val_loss=0.2936 | val_auc=0.9042
+      04 Dec 08:41 still working (a long step shows no line for a while)
+      04 Dec 08:56 fracatlas_vgg16_seed46 | epoch  19 | train_loss=0.5583 | val_loss=0.4092 | val_auc=0.8833
+      04 Dec 09:11 still working (a long step shows no line for a while)
+      04 Dec 09:26 still working (a long step shows no line for a while)
+      04 Dec 09:26 fracatlas_vgg16_seed46 | epoch  20 | train_loss=0.5176 | val_loss=0.3477 | val_auc=0.9126
+      04 Dec 09:41 still working (a long step shows no line for a while)
+      04 Dec 09:56 fracatlas_vgg16_seed46 | epoch  21 | train_loss=0.4567 | val_loss=0.3653 | val_auc=0.9064
+      04 Dec 10:11 still working (a long step shows no line for a while)
+      04 Dec 10:26 still working (a long step shows no line for a while)
+      04 Dec 10:27 fracatlas_vgg16_seed46 | epoch  22 | train_loss=0.4257 | val_loss=0.2935 | val_auc=0.9147
+      04 Dec 10:42 still working (a long step shows no line for a while)
+      04 Dec 10:57 still working (a long step shows no line for a while)
+      04 Dec 10:58 fracatlas_vgg16_seed46 | epoch  23 | train_loss=0.4301 | val_loss=0.3530 | val_auc=0.9200
+      04 Dec 11:13 still working (a long step shows no line for a while)
+      04 Dec 11:28 still working (a long step shows no line for a while)
+      04 Dec 11:29 fracatlas_vgg16_seed46 | epoch  24 | train_loss=0.3896 | val_loss=0.3347 | val_auc=0.8737
+      04 Dec 11:44 still working (a long step shows no line for a while)
+      04 Dec 11:59 still working (a long step shows no line for a while)
+      04 Dec 11:59 fracatlas_vgg16_seed46 | epoch  25 | train_loss=0.3909 | val_loss=0.2949 | val_auc=0.9135
+      04 Dec 12:14 still working (a long step shows no line for a while)
+      04 Dec 12:29 fracatlas_vgg16_seed46 | epoch  26 | train_loss=0.3237 | val_loss=0.3321 | val_auc=0.9169
+      04 Dec 12:44 still working (a long step shows no line for a while)
+      04 Dec 12:59 still working (a long step shows no line for a while)
+      04 Dec 12:59 fracatlas_vgg16_seed46 | epoch  27 | train_loss=0.3339 | val_loss=0.4363 | val_auc=0.8915
+      04 Dec 13:14 still working (a long step shows no line for a while)
+      04 Dec 13:30 still working (a long step shows no line for a while)
+      04 Dec 13:30 fracatlas_vgg16_seed46 | epoch  28 | train_loss=0.4965 | val_loss=0.3454 | val_auc=0.8816
+      04 Dec 13:45 still working (a long step shows no line for a while)
+      04 Dec 14:00 fracatlas_vgg16_seed46 | epoch  29 | train_loss=0.3640 | val_loss=0.2837 | val_auc=0.9026
+      04 Dec 14:15 still working (a long step shows no line for a while)
+      04 Dec 14:30 fracatlas_vgg16_seed46 | epoch  30 | train_loss=0.3384 | val_loss=0.3813 | val_auc=0.8862
+      04 Dec 14:45 still working (a long step shows no line for a while)
+      04 Dec 15:00 still working (a long step shows no line for a while)
+      04 Dec 15:05 fracatlas_vgg16_seed46 | epoch  31 | train_loss=0.2547 | val_loss=0.3202 | val_auc=0.8942
+      04 Dec 15:05 fracatlas_vgg16_seed46 | early stopping at epoch 31 (best=0.9200 @ 23)
+[15:10:49 +122.05h] [ok] train vgg16 seed 46 in 799.1 min
+[15:10:49 +122.05h] === metrics vgg16 seed 46
+[15:11:34 +122.06h] [ok] metrics vgg16 seed 46 in 0.8 min
+[15:11:34 +122.06h] === external test vgg16 seed 46
+      04 Dec 15:26 still working (a long step shows no line for a while)
+      04 Dec 15:41 still working (a long step shows no line for a while)
+      04 Dec 15:56 still working (a long step shows no line for a while)
+      04 Dec 16:11 still working (a long step shows no line for a while)
+      04 Dec 16:26 still working (a long step shows no line for a while)
+[16:30:34 +123.38h] [ok] external test vgg16 seed 46 in 79.0 min
+[16:30:34 +123.38h] MILESTONE: vgg16 has 5 of 5 training seeds.
+[16:30:34 +123.38h] finished: 0 failed, 0 skipped, 123.38 h
+      04 Dec 16:30 fracatlas_vgg16_seed46 | EXTERNAL  n=20327  acc=0.7329 sens=0.8120 spec=0.5749 auc=0.7908
+
+==============================================================================
+FINISHED. Every stage completed.

@@ -1,0 +1,5 @@
+2026-12-03 08:54:23,283 | INFO    | external | Frozen threshold from internal validation: 0.9065
+2026-12-03 08:54:25,883 | INFO    | external | Loaded vgg16 from D:\fracture\results\fracatlas_vgg16_seed44\vgg16_best.pt (epoch 18)
+2026-12-03 10:13:25,986 | INFO    | external | EXTERNAL  n=20327  acc=0.7217 sens=0.8181 spec=0.5288 auc=0.7773
+2026-12-03 10:13:25,987 | INFO    | external | Delta ROC-AUC vs internal: -0.1470
+2026-12-03 10:13:25,987 | INFO    | external | -> D:\fracture\results\fracatlas_vgg16_seed44\metrics\external_grazpedwri_eval.json

@@ -1,0 +1,38 @@
+{
+ "frozen_youden": {
+  "threshold": 0.41939095,
+  "sensitivity": 0.9268634686346864,
+  "specificity": 0.2211893168068467,
+  "accuracy": 0.6915924632262508,
+  "precision": 0.7040982227953131,
+  "tp": 12559.0,
+  "tn": 1499.0,
+  "fp": 5278.0,
+  "fn": 991.0,
+  "flagged_positive_rate": 0.8775028287499385
+ },
+ "frozen_high_sensitivity": {
+  "threshold": 0.06442315,
+  "sensitivity": 0.9983763837638376,
+  "specificity": 0.00826324332300428,
+  "accuracy": 0.6682737246027451,
+  "precision": 0.6680823744382438,
+  "tp": 13528.0,
+  "tn": 56.0,
+  "fp": 6721.0,
+  "fn": 22.0,
+  "flagged_positive_rate": 0.9961627392138535
+ },
+ "oracle_youden_on_external_labels": {
+  "threshold": 0.88956106,
+  "sensitivity": 0.6274538745387453,
+  "specificity": 0.7096060203629925,
+  "accuracy": 0.6548433118512323,
+  "precision": 0.8120343839541547,
+  "tp": 8502.0,
+  "tn": 4809.0,
+  "fp": 1968.0,
+  "fn": 5048.0,
+  "flagged_positive_rate": 0.5150784670635116
+ }
+}

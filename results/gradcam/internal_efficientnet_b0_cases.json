@@ -1,0 +1,266 @@
+[
+ {
+  "kind": "true_positive",
+  "selection": "rule",
+  "index": 66,
+  "file": "internal_efficientnet_b0_true_positive_0.png",
+  "cam": "internal_efficientnet_b0_true_positive_0_cam.npy",
+  "stem": "IMG0002607",
+  "truth": 1,
+  "probability_stored": 0.9999664,
+  "probability_recomputed": 0.9999663829803467,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.878498,
+    0.632439,
+    0.1122,
+    0.212369
+   ]
+  ]
+ },
+ {
+  "kind": "true_positive",
+  "selection": "random",
+  "index": 7,
+  "file": "internal_efficientnet_b0_true_positive_1.png",
+  "cam": "internal_efficientnet_b0_true_positive_1_cam.npy",
+  "stem": "IMG0000804",
+  "truth": 1,
+  "probability_stored": 0.86727417,
+  "probability_recomputed": 0.8672738075256348,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.430466,
+    0.408792,
+    0.067509,
+    0.05834
+   ]
+  ]
+ },
+ {
+  "kind": "true_positive",
+  "selection": "random",
+  "index": 63,
+  "file": "internal_efficientnet_b0_true_positive_2.png",
+  "cam": "internal_efficientnet_b0_true_positive_2_cam.npy",
+  "stem": "IMG0002584",
+  "truth": 1,
+  "probability_stored": 0.99508876,
+  "probability_recomputed": 0.9950887560844421,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.588011,
+    0.287592,
+    0.054007,
+    0.039441
+   ]
+  ]
+ },
+ {
+  "kind": "true_positive",
+  "selection": "random",
+  "index": 78,
+  "file": "internal_efficientnet_b0_true_positive_3.png",
+  "cam": "internal_efficientnet_b0_true_positive_3_cam.npy",
+  "stem": "IMG0003070",
+  "truth": 1,
+  "probability_stored": 0.47492048,
+  "probability_recomputed": 0.47492048144340515,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.569566,
+    0.354441,
+    0.061058,
+    0.0625
+   ]
+  ]
+ },
+ {
+  "kind": "true_negative",
+  "selection": "rule",
+  "index": 433,
+  "file": "internal_efficientnet_b0_true_negative_0.png",
+  "cam": "internal_efficientnet_b0_true_negative_0_cam.npy",
+  "stem": "IMG0002699",
+  "truth": 0,
+  "probability_stored": 1.9322622e-05,
+  "probability_recomputed": 1.9322345906402916e-05,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "true_negative",
+  "selection": "random",
+  "index": 153,
+  "file": "internal_efficientnet_b0_true_negative_1.png",
+  "cam": "internal_efficientnet_b0_true_negative_1_cam.npy",
+  "stem": "IMG0000370",
+  "truth": 0,
+  "probability_stored": 0.039779585,
+  "probability_recomputed": 0.03977949544787407,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "true_negative",
+  "selection": "random",
+  "index": 448,
+  "file": "internal_efficientnet_b0_true_negative_2.png",
+  "cam": "internal_efficientnet_b0_true_negative_2_cam.npy",
+  "stem": "IMG0002808",
+  "truth": 0,
+  "probability_stored": 0.27882534,
+  "probability_recomputed": 0.27882564067840576,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "true_negative",
+  "selection": "random",
+  "index": 529,
+  "file": "internal_efficientnet_b0_true_negative_3.png",
+  "cam": "internal_efficientnet_b0_true_negative_3_cam.npy",
+  "stem": "IMG0003492",
+  "truth": 0,
+  "probability_stored": 0.39191976,
+  "probability_recomputed": 0.39191994071006775,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "false_positive",
+  "selection": "rule",
+  "index": 501,
+  "file": "internal_efficientnet_b0_false_positive_0.png",
+  "cam": "internal_efficientnet_b0_false_positive_0_cam.npy",
+  "stem": "IMG0003188",
+  "truth": 0,
+  "probability_stored": 0.9780918,
+  "probability_recomputed": 0.9780916571617126,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "false_positive",
+  "selection": "random",
+  "index": 411,
+  "file": "internal_efficientnet_b0_false_positive_1.png",
+  "cam": "internal_efficientnet_b0_false_positive_1_cam.npy",
+  "stem": "IMG0002207",
+  "truth": 0,
+  "probability_stored": 0.8009025,
+  "probability_recomputed": 0.8009021282196045,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "false_positive",
+  "selection": "random",
+  "index": 492,
+  "file": "internal_efficientnet_b0_false_positive_2.png",
+  "cam": "internal_efficientnet_b0_false_positive_2_cam.npy",
+  "stem": "IMG0003104",
+  "truth": 0,
+  "probability_stored": 0.5385789,
+  "probability_recomputed": 0.5385788083076477,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "false_positive",
+  "selection": "random",
+  "index": 588,
+  "file": "internal_efficientnet_b0_false_positive_3.png",
+  "cam": "internal_efficientnet_b0_false_positive_3_cam.npy",
+  "stem": "IMG0003951",
+  "truth": 0,
+  "probability_stored": 0.50406754,
+  "probability_recomputed": 0.5040674805641174,
+  "threshold": 0.41939095,
+  "boxes": []
+ },
+ {
+  "kind": "false_negative",
+  "selection": "rule",
+  "index": 39,
+  "file": "internal_efficientnet_b0_false_negative_0.png",
+  "cam": "internal_efficientnet_b0_false_negative_0_cam.npy",
+  "stem": "IMG0002429",
+  "truth": 1,
+  "probability_stored": 0.006436276,
+  "probability_recomputed": 0.0064362515695393085,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.445493,
+    0.374281,
+    0.07901,
+    0.119145
+   ]
+  ]
+ },
+ {
+  "kind": "false_negative",
+  "selection": "random",
+  "index": 24,
+  "file": "internal_efficientnet_b0_false_negative_1.png",
+  "cam": "internal_efficientnet_b0_false_negative_1_cam.npy",
+  "stem": "IMG0002347",
+  "truth": 1,
+  "probability_stored": 0.31600443,
+  "probability_recomputed": 0.31600436568260193,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.419885,
+    0.426459,
+    0.049302,
+    0.065735
+   ]
+  ]
+ },
+ {
+  "kind": "false_negative",
+  "selection": "random",
+  "index": 73,
+  "file": "internal_efficientnet_b0_false_negative_2.png",
+  "cam": "internal_efficientnet_b0_false_negative_2_cam.npy",
+  "stem": "IMG0002809",
+  "truth": 1,
+  "probability_stored": 0.38271177,
+  "probability_recomputed": 0.38271215558052063,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.566563,
+    0.480263,
+    0.093089,
+    0.069079
+   ]
+  ]
+ },
+ {
+  "kind": "false_negative",
+  "selection": "random",
+  "index": 88,
+  "file": "internal_efficientnet_b0_false_negative_3.png",
+  "cam": "internal_efficientnet_b0_false_negative_3_cam.npy",
+  "stem": "IMG0003419",
+  "truth": 1,
+  "probability_stored": 0.23732835,
+  "probability_recomputed": 0.23732790350914001,
+  "threshold": 0.41939095,
+  "boxes": [
+   [
+    0.444948,
+    0.401727,
+    0.082078,
+    0.092928
+   ]
+  ]
+ }
+]

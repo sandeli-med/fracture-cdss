@@ -1,0 +1,38 @@
+{
+  "efficientnet_b0": {
+    "device": "cpu",
+    "n_runs": 30,
+    "n_warmup": 5,
+    "torch_threads": 4,
+    "mean_ms": 33.93664000711093,
+    "std_ms": 5.5844626165363795,
+    "median_ms": 34.743850061204284,
+    "p95_ms": 41.724539984716095,
+    "cpu_model": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+    "image_size": 224
+  },
+  "resnet50": {
+    "device": "cpu",
+    "n_runs": 30,
+    "n_warmup": 5,
+    "torch_threads": 4,
+    "mean_ms": 87.32074666380261,
+    "std_ms": 11.823861921214341,
+    "median_ms": 87.64954999787733,
+    "p95_ms": 103.34036001586355,
+    "cpu_model": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+    "image_size": 224
+  },
+  "vgg16": {
+    "device": "cpu",
+    "n_runs": 30,
+    "n_warmup": 5,
+    "torch_threads": 4,
+    "mean_ms": 217.6187900089038,
+    "std_ms": 20.88333002082492,
+    "median_ms": 218.77149998908862,
+    "p95_ms": 235.90688000549562,
+    "cpu_model": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+    "image_size": 224
+  }
+}

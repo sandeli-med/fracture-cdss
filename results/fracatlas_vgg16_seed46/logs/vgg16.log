@@ -1,0 +1,64 @@
+2026-12-04 01:53:03,721 | INFO    | train.vgg16 | device=cpu | torch=2.15.0+cpu | gpu=None
+2026-12-04 01:53:08,287 | INFO    | train.vgg16 | Split (grouped by patient_id): train=2818 val=603 test=603 | leakage-free
+2026-12-04 01:54:06,590 | INFO    | train.vgg16 | near-duplicate audit (dHash 64-bit within 4 bits, then correlation of 32 x 32 thumbnails (same picture >= 0.98, near-identical >= 0.95)): {'train&val': 2977, 'train&test': 4257, 'val&test': 668}
+2026-12-04 01:54:06,590 | INFO    | train.vgg16 |   near-duplicate d=0: train:images\Fractured\IMG0002646.jpg  <->  test:images\Fractured\IMG0004072.jpg
+2026-12-04 01:54:06,590 | INFO    | train.vgg16 |   near-duplicate d=2: train:images\Non_fractured\IMG0001016.jpg  <->  test:images\Non_fractured\IMG0003015.jpg
+2026-12-04 01:54:06,591 | INFO    | train.vgg16 |   near-duplicate d=2: train:images\Non_fractured\IMG0001311.jpg  <->  test:images\Non_fractured\IMG0001430.jpg
+2026-12-04 01:54:06,591 | INFO    | train.vgg16 |   near-duplicate d=4: train:images\Non_fractured\IMG0003719.jpg  <->  val:images\Non_fractured\IMG0003029.jpg
+2026-12-04 01:54:06,591 | INFO    | train.vgg16 |   near-duplicate d=3: train:images\Non_fractured\IMG0003379.jpg  <->  val:images\Non_fractured\IMG0003494.jpg
+2026-12-04 01:54:06,591 | INFO    | train.vgg16 |   near-duplicate d=3: train:images\Non_fractured\IMG0001978.jpg  <->  test:images\Fractured\IMG0003070.jpg
+2026-12-04 01:54:06,591 | INFO    | train.vgg16 |   near-duplicate d=2: train:images\Non_fractured\IMG0003481.jpg  <->  val:images\Fractured\IMG0001933.jpg
+2026-12-04 01:54:06,591 | INFO    | train.vgg16 |   near-duplicate d=4: train:images\Non_fractured\IMG0002863.jpg  <->  val:images\Non_fractured\IMG0003760.jpg
+2026-12-04 01:54:06,591 | INFO    | train.vgg16 |   near-duplicate d=4: train:images\Non_fractured\IMG0001791.jpg  <->  test:images\Non_fractured\IMG0001182.jpg
+2026-12-04 01:54:06,591 | INFO    | train.vgg16 |   near-duplicate d=4: train:images\Non_fractured\IMG0003640.jpg  <->  val:images\Non_fractured\IMG0002895.jpg
+2026-12-04 01:54:06,592 | INFO    | train.vgg16 |   near-duplicate d=3: train:images\Non_fractured\IMG0001237.jpg  <->  val:images\Non_fractured\IMG0000674.jpg
+2026-12-04 01:54:06,592 | INFO    | train.vgg16 |   near-duplicate d=4: train:images\Non_fractured\IMG0001807.jpg  <->  test:images\Non_fractured\IMG0001182.jpg
+2026-12-04 01:54:06,592 | INFO    | train.vgg16 |   near-duplicate d=1: train:images\Non_fractured\IMG0003693.jpg  <->  test:images\Non_fractured\IMG0001430.jpg
+2026-12-04 01:54:06,592 | INFO    | train.vgg16 |   near-duplicate d=3: train:images\Non_fractured\IMG0001727.jpg  <->  val:images\Non_fractured\IMG0002803.jpg
+2026-12-04 01:54:06,592 | INFO    | train.vgg16 |   near-duplicate d=4: train:images\Non_fractured\IMG0002773.jpg  <->  test:images\Non_fractured\IMG0002854.jpg
+2026-12-04 01:54:06,592 | INFO    | train.vgg16 |   near-duplicate d=4: train:images\Non_fractured\IMG0004164.jpg  <->  test:images\Non_fractured\IMG0002854.jpg
+2026-12-04 01:54:06,592 | INFO    | train.vgg16 |   near-duplicate d=4: train:images\Non_fractured\IMG0001542.jpg  <->  test:images\Non_fractured\IMG0002128.jpg
+2026-12-04 01:54:06,592 | INFO    | train.vgg16 |   near-duplicate d=4: train:images\Non_fractured\IMG0001027.jpg  <->  val:images\Non_fractured\IMG0000686.jpg
+2026-12-04 01:54:06,592 | INFO    | train.vgg16 |   near-duplicate d=3: train:images\Non_fractured\IMG0003107.jpg  <->  val:images\Non_fractured\IMG0003193.jpg
+2026-12-04 01:54:06,592 | INFO    | train.vgg16 |   near-duplicate d=1: val:images\Non_fractured\IMG0003760.jpg  <->  test:images\Non_fractured\IMG0000509.jpg
+2026-12-04 01:54:06,593 | INFO    | train.vgg16 |   train: {'n': 2818, 'positive': 503, 'negative': 2315, 'positive_rate': 0.1785}
+2026-12-04 01:54:06,594 | INFO    | train.vgg16 |   val: {'n': 603, 'positive': 108, 'negative': 495, 'positive_rate': 0.1791}
+2026-12-04 01:54:06,594 | INFO    | train.vgg16 |   test: {'n': 603, 'positive': 108, 'negative': 495, 'positive_rate': 0.1791}
+2026-12-04 01:54:10,272 | INFO    | train.vgg16 | ImageNet weights: {'source': 'D:\\fracture\\weights\\vgg16-397923af.pth', 'sha256': '397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0'}
+2026-12-04 01:54:10,272 | INFO    | train.vgg16 | vgg16: 14,780,481 params (pretrained=True)
+2026-12-04 01:54:10,273 | INFO    | train.vgg16 | pos_weight=4.602
+2026-12-04 01:54:10,273 | INFO    | train.vgg16 | Stage 1: head-only for 10 epochs
+2026-12-04 02:06:07,473 | INFO    | train.vgg16 | epoch   0 | train_loss=1.1269 | val_loss=0.6682 | val_auc=0.7720
+2026-12-04 02:18:11,624 | INFO    | train.vgg16 | epoch   1 | train_loss=1.1198 | val_loss=0.6463 | val_auc=0.8257
+2026-12-04 02:30:14,260 | INFO    | train.vgg16 | epoch   2 | train_loss=1.0812 | val_loss=0.6047 | val_auc=0.8345
+2026-12-04 02:42:20,876 | INFO    | train.vgg16 | epoch   3 | train_loss=1.0620 | val_loss=0.5773 | val_auc=0.8400
+2026-12-04 02:54:16,502 | INFO    | train.vgg16 | epoch   4 | train_loss=1.0473 | val_loss=0.5701 | val_auc=0.8466
+2026-12-04 03:06:16,541 | INFO    | train.vgg16 | epoch   5 | train_loss=1.0311 | val_loss=0.5328 | val_auc=0.8481
+2026-12-04 03:18:19,099 | INFO    | train.vgg16 | epoch   6 | train_loss=1.0141 | val_loss=0.5321 | val_auc=0.8522
+2026-12-04 03:30:21,712 | INFO    | train.vgg16 | epoch   7 | train_loss=1.0111 | val_loss=0.5240 | val_auc=0.8534
+2026-12-04 03:42:18,721 | INFO    | train.vgg16 | epoch   8 | train_loss=0.9853 | val_loss=0.5060 | val_auc=0.8550
+2026-12-04 03:54:21,680 | INFO    | train.vgg16 | epoch   9 | train_loss=0.9651 | val_loss=0.4716 | val_auc=0.8573
+2026-12-04 03:54:21,936 | INFO    | train.vgg16 | Stage 2: backbone unfrozen
+2026-12-04 04:24:27,506 | INFO    | train.vgg16 | epoch  10 | train_loss=1.1039 | val_loss=0.5625 | val_auc=0.7213
+2026-12-04 04:54:24,977 | INFO    | train.vgg16 | epoch  11 | train_loss=0.9611 | val_loss=0.3661 | val_auc=0.8482
+2026-12-04 05:24:37,890 | INFO    | train.vgg16 | epoch  12 | train_loss=0.8866 | val_loss=0.3867 | val_auc=0.8487
+2026-12-04 05:54:44,820 | INFO    | train.vgg16 | epoch  13 | train_loss=0.7565 | val_loss=0.4191 | val_auc=0.8886
+2026-12-04 06:25:12,437 | INFO    | train.vgg16 | epoch  14 | train_loss=0.7205 | val_loss=0.3052 | val_auc=0.8905
+2026-12-04 06:55:27,680 | INFO    | train.vgg16 | epoch  15 | train_loss=0.6594 | val_loss=0.3419 | val_auc=0.8827
+2026-12-04 07:25:43,775 | INFO    | train.vgg16 | epoch  16 | train_loss=0.6232 | val_loss=0.3958 | val_auc=0.9064
+2026-12-04 07:56:00,556 | INFO    | train.vgg16 | epoch  17 | train_loss=0.6298 | val_loss=0.3059 | val_auc=0.9058
+2026-12-04 08:26:13,054 | INFO    | train.vgg16 | epoch  18 | train_loss=0.5788 | val_loss=0.2936 | val_auc=0.9042
+2026-12-04 08:56:29,129 | INFO    | train.vgg16 | epoch  19 | train_loss=0.5583 | val_loss=0.4092 | val_auc=0.8833
+2026-12-04 09:26:34,457 | INFO    | train.vgg16 | epoch  20 | train_loss=0.5176 | val_loss=0.3477 | val_auc=0.9126
+2026-12-04 09:56:48,626 | INFO    | train.vgg16 | epoch  21 | train_loss=0.4567 | val_loss=0.3653 | val_auc=0.9064
+2026-12-04 10:27:02,885 | INFO    | train.vgg16 | epoch  22 | train_loss=0.4257 | val_loss=0.2935 | val_auc=0.9147
+2026-12-04 10:58:13,350 | INFO    | train.vgg16 | epoch  23 | train_loss=0.4301 | val_loss=0.3530 | val_auc=0.9200
+2026-12-04 11:29:01,867 | INFO    | train.vgg16 | epoch  24 | train_loss=0.3896 | val_loss=0.3347 | val_auc=0.8737
+2026-12-04 11:59:17,264 | INFO    | train.vgg16 | epoch  25 | train_loss=0.3909 | val_loss=0.2949 | val_auc=0.9135
+2026-12-04 12:29:31,390 | INFO    | train.vgg16 | epoch  26 | train_loss=0.3237 | val_loss=0.3321 | val_auc=0.9169
+2026-12-04 12:59:51,409 | INFO    | train.vgg16 | epoch  27 | train_loss=0.3339 | val_loss=0.4363 | val_auc=0.8915
+2026-12-04 13:30:14,103 | INFO    | train.vgg16 | epoch  28 | train_loss=0.4965 | val_loss=0.3454 | val_auc=0.8816
+2026-12-04 14:00:10,422 | INFO    | train.vgg16 | epoch  29 | train_loss=0.3640 | val_loss=0.2837 | val_auc=0.9026
+2026-12-04 14:30:14,433 | INFO    | train.vgg16 | epoch  30 | train_loss=0.3384 | val_loss=0.3813 | val_auc=0.8862
+2026-12-04 15:05:37,786 | INFO    | train.vgg16 | epoch  31 | train_loss=0.2547 | val_loss=0.3202 | val_auc=0.8942
+2026-12-04 15:05:37,786 | INFO    | train.vgg16 | early stopping at epoch 31 (best=0.9200 @ 23)

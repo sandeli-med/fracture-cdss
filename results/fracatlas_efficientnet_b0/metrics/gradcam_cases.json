@@ -1,0 +1,26 @@
+{
+  "true_positive": {
+    "path": "D:\\fracture\\data\\FracAtlas_unpacked\\FracAtlas\\images\\Fractured\\IMG0002607.jpg",
+    "truth": 1,
+    "probability": 0.9999663829803467,
+    "threshold": 0.41939095
+  },
+  "true_negative": {
+    "path": "D:\\fracture\\data\\FracAtlas_unpacked\\FracAtlas\\images\\Non_fractured\\IMG0002699.jpg",
+    "truth": 0,
+    "probability": 1.9322345906402916e-05,
+    "threshold": 0.41939095
+  },
+  "false_positive": {
+    "path": "D:\\fracture\\data\\FracAtlas_unpacked\\FracAtlas\\images\\Non_fractured\\IMG0003188.jpg",
+    "truth": 0,
+    "probability": 0.9780916571617126,
+    "threshold": 0.41939095
+  },
+  "false_negative": {
+    "path": "D:\\fracture\\data\\FracAtlas_unpacked\\FracAtlas\\images\\Fractured\\IMG0002429.jpg",
+    "truth": 1,
+    "probability": 0.0064362515695393085,
+    "threshold": 0.41939095
+  }
+}

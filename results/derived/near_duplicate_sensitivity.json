@@ -1,0 +1,40 @@
+{
+ "pairs_listed": 111,
+ "listed_pairs_with_different_labels": 12,
+ "test_images_with_a_twin_in_train_or_val": 39,
+ "models": {
+  "efficientnet_b0": {
+   "n_all": 603,
+   "auc_all": 0.9258885147774036,
+   "n_kept": 564,
+   "n_positive_kept": 105,
+   "auc_kept": 0.9236642805270255,
+   "auc_kept_lo": 0.8904850088183421,
+   "auc_kept_hi": 0.9502048967735243,
+   "sensitivity_kept": 0.8095238095238095,
+   "specificity_kept": 0.8736383442265795
+  },
+  "resnet50": {
+   "n_all": 603,
+   "auc_all": 0.8939206883651328,
+   "n_kept": 564,
+   "n_positive_kept": 105,
+   "auc_kept": 0.8908185496420791,
+   "auc_kept_lo": 0.8554201680672268,
+   "auc_kept_hi": 0.9247266313932981,
+   "sensitivity_kept": 0.7523809523809524,
+   "specificity_kept": 0.8474945533769063
+  },
+  "vgg16": {
+   "n_all": 603,
+   "auc_all": 0.9174148896371118,
+   "n_kept": 564,
+   "n_positive_kept": 105,
+   "auc_kept": 0.9136009959539372,
+   "auc_kept_lo": 0.8805602240896359,
+   "auc_kept_hi": 0.9452645502645503,
+   "sensitivity_kept": 0.780952380952381,
+   "specificity_kept": 0.8976034858387799
+  }
+ }
+}

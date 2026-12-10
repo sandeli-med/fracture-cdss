@@ -1,0 +1,26 @@
+============================= test session starts =============================
+collected 237 items
+
+tests\test_audit_fixes.py ..........                                     [  4%]
+tests\test_deterministic_kills.py ..                                     [  5%]
+tests\test_er_manuscript.py .......s.s                                   [  9%]
+tests\test_fill_placeholders.py ........................                 [ 19%]
+tests\test_journal_analysis.py .............                             [ 24%]
+tests\test_journal_tools.py ..............................               [ 37%]
+tests\test_local_run.py ..........................                       [ 48%]
+tests\test_mutation_harness.py ...                                       [ 49%]
+tests\test_near_duplicate_sheet.py ..                                    [ 50%]
+tests\test_pipeline.py ................................................. [ 71%]
+....................                                                     [ 79%]
+tests\test_post_hoc_scripts.py ..                                        [ 80%]
+tests\test_real_data_defects.py ..........................               [ 91%]
+tests\test_resume_and_local_weights.py ...........                       [ 96%]
+tests\test_same_picture_groups.py .........                              [100%]
+
+============================== warnings summary ===============================
+tests/test_real_data_defects.py::test_grouped_split_rejects_a_partition_with_a_single_class
+  D:\fracture\venv\Lib\site-packages\sklearn\model_selection\_split.py:1036: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=5.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+============ 235 passed, 2 skipped, 1 warning in 194.15s (0:03:14) ============

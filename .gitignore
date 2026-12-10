@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Data are never committed (see docs/DATA.md). Two small files in data/ are kept.
+data/*
+!data/README.md
+!data/fracatlas_reference_fingerprint.json
+data/_synthetic/
+results/_smoke/
+
+# Local run: data, weights, caches and outputs stay on the computer that runs the study
+local_run/data/
+local_run/weights/
+local_run/external_cache/
+local_run/venv/
+local_run/check/
+local_run/results/
+local_run/*.zip
+
+# Checkpoints: only the primary model in model/ is tracked
+*.pt
+!model/efficientnet_b0_best.pt
+
+# Operating system and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

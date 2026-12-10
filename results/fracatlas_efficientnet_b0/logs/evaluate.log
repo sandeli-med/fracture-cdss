@@ -1,0 +1,5 @@
+2026-11-30 12:53:03,492 | INFO    | evaluate | LogisticRegression   thr=0.396 acc=0.4809 sens=0.7037 spec=0.4323 auc=0.6349
+2026-11-30 12:53:41,874 | INFO    | evaluate | RandomForest         thr=0.282 acc=0.6551 sens=0.7222 spec=0.6404 auc=0.7421
+2026-11-30 12:54:20,085 | INFO    | evaluate | efficientnet_b0      thr=0.419 acc=0.8673 sens=0.8148 spec=0.8788 auc=0.9259
+2026-11-30 12:54:58,824 | INFO    | evaluate | resnet50             thr=0.295 acc=0.8375 sens=0.7500 spec=0.8566 auc=0.8939
+2026-11-30 12:55:37,513 | INFO    | evaluate | vgg16                thr=0.375 acc=0.8823 sens=0.7870 spec=0.9030 auc=0.9174

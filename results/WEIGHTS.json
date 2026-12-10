@@ -1,0 +1,31 @@
+{
+ "efficientnet_b0": {
+  "architecture": "efficientnet_b0",
+  "source": "timm efficientnet_b0 (RandAugment recipe), ImageNet-1k",
+  "url": "https://github.com/rwightman/pytorch-image-models/releases/download/v0.1-weights/efficientnet_b0_ra-3dd342df.pth",
+  "weights_path": "D:\\fracture\\weights\\efficientnet_b0_imagenet_timm_as_torchvision.pth",
+  "error": null,
+  "file_sha256": "3dd342dfa1fee25ae65e7bbdf8998cad6e45d6e77e69d580f0bd14d3eeb0b3f3",
+  "tensor_digest": "cdbd6ef60086740d3300fafb0ddf3c839f1bf1368f76ed20faff3cbbccf90732",
+  "identical_to_cpu_run_of_2026_11_18": true
+ },
+ "resnet50": {
+  "architecture": "resnet50",
+  "source": "timm resnet50 (RandAugment + AugMix recipe), ImageNet-1k",
+  "url": "https://github.com/rwightman/pytorch-image-models/releases/download/v0.1-weights/resnet50_ram-a26f946b.pth",
+  "weights_path": "D:\\fracture\\weights\\resnet50_ram-a26f946b.pth",
+  "error": null,
+  "file_sha256": "a26f946bdcb2e618263d03d8b60b66a26f7788dbadc1940c315b2bf62020a3e7",
+  "tensor_digest": "81ceee049ed2b0370564e2eea80f1a3621b144847ce53b9ddcc6180892d30444",
+  "identical_to_cpu_run_of_2026_11_18": true
+ },
+ "vgg16": {
+  "architecture": "vgg16",
+  "source": "torchvision vgg16 IMAGENET1K_V1",
+  "url": "https://download.pytorch.org/models/vgg16-397923af.pth",
+  "weights_path": "D:\\fracture\\weights\\vgg16-397923af.pth",
+  "error": null,
+  "file_sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0",
+  "tensor_digest": "eb6c885f9fe9aed6bd4af01c7498e81c4ddc433caeb3f2f977d4fb35a014a8ee"
+ }
+}

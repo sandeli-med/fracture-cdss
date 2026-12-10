@@ -1,0 +1,5 @@
+2026-11-30 22:27:55,632 | INFO    | external | Frozen threshold from internal validation: 0.3154
+2026-11-30 22:27:56,460 | INFO    | external | Loaded efficientnet_b0 from D:\fracture\results\fracatlas_efficientnet_b0_seed43\efficientnet_b0_best.pt (epoch 16)
+2026-11-30 22:40:17,859 | INFO    | external | EXTERNAL  n=20327  acc=0.7160 sens=0.8035 spec=0.5411 auc=0.7708
+2026-11-30 22:40:17,860 | INFO    | external | Delta ROC-AUC vs internal: -0.1571
+2026-11-30 22:40:17,860 | INFO    | external | -> D:\fracture\results\fracatlas_efficientnet_b0_seed43\metrics\external_grazpedwri_eval.json

@@ -1,0 +1,6 @@
+# Store and check out every file byte for byte.
+# The result files and the Windows launcher were written on Windows (CRLF line endings).
+# Without this line, Git for Windows would rewrite their line endings, and the files in
+# the repository would no longer be the files that the study run wrote, nor match
+# docs/CODE_MANIFEST.sha256.
+* -text

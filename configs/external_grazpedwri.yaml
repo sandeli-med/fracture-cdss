@@ -1,0 +1,25 @@
+# EXTERNAL TESTING config (CLAIM item 33).
+# Not a training config. The model and threshold are frozen before this runs.
+seed: 42
+output_dir: results/fracatlas_efficientnet_b0   # writes alongside the internal run
+data:
+  name: grazpedwri
+  root: data/GRAZPEDWRI-DX
+  image_size: 224
+  val_fraction: 0.15      # unused: no splitting is done on external data
+  test_fraction: 0.15
+  group_column: patient_id
+model:
+  architecture: efficientnet_b0
+  pretrained: true
+  dropout: 0.5
+  head_hidden: 128
+  in_channels: 3
+train:
+  epochs: 0               # no training on external data, ever
+  batch_size: 32
+  num_workers: 4
+eval:
+  threshold_strategy: youden   # ignored: threshold is read from the internal eval
+  bootstrap_n: 2000
+  bootstrap_ci: 0.95

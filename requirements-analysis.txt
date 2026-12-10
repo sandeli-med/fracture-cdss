@@ -1,0 +1,8 @@
+# Packages needed by analysis/derive_paper_numbers.py and analysis/make_figures.py.
+# These are the versions with which the released tables in results/derived/ were written
+# (Python 3.13). Newer versions should work; bootstrap intervals may then differ in the last digit.
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pillow==13.0.0

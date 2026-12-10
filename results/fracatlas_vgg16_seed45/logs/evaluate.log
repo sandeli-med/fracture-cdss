@@ -1,0 +1,2 @@
+2026-12-04 00:42:28,707 | INFO    | evaluate | vgg16                thr=0.444 acc=0.8524 sens=0.8148 spec=0.8606 auc=0.9255
+2026-12-04 00:42:28,709 | INFO    | evaluate | reference model 'vgg16' absent: no paired tests written

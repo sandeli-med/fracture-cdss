@@ -1,0 +1,406 @@
+{
+ "published": {
+  "fracatlas_images": 4083,
+  "fracatlas_fractured": 717,
+  "graz_images": 20327,
+  "graz_fractured": 13550,
+  "graz_patients": 6091
+ },
+ "fracatlas": {
+  "root": "D:\\fracture\\data\\FracAtlas_unpacked\\FracAtlas",
+  "files_fractured_folder": 719,
+  "files_non_fractured_folder": 3366,
+  "csv_rows": 4083,
+  "csv_columns": [
+   "image_id",
+   "hand",
+   "leg",
+   "hip",
+   "shoulder",
+   "mixed",
+   "hardware",
+   "multiscan",
+   "fractured",
+   "fracture_count",
+   "frontal",
+   "lateral",
+   "oblique"
+  ],
+  "csv_fractured": 719,
+  "yolo_label_files": 4084,
+  "copy_check": {
+   "reference_files": 4085,
+   "files_here": 4085,
+   "identical": 4085,
+   "different_content": 0,
+   "missing_here": 0,
+   "extra_here": 0,
+   "examples_different": [],
+   "dataset_csv_identical": true,
+   "same_copy": true
+  }
+ },
+ "grazpedwri": {
+  "root": "D:\\fracture\\data\\archive_unpacked",
+  "layout": [
+   {
+    "folder": ".",
+    "files": 2,
+    "by_extension": {
+     ".csv": 1,
+     ".txt": 1
+    },
+    "examples": [
+     "dataset.csv",
+     "UNPACKED_OK.txt"
+    ]
+   },
+   {
+    "folder": "folder_structure",
+    "files": 0,
+    "by_extension": {},
+    "examples": []
+   },
+   {
+    "folder": "folder_structure/notebooks",
+    "files": 3,
+    "by_extension": {
+     ".ipynb": 3
+    },
+    "examples": [
+     "annotation_preview.ipynb",
+     "copy_files_by_csv.ipynb",
+     "image_conversion.ipynb"
+    ]
+   },
+   {
+    "folder": "folder_structure/pascalvoc",
+    "files": 20327,
+    "by_extension": {
+     ".xml": 20327
+    },
+    "examples": [
+     "0001_1297860395_01_WRI-L1_M014.xml",
+     "0001_1297860435_01_WRI-L2_M014.xml",
+     "0002_0354485735_01_WRI-R1_F012.xml"
+    ]
+   },
+   {
+    "folder": "folder_structure/supervisely",
+    "files": 1,
+    "by_extension": {
+     ".json": 1
+    },
+    "examples": [
+     "meta.json"
+    ]
+   },
+   {
+    "folder": "folder_structure/supervisely/wrist",
+    "files": 0,
+    "by_extension": {},
+    "examples": []
+   },
+   {
+    "folder": "folder_structure/supervisely/wrist/ann",
+    "files": 20327,
+    "by_extension": {
+     ".json": 20327
+    },
+    "examples": [
+     "0001_1297860395_01_WRI-L1_M014.json",
+     "0001_1297860435_01_WRI-L2_M014.json",
+     "0002_0354485735_01_WRI-R1_F012.json"
+    ]
+   },
+   {
+    "folder": "folder_structure/yolov5",
+    "files": 1,
+    "by_extension": {
+     ".yaml": 1
+    },
+    "examples": [
+     "meta.yaml"
+    ]
+   },
+   {
+    "folder": "folder_structure/yolov5/labels",
+    "files": 20327,
+    "by_extension": {
+     ".txt": 20327
+    },
+    "examples": [
+     "0001_1297860395_01_WRI-L1_M014.txt",
+     "0001_1297860435_01_WRI-L2_M014.txt",
+     "0002_0354485735_01_WRI-R1_F012.txt"
+    ]
+   },
+   {
+    "folder": "images_part1",
+    "files": 5031,
+    "by_extension": {
+     ".png": 5031
+    },
+    "examples": [
+     "0001_1297860395_01_WRI-L1_M014.png",
+     "0001_1297860435_01_WRI-L2_M014.png",
+     "0002_0354485735_01_WRI-R1_F012.png"
+    ]
+   },
+   {
+    "folder": "images_part2",
+    "files": 5143,
+    "by_extension": {
+     ".png": 5143
+    },
+    "examples": [
+     "1500_0399925993_01_WRI-L1_M012.png",
+     "1500_0399926021_02_WRI-L2_M012.png",
+     "1501_0948719359_01_WRI-L1_M010.png"
+    ]
+   },
+   {
+    "folder": "images_part3",
+    "files": 4842,
+    "by_extension": {
+     ".png": 4842
+    },
+    "examples": [
+     "3000_1038886552_01_WRI-R1_M017.png",
+     "3000_1038886587_01_WRI-R2_M017.png",
+     "3001_0467767722_01_WRI-L2_F005.png"
+    ]
+   },
+   {
+    "folder": "images_part4",
+    "files": 5311,
+    "by_extension": {
+     ".png": 5311
+    },
+    "examples": [
+     "4500_0833654015_01_WRI-L1_F004.png",
+     "4500_0833654044_01_WRI-L2_F004.png",
+     "4501_0361442774_01_WRI-L1_M013.png"
+    ]
+   }
+  ],
+  "small_files": {
+   "folder_structure/supervisely/meta.json": "{\"classes\": [{\"title\": \"axis\", \"shape\": \"line\", \"color\": \"#0AD9F0\"}, {\"title\": \"boneanomaly\", \"shape\": \"rectangle\", \"color\": \"#1DC995\"}, {\"title\": \"bonelesion\", \"shape\": \"polygon\", \"color\": \"#4B40DD\"}, {\"title\": \"foreignbody\", \"shape\": \"rectangle\", \"color\": \"#1A6EFF\"}, {\"title\": \"fracture\", \"shape\": \"rectangle\", \"color\": \"#FF0000\"}, {\"title\": \"metal\", \"shape\": \"rectangle\", \"color\": \"#E4DA64\"}, {\"title\": \"periostealreaction\", \"shape\": \"polygon\", \"color\": \"#E27C2D\"}, {\"title\": \"pronatorsign\", \"shape\": \"rectangle\", \"color\": \"#A0E274\"}, {\"title\": \"softtissue\", \"shape\": \"rectangle\", \"color\": \"#809EF6\"}, {\"title\": \"text\", \"shape\": \"rectangle\", \"color\": \"#BAEC23\"}], \"tags_images\": [{\"name\": \"ao_classification\", \"value_type\": \"any_string\"}, \"cast\", \"diagnosis_uncertain\", \"initial_exam\", \"osteopenia\", \"projection_ap\", \"projection_lat\", \"projection_oblique\", \"side_left\", \"side_right\"], \"tags_objects\": []}",
+   "folder_structure/yolov5/meta.yaml": "names:\n- boneanomaly\n- bonelesion\n- foreignbody\n- fracture\n- metal\n- periostealreaction\n- pronatorsign\n- softtissue\n- text\nnc: 9\npath: 'FILL IN'\ntrain: 'FILL IN'\nval: 'FILL IN'\ntest: 'FILL IN'\n"
+  },
+  "png_stems": 20327,
+  "png_files_on_disk": 20327,
+  "stems_with_identical_copies": 0,
+  "stems_with_differing_copies_release_folder_used": 0,
+  "png_folders": {
+   "images_part1": 5031,
+   "images_part2": 5143,
+   "images_part3": 4842,
+   "images_part4": 5311
+  },
+  "csv": "D:\\fracture\\data\\archive_unpacked\\dataset.csv",
+  "csv_written_as": {
+   "encoding": "utf-8-sig",
+   "delimiter": ",",
+   "first_line": "filestem,patient_id,study_number,timehash,gender,age,laterality,projection,initial_exam,ao_classification,cast,diagnosis_uncertain,osteopenia,fracture_visible,metal,pixel_spacing,device_manufacturer",
+   "first_bytes": "b'\\xef\\xbb\\xbffilestem,patient_id,study_number,timehash,gender,age,laterality,projection,initial_exam,ao_classification,cast,diagno'"
+  },
+  "csv_rows": 20327,
+  "csv_columns": [
+   "filestem",
+   "patient_id",
+   "study_number",
+   "timehash",
+   "gender",
+   "age",
+   "laterality",
+   "projection",
+   "initial_exam",
+   "ao_classification",
+   "cast",
+   "diagnosis_uncertain",
+   "osteopenia",
+   "fracture_visible",
+   "metal",
+   "pixel_spacing",
+   "device_manufacturer"
+  ],
+  "csv_id_column": "filestem",
+  "csv_fracture_column": "fracture_visible",
+  "csv_first_rows": [
+   {
+    "filestem": "0001_1297860395_01_WRI-L1_M014",
+    "patient_id": "1",
+    "study_number": "1",
+    "timehash": "1297860395",
+    "gender": "M",
+    "age": "14.1",
+    "laterality": "L",
+    "projection": "1",
+    "initial_exam": "1.0",
+    "ao_classification": "23r-M/2.1",
+    "cast": NaN,
+    "diagnosis_uncertain": NaN,
+    "osteopenia": NaN,
+    "fracture_visible": NaN,
+    "metal": NaN,
+    "pixel_spacing": "0.144",
+    "device_manufacturer": "Siemens"
+   },
+   {
+    "filestem": "0001_1297860435_01_WRI-L2_M014",
+    "patient_id": "1",
+    "study_number": "1",
+    "timehash": "1297860435",
+    "gender": "M",
+    "age": "14.1",
+    "laterality": "L",
+    "projection": "2",
+    "initial_exam": "1.0",
+    "ao_classification": "23r-M/2.1",
+    "cast": NaN,
+    "diagnosis_uncertain": NaN,
+    "osteopenia": NaN,
+    "fracture_visible": "1.0",
+    "metal": NaN,
+    "pixel_spacing": "0.144",
+    "device_manufacturer": "Siemens"
+   },
+   {
+    "filestem": "0002_0354485735_01_WRI-R1_F012",
+    "patient_id": "2",
+    "study_number": "1",
+    "timehash": "354485735",
+    "gender": "F",
+    "age": "12.0",
+    "laterality": "R",
+    "projection": "1",
+    "initial_exam": "1.0",
+    "ao_classification": "23r-M/2.1",
+    "cast": NaN,
+    "diagnosis_uncertain": "1.0",
+    "osteopenia": NaN,
+    "fracture_visible": NaN,
+    "metal": NaN,
+    "pixel_spacing": "0.144",
+    "device_manufacturer": "Siemens"
+   }
+  ],
+  "csv_coding": {
+   "gender": {
+    "M": 12040,
+    "F": 8285,
+    "O": 2
+   },
+   "projection": {
+    "2": 10148,
+    "1": 10086,
+    "3": 93
+   },
+   "cast": {
+    "nan": 14551,
+    "1.0": 5776
+   },
+   "metal": {
+    "nan": 19619,
+    "1.0": 708
+   },
+   "osteopenia": {
+    "nan": 17854,
+    "1.0": 2473
+   },
+   "initial_exam": {
+    "1.0": 10861,
+    "nan": 9466
+   },
+   "diagnosis_uncertain": {
+    "nan": 19790,
+    "1.0": 537
+   },
+   "laterality": {
+    "L": 11135,
+    "R": 9192
+   },
+   "device_manufacturer": {
+    "Siemens": 20215,
+    "Agfa": 112
+   },
+   "age": {
+    "min": 0.2,
+    "median": 11.2,
+    "max": 19.0,
+    "not_a_number": 0
+   },
+   "patient_id_unique": 6091
+  },
+  "csv_rows_with_png": 20327,
+  "csv_rows_without_png": 0,
+  "png_not_in_csv": 0,
+  "fracture_column_values": {
+   "1.0": 13550,
+   "nan": 6777
+  },
+  "images_with_label": 20327,
+  "fractured": 13550,
+  "patients": 6091,
+  "yolo": {
+   "labels_dir": "D:\\fracture\\data\\archive_unpacked\\folder_structure\\yolov5\\labels",
+   "label_files": 20327,
+   "class_id": 3,
+   "class_id_source": "'fracture' in meta.yaml: ['boneanomaly', 'bonelesion', 'foreignbody', 'fracture', 'metal', 'periostealreaction', 'pronatorsign', 'softtissue', 'text']",
+   "label_files_matching_a_png": 20327,
+   "non_fractured_images_checked": 400,
+   "non_fractured_with_a_fracture_box": 0,
+   "class_ids_seen_in_sample": {
+    "0": 13,
+    "1": 1,
+    "2": 2,
+    "3": 531,
+    "4": 23,
+    "5": 85,
+    "6": 29,
+    "7": 15,
+    "8": 927
+   },
+   "fractured_images_checked": 400,
+   "of_these_with_a_fracture_box": 400
+  },
+  "sample_cache_exit_status": 0,
+  "sample_cache_last_lines": [
+   "cache: 200 of 20327 images, 0 failed, modes {'I;16': 200}; verification on 200 files: identical",
+   "probe of 200 images: this cache is not complete and is not marked as done"
+  ],
+  "sample": {
+   "cached": 200,
+   "failed": [],
+   "source_modes": {
+    "I;16": 200
+   },
+   "source_width": {
+    "min": 345,
+    "median": 562.5,
+    "max": 1138
+   },
+   "source_height": {
+    "min": 414,
+    "median": 1000.0,
+    "max": 1730
+   },
+   "verification": {
+    "checked": 200,
+    "identical": true,
+    "max_abs_difference": 0.0
+   },
+   "pillow": "12.3.0",
+   "torchvision": "0.29.2+cpu"
+  },
+  "sample_manifest": {
+   "images": 200,
+   "fractured": 133,
+   "patients": 200
+  }
+ },
+ "problems": [],
+ "notes": [],
+ "can_run": true
+}

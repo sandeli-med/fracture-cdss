@@ -1,0 +1,2 @@
+2026-12-01 14:26:28,694 | INFO    | evaluate | resnet50             thr=0.825 acc=0.8806 sens=0.7593 spec=0.9071 auc=0.9072
+2026-12-01 14:26:28,695 | INFO    | evaluate | reference model 'resnet50' absent: no paired tests written

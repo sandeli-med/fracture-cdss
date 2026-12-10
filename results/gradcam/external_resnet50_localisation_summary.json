@@ -1,0 +1,15 @@
+{
+ "cohort": "external",
+ "architecture": "resnet50",
+ "label_class": 3,
+ "fractured_images": 13550,
+ "without_a_box": 0,
+ "scored": 13550,
+ "hit_rate": 0.058228782287822876,
+ "hit_rate_within_15px_of_224": 0.196309963099631,
+ "median_distance_px": 42.37924020083418,
+ "map_size": 224,
+ "mean_energy_in_box": 0.037793100643364316,
+ "mean_box_area": 0.026760992450485733,
+ "empty_maps": 128
+}

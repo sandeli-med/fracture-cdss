@@ -1,0 +1,5 @@
+2026-12-01 14:26:34,128 | INFO    | external | Frozen threshold from internal validation: 0.8254
+2026-12-01 14:26:35,341 | INFO    | external | Loaded resnet50 from D:\fracture\results\fracatlas_resnet50_seed43\resnet50_best.pt (epoch 20)
+2026-12-01 15:02:23,221 | INFO    | external | EXTERNAL  n=20327  acc=0.7301 sens=0.7655 spec=0.6594 auc=0.7964
+2026-12-01 15:02:23,221 | INFO    | external | Delta ROC-AUC vs internal: -0.1107
+2026-12-01 15:02:23,221 | INFO    | external | -> D:\fracture\results\fracatlas_resnet50_seed43\metrics\external_grazpedwri_eval.json

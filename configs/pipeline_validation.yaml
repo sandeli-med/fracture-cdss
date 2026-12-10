@@ -1,0 +1,32 @@
+# PIPELINE VALIDATION CONFIG - SURROGATE TASK, NOT A SCIENTIFIC RESULT.
+# Small from-scratch model because ImageNet weights cannot be downloaded in
+# the sandbox this was executed in. See README "Environment constraints".
+seed: 42
+output_dir: results/PIPELINE_VALIDATION_SURROGATE
+data:
+  name: pipeline_validation_chest
+  root: data/_pipeline_validation
+  image_size: 224
+  val_fraction: 0.20
+  test_fraction: 0.20
+  group_column: patient_id
+model:
+  architecture: smallcnn
+  pretrained: false
+  dropout: 0.5
+  head_hidden: 128
+  in_channels: 3
+train:
+  epochs: 12
+  batch_size: 16
+  lr: 0.0005
+  weight_decay: 0.0001
+  head_only_epochs: 0
+  early_stopping_patience: 5
+  use_class_weights: true
+  num_workers: 0
+  amp: false
+eval:
+  threshold_strategy: youden
+  bootstrap_n: 2000
+  bootstrap_ci: 0.95

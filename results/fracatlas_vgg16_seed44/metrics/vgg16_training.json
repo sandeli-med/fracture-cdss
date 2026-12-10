@@ -1,0 +1,2598 @@
+{
+  "architecture": "vgg16",
+  "best_val_auc": 0.932566404788627,
+  "best_epoch": 18,
+  "epochs_run": 27,
+  "train_seconds": 40087.51,
+  "history": [
+    {
+      "epoch": 0,
+      "train_loss": 1.1322360634803772,
+      "val_loss": 0.6977536678314209,
+      "val_auc": 0.7852225963337075
+    },
+    {
+      "epoch": 1,
+      "train_loss": 1.1070900318327914,
+      "val_loss": 0.6413806676864624,
+      "val_auc": 0.8266180321735879
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.085295600837536,
+      "val_loss": 0.612667977809906,
+      "val_auc": 0.8367003367003367
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.0729167521669623,
+      "val_loss": 0.5800880193710327,
+      "val_auc": 0.8436588103254771
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.049407776821865,
+      "val_loss": 0.5850422382354736,
+      "val_auc": 0.8424990647212869
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.025883717483349,
+      "val_loss": 0.5410648584365845,
+      "val_auc": 0.8469322858211746
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.0103653046522247,
+      "val_loss": 0.5566551089286804,
+      "val_auc": 0.8459783015338571
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.0124494607528944,
+      "val_loss": 0.5528527498245239,
+      "val_auc": 0.8487467265245041
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.0021222843213027,
+      "val_loss": 0.5163896083831787,
+      "val_auc": 0.8519079685746352
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.9753359167763357,
+      "val_loss": 0.5303745269775391,
+      "val_auc": 0.8529367751589975
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.9756922661588433,
+      "val_loss": 0.7824447154998779,
+      "val_auc": 0.8321735877291433
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.7836221734459481,
+      "val_loss": 0.3559125065803528,
+      "val_auc": 0.8575757575757577
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.7378379508350672,
+      "val_loss": 0.3419889509677887,
+      "val_auc": 0.8838009726898616
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.68157275322448,
+      "val_loss": 0.3560778498649597,
+      "val_auc": 0.901589973812196
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.6337765860423613,
+      "val_loss": 0.3694641590118408,
+      "val_auc": 0.8765619154508044
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.573472775267751,
+      "val_loss": 0.3748818635940552,
+      "val_auc": 0.8703329592218481
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.5871023103762208,
+      "val_loss": 0.44631892442703247,
+      "val_auc": 0.8977179199401422
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.5394677790195754,
+      "val_loss": 0.29781925678253174,
+      "val_auc": 0.8960718294051627
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.4744581381758947,
+      "val_loss": 0.7192662954330444,
+      "val_auc": 0.932566404788627
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.6652342369047444,
+      "val_loss": 0.36830487847328186,
+      "val_auc": 0.8887953610175833
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.48650387666198647,
+      "val_loss": 0.3393869996070862,
+      "val_auc": 0.9007856341189674
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.4448959762963016,
+      "val_loss": 0.31299033761024475,
+      "val_auc": 0.8952300785634119
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.3761998028651382,
+      "val_loss": 0.2999458611011505,
+      "val_auc": 0.8845866068088291
+    },
+    {
+      "epoch": 23,
+      "train_loss": 0.43632808683461016,
+      "val_loss": 0.2906457483768463,
+      "val_auc": 0.9093153759820426
+    },
+    {
+      "epoch": 24,
+      "train_loss": 0.39139604518252813,
+      "val_loss": 0.3069895803928375,
+      "val_auc": 0.9142910587355031
+    },
+    {
+      "epoch": 25,
+      "train_loss": 0.4385795480665866,
+      "val_loss": 0.31004878878593445,
+      "val_auc": 0.9187803965581743
+    },
+    {
+      "epoch": 26,
+      "train_loss": 0.29064003154216855,
+      "val_loss": 0.33845576643943787,
+      "val_auc": 0.9060325476992143
+    }
+  ],
+  "environment": {
+    "python": "3.13.17",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+    "cpu_count": 8,
+    "cpu_model": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "pillow": "12.3.0",
+    "sklearn": "1.9.1",
+    "cuda_available": false,
+    "cuda_version": null,
+    "gpu": null,
+    "git_commit": null,
+    "ram_gb": 31.9
+  },
+  "config": {
+    "seed": 42,
+    "output_dir": "D:\\fracture\\results\\fracatlas_vgg16",
+    "data": {
+      "name": "fracatlas",
+      "root": "D:\\fracture\\data\\FracAtlas_unpacked\\FracAtlas",
+      "image_size": 224,
+      "val_fraction": 0.15,
+      "test_fraction": 0.15,
+      "group_column": "patient_id"
+    },
+    "model": {
+      "architecture": "vgg16",
+      "pretrained": true,
+      "dropout": 0.5,
+      "head_hidden": 128,
+      "in_channels": 3,
+      "weights_path": "D:\\fracture\\weights\\vgg16-397923af.pth"
+    },
+    "train": {
+      "epochs": 50,
+      "batch_size": 32,
+      "lr": 0.0001,
+      "weight_decay": 0.0001,
+      "optimizer": "adam",
+      "head_only_epochs": 10,
+      "early_stopping_patience": 8,
+      "use_class_weights": true,
+      "num_workers": 0,
+      "amp": true
+    },
+    "eval": {
+      "threshold_strategy": "youden",
+      "fixed_threshold": 0.5,
+      "bootstrap_n": 2000,
+      "bootstrap_ci": 0.95
+    }
+  },
+  "checkpoint": "D:\\fracture\\results\\fracatlas_vgg16_seed44\\vgg16_best.pt",
+  "split_sizes": {
+    "train": 2818,
+    "val": 603,
+    "test": 603
+  },
+  "class_balance": {
+    "train": {
+      "n": 2818,
+      "positive": 503,
+      "negative": 2315,
+      "positive_rate": 0.1785
+    },
+    "val": {
+      "n": 603,
+      "positive": 108,
+      "negative": 495,
+      "positive_rate": 0.1791
+    },
+    "test": {
+      "n": 603,
+      "positive": 108,
+      "negative": 495,
+      "positive_rate": 0.1791
+    }
+  },
+  "near_duplicate_audit": {
+    "method": "dHash 64-bit within 4 bits, then correlation of 32 x 32 thumbnails (same picture >= 0.98, near-identical >= 0.95)",
+    "cross_partition_pairs": {
+      "train&val": 2977,
+      "train&test": 4257,
+      "val&test": 668
+    },
+    "total": 7902,
+    "identical_hash_pairs": 118,
+    "same_picture_pairs": 0,
+    "near_identical_pairs": 111,
+    "flagged_pairs": 111,
+    "pairs_listed": [
+      {
+        "correlation": 0.98,
+        "hamming": 0,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Fractured\\IMG0002646.jpg",
+          "label": 1
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Fractured\\IMG0004072.jpg",
+          "label": 1
+        }
+      },
+      {
+        "correlation": 0.9796,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001016.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0003015.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9794,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001311.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001430.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9782,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003719.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003029.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9777,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003379.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003494.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9773,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001978.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Fractured\\IMG0003070.jpg",
+          "label": 1
+        }
+      },
+      {
+        "correlation": 0.9763,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003481.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Fractured\\IMG0001933.jpg",
+          "label": 1
+        }
+      },
+      {
+        "correlation": 0.9756,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002863.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003760.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9754,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001791.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001182.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9752,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003640.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0002895.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9748,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001237.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0000674.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9746,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001807.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001182.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9745,
+        "hamming": 1,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003693.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001430.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9743,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001727.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0002803.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9726,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002773.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0002854.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9726,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0004164.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0002854.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9718,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001542.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0002128.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9716,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001027.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0000686.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9713,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003107.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003193.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.971,
+        "hamming": 1,
+        "a": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003760.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000509.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9709,
+        "hamming": 1,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003665.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000509.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9705,
+        "hamming": 2,
+        "a": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0000686.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000653.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9701,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002686.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000855.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9696,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001996.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003412.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9691,
+        "hamming": 0,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003674.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001430.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9685,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002863.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0003015.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9681,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002861.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0003244.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9676,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003413.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003645.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9671,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003118.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000509.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.967,
+        "hamming": 1,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003632.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001979.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9668,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0000089.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000090.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9666,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Fractured\\IMG0002518.jpg",
+          "label": 1
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Fractured\\IMG0001365.jpg",
+          "label": 1
+        }
+      },
+      {
+        "correlation": 0.9666,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003268.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000653.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9662,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003640.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000956.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9662,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0000542.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003464.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9655,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0000557.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Fractured\\IMG0003569.jpg",
+          "label": 1
+        }
+      },
+      {
+        "correlation": 0.9654,
+        "hamming": 2,
+        "a": {
+          "split": "val",
+          "filepath": "images\\Fractured\\IMG0001933.jpg",
+          "label": 1
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001977.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9649,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001010.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001095.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9645,
+        "hamming": 4,
+        "a": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003645.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001687.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9641,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002728.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0003205.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9639,
+        "hamming": 1,
+        "a": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0002949.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001977.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9639,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001807.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0001797.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9638,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0000556.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0002864.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9633,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003242.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0000686.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9633,
+        "hamming": 1,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Fractured\\IMG0002524.jpg",
+          "label": 1
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Fractured\\IMG0001933.jpg",
+          "label": 1
+        }
+      },
+      {
+        "correlation": 0.9627,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003669.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0003015.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9623,
+        "hamming": 1,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001647.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0002656.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9622,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003062.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Fractured\\IMG0003121.jpg",
+          "label": 1
+        }
+      },
+      {
+        "correlation": 0.9621,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003024.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0002718.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9617,
+        "hamming": 2,
+        "a": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0000481.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0003410.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9615,
+        "hamming": 1,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003045.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Fractured\\IMG0001933.jpg",
+          "label": 1
+        }
+      },
+      {
+        "correlation": 0.9615,
+        "hamming": 1,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0004307.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Fractured\\IMG0001933.jpg",
+          "label": 1
+        }
+      },
+      {
+        "correlation": 0.9614,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001851.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000547.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9611,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002023.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003444.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9609,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003472.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0003779.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9606,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Fractured\\IMG0002650.jpg",
+          "label": 1
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001403.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9603,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0000992.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0000686.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9602,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003447.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0003655.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9601,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003417.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0002854.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.96,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003189.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0003410.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.96,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002837.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0002718.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9599,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001972.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0000585.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9593,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001949.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0001106.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9588,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002837.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000653.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9588,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002029.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000915.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9588,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0000510.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0000362.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.958,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002048.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0000686.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9577,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003413.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Fractured\\IMG0002126.jpg",
+          "label": 1
+        }
+      },
+      {
+        "correlation": 0.9577,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001811.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001167.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9576,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001016.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003137.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9575,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003318.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000966.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9575,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001202.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0001797.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9573,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002723.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0002642.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9568,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003665.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003760.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9558,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003189.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0004027.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9553,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003242.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000653.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9552,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003808.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003061.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9549,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001898.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0000971.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9549,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003842.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0002894.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9546,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003118.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001430.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9544,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003062.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003061.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9542,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0000853.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0003868.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9541,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001727.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003464.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9539,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003425.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0003426.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9535,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001502.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001309.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9535,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002755.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0002718.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9533,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003209.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0002718.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9533,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0000885.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001399.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9532,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002629.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003464.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9531,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002629.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001167.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.953,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003347.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003137.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9529,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0000706.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0003163.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9529,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Fractured\\IMG0002524.jpg",
+          "label": 1
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001977.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9527,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Fractured\\IMG0003396.jpg",
+          "label": 1
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0002835.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9525,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002842.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003137.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9523,
+        "hamming": 1,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003642.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0001430.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9523,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003209.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0002854.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9522,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002906.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000915.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9522,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Fractured\\IMG0002516.jpg",
+          "label": 1
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Fractured\\IMG0001365.jpg",
+          "label": 1
+        }
+      },
+      {
+        "correlation": 0.9521,
+        "hamming": 0,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002735.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Fractured\\IMG0002737.jpg",
+          "label": 1
+        }
+      },
+      {
+        "correlation": 0.9515,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001972.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000488.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9515,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003209.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0002060.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9514,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001672.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0003360.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9513,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003669.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000509.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9512,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003716.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0002713.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9511,
+        "hamming": 0,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0001242.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0001134.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9507,
+        "hamming": 1,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0002747.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0003042.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9507,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003347.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0001775.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9507,
+        "hamming": 2,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003347.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000915.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9504,
+        "hamming": 3,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0003669.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "val",
+          "filepath": "images\\Non_fractured\\IMG0003760.jpg",
+          "label": 0
+        }
+      },
+      {
+        "correlation": 0.9503,
+        "hamming": 4,
+        "a": {
+          "split": "train",
+          "filepath": "images\\Non_fractured\\IMG0000313.jpg",
+          "label": 0
+        },
+        "b": {
+          "split": "test",
+          "filepath": "images\\Non_fractured\\IMG0000509.jpg",
+          "label": 0
+        }
+      }
+    ],
+    "pairs_listed_n": 111,
+    "listed_pairs_with_different_labels": 12
+  },
+  "data_audit": {
+    "label_source": "dataset.csv column 'fractured'",
+    "files_found": 4085,
+    "unique_image_ids": 4083,
+    "csv_rows": 4083,
+    "in_both_class_folders": [
+      "IMG0003375",
+      "IMG0003376"
+    ],
+    "excluded_ambiguous_label": [],
+    "excluded_folder_csv_conflict": [],
+    "excluded_unreadable": [
+      {
+        "image_id": "IMG0004028",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004028.jpg",
+        "error": "OSError: image file is truncated (20 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004029",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004029.jpg",
+        "error": "OSError: image file is truncated (22 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004036",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004036.jpg",
+        "error": "OSError: image file is truncated (14 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004070",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004070.jpg",
+        "error": "OSError: image file is truncated (41 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004073",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004073.jpg",
+        "error": "OSError: image file is truncated (3 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004076",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004076.jpg",
+        "error": "OSError: image file is truncated (0 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004079",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004079.jpg",
+        "error": "OSError: image file is truncated (24 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004084",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004084.jpg",
+        "error": "OSError: image file is truncated (5 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004092",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004092.jpg",
+        "error": "OSError: image file is truncated (3 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004098",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004098.jpg",
+        "error": "OSError: image file is truncated (17 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004100",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004100.jpg",
+        "error": "OSError: image file is truncated (15 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004109",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004109.jpg",
+        "error": "OSError: image file is truncated (5 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004119",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004119.jpg",
+        "error": "OSError: image file is truncated (6 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004120",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004120.jpg",
+        "error": "OSError: image file is truncated (8 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004121",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004121.jpg",
+        "error": "OSError: image file is truncated (40 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004122",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004122.jpg",
+        "error": "OSError: image file is truncated (26 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004123",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004123.jpg",
+        "error": "OSError: image file is truncated (17 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004129",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004129.jpg",
+        "error": "OSError: image file is truncated (6 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004130",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004130.jpg",
+        "error": "OSError: image file is truncated (8 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004134",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004134.jpg",
+        "error": "OSError: image file is truncated (1 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004142",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004142.jpg",
+        "error": "OSError: image file is truncated (32 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004143",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004143.jpg",
+        "error": "OSError: image file is truncated (10 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004145",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004145.jpg",
+        "error": "OSError: image file is truncated (10 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004148",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004148.jpg",
+        "error": "OSError: image file is truncated (14 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004149",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004149.jpg",
+        "error": "OSError: image file is truncated (33 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004154",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004154.jpg",
+        "error": "OSError: image file is truncated (22 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004155",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004155.jpg",
+        "error": "OSError: image file is truncated (18 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004159",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004159.jpg",
+        "error": "OSError: image file is truncated (8 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004169",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004169.jpg",
+        "error": "OSError: image file is truncated (14 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004170",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004170.jpg",
+        "error": "OSError: image file is truncated (11 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004173",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004173.jpg",
+        "error": "OSError: image file is truncated (0 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004174",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004174.jpg",
+        "error": "OSError: image file is truncated (4 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004177",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004177.jpg",
+        "error": "OSError: image file is truncated (34 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004189",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004189.jpg",
+        "error": "OSError: image file is truncated (16 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004194",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004194.jpg",
+        "error": "OSError: image file is truncated (10 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004226",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004226.jpg",
+        "error": "OSError: image file is truncated (23 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004227",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004227.jpg",
+        "error": "OSError: image file is truncated (30 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004228",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004228.jpg",
+        "error": "OSError: image file is truncated (17 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004251",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004251.jpg",
+        "error": "OSError: image file is truncated (19 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004252",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004252.jpg",
+        "error": "OSError: image file is truncated (67 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004255",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004255.jpg",
+        "error": "OSError: image file is truncated (20 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004256",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004256.jpg",
+        "error": "OSError: image file is truncated (66 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004258",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004258.jpg",
+        "error": "OSError: image file is truncated (0 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004259",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004259.jpg",
+        "error": "OSError: image file is truncated (7 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004263",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004263.jpg",
+        "error": "OSError: image file is truncated (24 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004273",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004273.jpg",
+        "error": "OSError: image file is truncated (8 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004275",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004275.jpg",
+        "error": "OSError: image file is truncated (24 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004278",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004278.jpg",
+        "error": "OSError: image file is truncated (29 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004279",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004279.jpg",
+        "error": "OSError: image file is truncated (5 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004285",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004285.jpg",
+        "error": "OSError: image file is truncated (9 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004286",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004286.jpg",
+        "error": "OSError: image file is truncated (46 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004288",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004288.jpg",
+        "error": "OSError: image file is truncated (1 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004290",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004290.jpg",
+        "error": "OSError: image file is truncated (54 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004291",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004291.jpg",
+        "error": "OSError: image file is truncated (13 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004297",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004297.jpg",
+        "error": "OSError: image file is truncated (5 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004298",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004298.jpg",
+        "error": "OSError: image file is truncated (19 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004304",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004304.jpg",
+        "error": "OSError: image file is truncated (22 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004308",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004308.jpg",
+        "error": "OSError: image file is truncated (40 bytes not processed)"
+      },
+      {
+        "image_id": "IMG0004347",
+        "label": 0,
+        "filepath": "images\\Non_fractured\\IMG0004347.jpg",
+        "error": "OSError: image file is truncated (40 bytes not processed)"
+      }
+    ],
+    "excluded_unreadable_positive": 0,
+    "images_verified": true,
+    "same_picture_rule": "64-bit dHash within 4 bits AND a correlation of 32 x 32 thumbnails of at least 0.98",
+    "same_picture_groups": 93,
+    "images_in_same_picture_groups": 198,
+    "same_picture_groups_with_both_labels": 5,
+    "same_picture_group_members": [
+      [
+        "IMG0000000",
+        "IMG0001370",
+        "IMG0002292"
+      ],
+      [
+        "IMG0000001",
+        "IMG0001508",
+        "IMG0002295"
+      ],
+      [
+        "IMG0000002",
+        "IMG0001295",
+        "IMG0002296"
+      ],
+      [
+        "IMG0000003",
+        "IMG0000005",
+        "IMG0001378",
+        "IMG0002291",
+        "IMG0002293"
+      ],
+      [
+        "IMG0000004",
+        "IMG0001414",
+        "IMG0002297"
+      ],
+      [
+        "IMG0000006",
+        "IMG0001998",
+        "IMG0002294"
+      ],
+      [
+        "IMG0000239",
+        "IMG0000240"
+      ],
+      [
+        "IMG0000261",
+        "IMG0002299",
+        "IMG0002300"
+      ],
+      [
+        "IMG0001593",
+        "IMG0001620"
+      ],
+      [
+        "IMG0001763",
+        "IMG0002615"
+      ],
+      [
+        "IMG0001831",
+        "IMG0001833"
+      ],
+      [
+        "IMG0002298",
+        "IMG0002379",
+        "IMG0002467"
+      ],
+      [
+        "IMG0002337",
+        "IMG0002340"
+      ],
+      [
+        "IMG0002533",
+        "IMG0002911"
+      ],
+      [
+        "IMG0002626",
+        "IMG0004081"
+      ],
+      [
+        "IMG0002640",
+        "IMG0004075"
+      ],
+      [
+        "IMG0002647",
+        "IMG0004071"
+      ],
+      [
+        "IMG0002653",
+        "IMG0004068"
+      ],
+      [
+        "IMG0002659",
+        "IMG0004065"
+      ],
+      [
+        "IMG0002662",
+        "IMG0004062"
+      ],
+      [
+        "IMG0002667",
+        "IMG0004060"
+      ],
+      [
+        "IMG0002668",
+        "IMG0004061"
+      ],
+      [
+        "IMG0002669",
+        "IMG0004059"
+      ],
+      [
+        "IMG0002676",
+        "IMG0004108"
+      ],
+      [
+        "IMG0002680",
+        "IMG0004107"
+      ],
+      [
+        "IMG0002682",
+        "IMG0004105"
+      ],
+      [
+        "IMG0002683",
+        "IMG0004106"
+      ],
+      [
+        "IMG0002693",
+        "IMG0004097"
+      ],
+      [
+        "IMG0002694",
+        "IMG0004096"
+      ],
+      [
+        "IMG0002696",
+        "IMG0004094"
+      ],
+      [
+        "IMG0002709",
+        "IMG0004087"
+      ],
+      [
+        "IMG0002741",
+        "IMG0004118"
+      ],
+      [
+        "IMG0002745",
+        "IMG0004116"
+      ],
+      [
+        "IMG0002749",
+        "IMG0004113"
+      ],
+      [
+        "IMG0002750",
+        "IMG0004114"
+      ],
+      [
+        "IMG0002752",
+        "IMG0004112"
+      ],
+      [
+        "IMG0002762",
+        "IMG0004172"
+      ],
+      [
+        "IMG0002767",
+        "IMG0004168"
+      ],
+      [
+        "IMG0002770",
+        "IMG0004167"
+      ],
+      [
+        "IMG0002773",
+        "IMG0004164"
+      ],
+      [
+        "IMG0002777",
+        "IMG0004161"
+      ],
+      [
+        "IMG0002779",
+        "IMG0004160"
+      ],
+      [
+        "IMG0002790",
+        "IMG0004151"
+      ],
+      [
+        "IMG0002796",
+        "IMG0004146"
+      ],
+      [
+        "IMG0002808",
+        "IMG0004138"
+      ],
+      [
+        "IMG0002816",
+        "IMG0004185"
+      ],
+      [
+        "IMG0002822",
+        "IMG0004182"
+      ],
+      [
+        "IMG0002825",
+        "IMG0004179"
+      ],
+      [
+        "IMG0002828",
+        "IMG0004178"
+      ],
+      [
+        "IMG0002830",
+        "IMG0004176"
+      ],
+      [
+        "IMG0002836",
+        "IMG0004214"
+      ],
+      [
+        "IMG0002846",
+        "IMG0004209"
+      ],
+      [
+        "IMG0002847",
+        "IMG0004208"
+      ],
+      [
+        "IMG0002848",
+        "IMG0004206"
+      ],
+      [
+        "IMG0002849",
+        "IMG0004207"
+      ],
+      [
+        "IMG0002858",
+        "IMG0004201"
+      ],
+      [
+        "IMG0002866",
+        "IMG0004195"
+      ],
+      [
+        "IMG0002868",
+        "IMG0004193"
+      ],
+      [
+        "IMG0002875",
+        "IMG0004188"
+      ],
+      [
+        "IMG0002882",
+        "IMG0004245"
+      ],
+      [
+        "IMG0002883",
+        "IMG0004244"
+      ],
+      [
+        "IMG0002886",
+        "IMG0004243"
+      ],
+      [
+        "IMG0002890",
+        "IMG0004241"
+      ],
+      [
+        "IMG0002897",
+        "IMG0004236"
+      ],
+      [
+        "IMG0002905",
+        "IMG0004233"
+      ],
+      [
+        "IMG0002919",
+        "IMG0004225"
+      ],
+      [
+        "IMG0002922",
+        "IMG0004223"
+      ],
+      [
+        "IMG0002935",
+        "IMG0004217"
+      ],
+      [
+        "IMG0002940",
+        "IMG0004270"
+      ],
+      [
+        "IMG0002945",
+        "IMG0004266"
+      ],
+      [
+        "IMG0002946",
+        "IMG0004267"
+      ],
+      [
+        "IMG0002947",
+        "IMG0004264"
+      ],
+      [
+        "IMG0002948",
+        "IMG0004265"
+      ],
+      [
+        "IMG0002952",
+        "IMG0004262"
+      ],
+      [
+        "IMG0002956",
+        "IMG0004260"
+      ],
+      [
+        "IMG0002988",
+        "IMG0004287"
+      ],
+      [
+        "IMG0002994",
+        "IMG0004284"
+      ],
+      [
+        "IMG0002998",
+        "IMG0004280"
+      ],
+      [
+        "IMG0003002",
+        "IMG0004277"
+      ],
+      [
+        "IMG0003012",
+        "IMG0004274"
+      ],
+      [
+        "IMG0003016",
+        "IMG0004294"
+      ],
+      [
+        "IMG0003020",
+        "IMG0004320"
+      ],
+      [
+        "IMG0003034",
+        "IMG0004314",
+        "IMG0004341"
+      ],
+      [
+        "IMG0003040",
+        "IMG0004310",
+        "IMG0004346"
+      ],
+      [
+        "IMG0003045",
+        "IMG0004307"
+      ],
+      [
+        "IMG0003052",
+        "IMG0004302"
+      ],
+      [
+        "IMG0003060",
+        "IMG0004299"
+      ],
+      [
+        "IMG0003063",
+        "IMG0004295"
+      ],
+      [
+        "IMG0003064",
+        "IMG0004296"
+      ],
+      [
+        "IMG0003677",
+        "IMG0003799"
+      ],
+      [
+        "IMG0004042",
+        "IMG0004375"
+      ],
+      [
+        "IMG0004043",
+        "IMG0004376"
+      ],
+      [
+        "IMG0004044",
+        "IMG0004374"
+      ]
+    ],
+    "files_not_in_csv": [],
+    "csv_rows_without_file": [],
+    "n_excluded": 59,
+    "n_included": 4024,
+    "included_positive": 719,
+    "included_negative": 3305
+  },
+  "split_seed": 42,
+  "train_seed": 44,
+  "split_level": "image, stratified by label; copies of the same picture kept in one partition (no patient identifier in the release)",
+  "pretrained_weights": {
+    "source": "D:\\fracture\\weights\\vgg16-397923af.pth",
+    "sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0"
+  },
+  "resumed_at_epochs": []
+}

@@ -1,0 +1,5 @@
+2026-11-30 12:51:07,568 | INFO    | collect | CNN predictions: D:\fracture\results\fracatlas_efficientnet_b0\predictions\efficientnet_b0.csv
+2026-11-30 12:51:07,575 | INFO    | collect | CNN predictions: D:\fracture\results\fracatlas_resnet50\predictions\resnet50.csv
+2026-11-30 12:51:07,580 | INFO    | collect | CNN predictions: D:\fracture\results\fracatlas_vgg16\predictions\vgg16.csv
+2026-11-30 12:52:20,340 | INFO    | collect | classical baselines trained on the same training partition
+2026-11-30 12:52:20,384 | INFO    | collect | wrote D:\fracture\results\fracatlas_efficientnet_b0\predictions\all.csv: models=['LogisticRegression', 'RandomForest', 'efficientnet_b0', 'resnet50', 'vgg16']

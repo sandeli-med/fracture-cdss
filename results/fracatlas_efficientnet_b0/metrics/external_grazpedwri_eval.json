@@ -1,0 +1,169 @@
+{
+  "cohort": "external_grazpedwri",
+  "threshold_source": "FROZEN from internal validation; not re-tuned",
+  "threshold": 0.41939095,
+  "n_images": 20327,
+  "n_patients": 6091,
+  "n_images_in_release": 20327,
+  "excluded_unreadable": [],
+  "high_sensitivity_operating_point": {
+    "threshold": 0.06442315,
+    "threshold_source": "FROZEN from internal validation; not re-tuned",
+    "test_metrics": {
+      "threshold": 0.06442315,
+      "n": 20327,
+      "n_positive": 13550,
+      "accuracy": 0.6682737246027451,
+      "precision": 0.6680823744382438,
+      "recall_sensitivity": 0.9983763837638376,
+      "specificity": 0.00826324332300428,
+      "f1": 0.8004970561259209,
+      "confusion_matrix": {
+        "tn": 56,
+        "fp": 6721,
+        "fn": 22,
+        "tp": 13528
+      },
+      "roc_auc": 0.7162372567948787,
+      "pr_auc": 0.8197752651154919,
+      "prevalence": 0.6666010724651941
+    },
+    "bootstrap_ci": {
+      "accuracy": {
+        "mean": 0.6681889592862773,
+        "ci_low": 0.656401969534937,
+        "ci_high": 0.6795040944658636,
+        "n_valid": 2000
+      },
+      "precision": {
+        "mean": 0.6680039678739564,
+        "ci_low": 0.6560691866961895,
+        "ci_high": 0.6794860595780903,
+        "n_valid": 2000
+      },
+      "recall_sensitivity": {
+        "mean": 0.9983504038750994,
+        "ci_low": 0.9976165515568609,
+        "ci_high": 0.9990113518786303,
+        "n_valid": 2000
+      },
+      "specificity": {
+        "mean": 0.00830304866802753,
+        "ci_low": 0.0061728173558947205,
+        "ci_high": 0.010458905219540574,
+        "n_valid": 2000
+      },
+      "f1": {
+        "mean": 0.8004170644896242,
+        "ci_low": 0.791813662895914,
+        "ci_high": 0.8086214477227871,
+        "n_valid": 2000
+      },
+      "roc_auc": {
+        "mean": 0.7160841148193394,
+        "ci_low": 0.7065478746870372,
+        "ci_high": 0.7252261662075995,
+        "n_valid": 2000
+      },
+      "pr_auc": {
+        "mean": 0.8196968445705063,
+        "ci_low": 0.8059182915155415,
+        "ci_high": 0.8332009372517619,
+        "n_valid": 2000
+      },
+      "n_bootstrap": 2000,
+      "ci_level": 0.95,
+      "resampling_unit": "cluster (6091 groups)",
+      "single_class_replicates_skipped": 0
+    }
+  },
+  "test_metrics": {
+    "threshold": 0.41939095,
+    "n": 20327,
+    "n_positive": 13550,
+    "accuracy": 0.6915924632262508,
+    "precision": 0.7040982227953131,
+    "recall_sensitivity": 0.9268634686346864,
+    "specificity": 0.2211893168068467,
+    "f1": 0.8002676267244401,
+    "confusion_matrix": {
+      "tn": 1499,
+      "fp": 5278,
+      "fn": 991,
+      "tp": 12559
+    },
+    "roc_auc": 0.7162372567948787,
+    "pr_auc": 0.8197752651154919,
+    "prevalence": 0.6666010724651941
+  },
+  "bootstrap_ci": {
+    "accuracy": {
+      "mean": 0.6915035991841164,
+      "ci_low": 0.6814921764213215,
+      "ci_high": 0.7013038168017748,
+      "n_valid": 2000
+    },
+    "precision": {
+      "mean": 0.7040070573796053,
+      "ci_low": 0.6920686530491038,
+      "ci_high": 0.7156268967027548,
+      "n_valid": 2000
+    },
+    "recall_sensitivity": {
+      "mean": 0.9268077562402425,
+      "ci_low": 0.9220429373053646,
+      "ci_high": 0.9317317154451316,
+      "n_valid": 2000
+    },
+    "specificity": {
+      "mean": 0.2211997644553129,
+      "ci_low": 0.21149393569798186,
+      "ci_high": 0.23161092651844012,
+      "n_valid": 2000
+    },
+    "f1": {
+      "mean": 0.8001750085815318,
+      "ci_low": 0.7919900976022767,
+      "ci_high": 0.8082877146061654,
+      "n_valid": 2000
+    },
+    "roc_auc": {
+      "mean": 0.7160841148193394,
+      "ci_low": 0.7065478746870372,
+      "ci_high": 0.7252261662075995,
+      "n_valid": 2000
+    },
+    "pr_auc": {
+      "mean": 0.8196968445705063,
+      "ci_low": 0.8059182915155415,
+      "ci_high": 0.8332009372517619,
+      "n_valid": 2000
+    },
+    "n_bootstrap": 2000,
+    "ci_level": 0.95,
+    "resampling_unit": "cluster (6091 groups)",
+    "single_class_replicates_skipped": 0
+  },
+  "internal_roc_auc": 0.9258885147774036,
+  "external_prevalence": 0.6666010724651941,
+  "internal_prevalence": 0.1791044776119403,
+  "delta_roc_auc_external_minus_internal": -0.20965125798252493,
+  "environment": {
+    "python": "3.13.17",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 142 Stepping 10, GenuineIntel",
+    "cpu_count": 8,
+    "cpu_model": "Intel(R) Core(TM) i7-8650U CPU @ 1.90GHz",
+    "torch": "2.15.0+cpu",
+    "torchvision": "0.29.2+cpu",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "pillow": "12.3.0",
+    "sklearn": "1.9.1",
+    "cuda_available": false,
+    "cuda_version": null,
+    "gpu": null,
+    "git_commit": null,
+    "ram_gb": 31.9
+  }
+}

@@ -1,0 +1,2 @@
+2026-12-01 07:41:48,076 | INFO    | evaluate | efficientnet_b0      thr=0.388 acc=0.8308 sens=0.8519 spec=0.8263 auc=0.9297
+2026-12-01 07:41:48,078 | INFO    | evaluate | reference model 'efficientnet_b0' absent: no paired tests written

@@ -1,0 +1,15 @@
+{
+ "cohort": "external",
+ "architecture": "efficientnet_b0",
+ "label_class": 3,
+ "fractured_images": 13550,
+ "without_a_box": 0,
+ "scored": 13550,
+ "hit_rate": 0.11645756457564575,
+ "hit_rate_within_15px_of_224": 0.29638376383763837,
+ "median_distance_px": 35.0,
+ "map_size": 224,
+ "mean_energy_in_box": 0.04521056400956609,
+ "mean_box_area": 0.026760992450485733,
+ "empty_maps": 0
+}
